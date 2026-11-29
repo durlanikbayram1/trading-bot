@@ -332,6 +332,20 @@ def telegram_dinle(durum):
                 if p1.startswith("h_") and p1.count("_") >= 2:
                     _, k_, s_ = p1.split("_", 2)
                     istek = {"t": "hesap", "k": k_, "s": s_}
+                elif p1.startswith("k_"):           # iki adımlı giriş, 1. adım: API Key ID
+                    durum["bekleyen_key"] = {"k": _sifre().encrypt(p1[2:].encode()).decode(),
+                                             "zaman": pd.Timestamp.now(tz=NY).isoformat()}
+                    _tg("deleteMessage", chat_id=sohbet, message_id=m["message_id"])
+                    _tg("sendMessage", chat_id=sohbet, text="🔑 API Key alındı. Şimdi panelde 2. adımla Secret Key'i gönderin.")
+                    continue
+                elif p1.startswith("s_"):           # 2. adım: Secret Key
+                    b = durum.pop("bekleyen_key", None)
+                    if b and pd.Timestamp.now(tz=NY) - pd.Timestamp(b["zaman"]) < pd.Timedelta(hours=2):
+                        istek = {"t": "hesap", "k": _sifre().decrypt(b["k"].encode()).decode(), "s": p1[2:]}
+                    else:
+                        _tg("deleteMessage", chat_id=sohbet, message_id=m["message_id"])
+                        _tg("sendMessage", chat_id=sohbet, text="❌ Önce 1. adımla API Key'i gönderin.")
+                        continue
                 elif p1 == "cikis":
                     istek = {"t": "cikis"}
         if not istek:
