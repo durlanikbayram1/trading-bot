@@ -1,4 +1,4 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ABD Momentum</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
@@ -220,6 +220,9 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 </nav>
 
 <script>
+const SURUM='2026-11-29d';
+fetch('surum.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
+ if(v&&v!==SURUM&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+encodeURIComponent(v)+location.hash)}).catch(()=>{});
 const tg=window.Telegram&&Telegram.WebApp;
 if(tg){try{tg.ready();tg.expand();tg.setHeaderColor('#050505');tg.setBackgroundColor('#050505')}catch(e){}}
 const $=id=>document.getElementById(id);
@@ -448,15 +451,15 @@ function botDurum(){
  $('hs-bot').innerHTML=ayni?'✅ Bot bu hesapla al-sat yapıyor.':
   `Bot şu an ${h&&h.key?'<b>'+esc(h.key)+'</b> anahtarlı hesapla':'başka bir hesapla'} çalışıyor. Botun bu hesapla çalışması için aşağıdaki düğmeye basın.`;
  $('hs-bagla').style.display=ayni?'none':''}
+function tgAc(url){try{tg&&tg.openTelegramLink?tg.openTelegramLink(url):location.href=url}catch(e){location.href=url}}
 function botaBagla(){
- const bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot',par='h_'+HK.k+'_'+HK.s;
- if(par.length>64){hsMesaj('hs-msg2','Anahtar çok uzun; bota şu komutu yazın: /hesap '+HK.k+' <secret>',false);return}
- const url='https://t.me/'+bot+'?start='+par;
- hsMesaj('hs-msg2','Telegram sohbetine yönlendiriliyorsunuz. Bot anahtarları doğrulayıp mesajı silecek ve sonucu yazacak (seans dışında birkaç dakika sürebilir).',true);
- setTimeout(()=>{try{tg&&tg.openTelegramLink?tg.openTelegramLink(url):location.href=url}catch(e){location.href=url}},900)}
+ // Anahtarlar bot sohbetine HAZIR MESAJ olarak yazılır; kullanıcı sadece GÖNDER'e basar, bot okuyup mesajı siler
+ const bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot';
+ hsMesaj('hs-msg2','Bot sohbeti açılacak ve mesaj kutusuna anahtarlar hazır yazılmış olacak. Sadece GÖNDER\'e basın; bot doğrulayıp mesajı hemen siler ve sonucu yazar.',true);
+ setTimeout(()=>tgAc('https://t.me/'+bot+'?text='+encodeURIComponent('/hesap '+HK.k+' '+HK.s)),1200)}
 function hesapCikis(){
  const bitir=(botda)=>{depo.sil();HK=null;hesapYukle();
-  if(botda){const bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot',url='https://t.me/'+bot+'?start=cikis';try{tg.openTelegramLink(url)}catch(e){location.href=url}}};
+  if(botda){const bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot';tgAc('https://t.me/'+bot+'?text='+encodeURIComponent('/cikis'))}};
  const h=P&&P.hesap_bilgi,botda=HK&&h&&h.kaynak==='Panel'&&h.key===maske(HK.k);
  if(tg&&tg.showPopup){tg.showPopup({title:'Çıkış',message:botda?'Bu hesaptan çıkılsın mı? Bot da varsayılan hesaba dönsün mü?':'Bu hesaptan çıkılsın mı?',
   buttons:botda?[{id:'b',type:'destructive',text:'Çık + botu döndür'},{id:'p',type:'default',text:'Sadece çık'},{type:'cancel'}]:[{id:'p',type:'destructive',text:'Çık'},{type:'cancel'}]},
