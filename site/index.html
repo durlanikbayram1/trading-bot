@@ -173,26 +173,41 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
  <div class="card"><details><summary class="h" style="margin:0"><h2>Son çalışma kaydı</h2><small id="kayit-z">▸</small></summary><div class="log" id="kayit"></div></details></div>
 </section>
 
-<section class="tab" id="ayarlar">
- <div class="card">
-  <div class="h"><h2>Hesap</h2><small id="hs-kaynak">—</small></div>
-  <div id="hs-bilgi"></div>
+<section class="tab" id="hesap">
+ <div id="hs-giris">
+  <div class="card">
+   <div class="h"><h2>Alpaca hesabına bağlan</h2><small>PAPER</small></div>
+   <div class="lbl" style="line-height:1.5">Alpaca'da Paper hesabınızın <b>API Keys</b> bölümündeki anahtarları girin. Giriş doğrudan Alpaca'ya yapılır.</div>
+   <label class="fld"><span>API KEY ID</span><input id="hs-key" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PK…"></label>
+   <label class="fld"><span>SECRET KEY</span><input id="hs-secret" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="••••••••"></label>
+   <button class="btn p" id="hs-btn" style="width:100%;margin-top:12px" onclick="hesapGiris()">BAĞLAN</button>
+   <div class="msg" id="hs-msg"></div>
+  </div>
+  <p class="note">Sadece paper (sanal) hesap anahtarı girin · Gerçek hesap anahtarı kullanmayın</p>
  </div>
- <div class="card">
-  <div class="h"><h2>Hesaba giriş</h2><small>Alpaca paper</small></div>
-  <div class="lbl" style="line-height:1.5">Alpaca'da Paper hesabınızın <b>API Keys</b> bölümünden aldığınız anahtarları girin. Bot anahtarları doğrular ve bundan sonra bu hesapla çalışır.</div>
-  <label class="fld"><span>API KEY ID</span><input id="hs-key" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PK…"></label>
-  <label class="fld"><span>SECRET KEY</span><input id="hs-secret" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="••••••••"></label>
-  <button class="btn p" style="width:100%;margin-top:12px" onclick="hesapGiris()">HESABA GİRİŞ YAP</button>
-  <div class="msg" id="hs-msg"></div>
-  <div class="warn" style="margin-top:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Anahtarlar telefonda saklanmaz; Telegram üzerinden bota gider, bot şifreleyip kaydeder. Eski hesapta açık pozisyon varsa kapatılır. Seans sırasında birkaç saniyede, seans dışında en geç ~15 dakikada işlenir; sonuç Telegram'a mesaj olarak gelir.</div></div>
+ <div id="hs-ic" style="display:none">
+  <div class="card hero">
+   <div class="h" style="margin-bottom:6px"><h2>Alpaca hesabı</h2><span class="tag up" id="hs-durum">● BAĞLI</span></div>
+   <b class="num" id="hs-deger">—</b>
+   <div class="num" id="hs-gun" style="font-size:12px">—</div>
+   <div class="grid3" style="margin-top:10px">
+    <div class="stat"><span class="lbl">NAKİT</span><b class="num" id="hs-nakit">—</b></div>
+    <div class="stat"><span class="lbl">ALIM GÜCÜ</span><b class="num" id="hs-guc">—</b></div>
+    <div class="stat"><span class="lbl">POZİSYON</span><b class="num" id="hs-poz">—</b></div>
+   </div>
+   <div id="hs-satirlar" style="margin-top:10px"></div>
+   <button class="btn g" style="width:100%;margin-top:12px" onclick="hesapYukle()">YENİLE</button>
+  </div>
+  <div class="card">
+   <div class="h"><h2>Bot bağlantısı</h2><small id="hs-bot-tag">—</small></div>
+   <div class="lbl" id="hs-bot" style="line-height:1.5">—</div>
+   <button class="btn p" id="hs-bagla" style="width:100%;margin-top:12px" onclick="botaBagla()">BOTU BU HESAPLA ÇALIŞTIR</button>
+   <div class="msg" id="hs-msg2"></div>
+  </div>
+  <div class="card"><div class="h"><h2>Açık pozisyonlar</h2><small id="hs-poz-say">—</small></div><div id="hs-pozlar"></div></div>
+  <button class="btn g" style="width:100%" onclick="hesapCikis()">HESAPTAN ÇIKIŞ YAP</button>
+  <p class="note">Anahtarlar Telegram'ın bu bota özel bulut alanında saklanır; sadece bu panel okuyabilir.</p>
  </div>
- <div class="card">
-  <div class="h"><h2>Çıkış</h2></div>
-  <div class="lbl" style="line-height:1.5">Panelden bağlanan hesaptan çıkar; bot GitHub'daki varsayılan anahtarlarla çalışır.</div>
-  <button class="btn g" style="width:100%;margin-top:12px" onclick="hesapCikis()">HESAPTAN ÇIKIŞ YAP</button>
- </div>
- <p class="note">Sadece paper (sanal) hesap anahtarı girin · Gerçek hesap anahtarı kullanmayın</p>
 </section>
 </main>
 
@@ -201,7 +216,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
  <a href="#" data-t="radar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12 19 6"/></svg>RADAR</a>
  <a href="#" data-t="manuel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-5 3 3 5-6"/></svg>ANALİZ</a>
  <a href="#" data-t="islemler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>İŞLEMLER</a>
- <a href="#" data-t="ayarlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>AYARLAR</a>
+ <a href="#" data-t="hesap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>HESAP</a>
 </nav>
 
 <script>
@@ -217,7 +232,7 @@ const ist=iso=>new Date(iso).toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanb
 const istTam=iso=>new Date(iso).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
 const UYARI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg>';
 let P=null,A=null,TF=5;
-const SEKMELER=['ozet','radar','manuel','islemler','ayarlar'];
+const SEKMELER=['ozet','radar','manuel','islemler','hesap'];
 
 function show(t){document.querySelectorAll('.tab').forEach(e=>e.classList.toggle('on',e.id===t));
  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.t===t));
@@ -270,7 +285,7 @@ function pozSatir(x){
   <div class="num" style="text-align:right"><b style="font-size:15px">${x.simdi}</b><div class="${rk(x.kz)}" style="font-size:11px;font-weight:700">${sg(x.kz)} $ (${sg(x.kz_yuzde)}%)</div></div></div>${alt}</div>`}
 
 function ozetCiz(){
- $('h-deger').textContent=usd(P.hesap);hesapCiz();
+ $('h-deger').textContent=usd(P.hesap);botDurum();
  const top=P.hesap-(P.baslangic||P.hesap);
  $('h-gun').innerHTML=`<span class="${rk(P.gunluk_kz)}">${sg(P.gunluk_kz)} $ (${sg(P.gunluk_yuzde)}%) bugün</span> <span class="mut">· başlangıca göre ${sg(top)} $</span>`;
  $('h-nakit').textContent=usd(P.nakit);
@@ -387,31 +402,67 @@ function analizEt(){
 }
 
 /* ------------------------------------------------ YÜKLEME */
-function hesapCiz(){
- const h=P&&P.hesap_bilgi;if(!h){$('hs-bilgi').innerHTML='<div class="empty">Hesap bilgisi bir sonraki çalışmada gelecek</div>';return}
- $('hs-kaynak').textContent=h.kaynak==='Panel'?'PANELDEN BAĞLI':'VARSAYILAN';
- const satir=(a,b)=>`<div class="krow"><span>${a}</span><b class="num">${esc(b)}</b></div>`;
- $('hs-bilgi').innerHTML=satir('Hesap no',h.no||'—')+satir('Durum',h.durum==='ACTIVE'?'Aktif':(h.durum||'—'))+
-  satir('Bakiye',usd(P.hesap))+satir('Nakit',usd(P.nakit))+satir('API anahtarı',h.key||'—')+
-  satir('Kaynak',h.kaynak==='Panel'?'Panelden giriş':'GitHub (varsayılan)')+
-  (h.baglanma?satir('Bağlanma',istTam(h.baglanma)):'');
-}
-function hsMesaj(t,ok){const m=$('hs-msg');m.className='msg '+(ok?'ok':'err');m.textContent=t}
-function gonder(veri){
- // Telegram yalnızca alttaki klavye düğmesiyle açılan uygulamadan veri gönderilmesine izin verir
- if(!tg||!tg.initData){hsMesaj('Paneli Telegram içinden açın.',false);return false}
- if(tg.initDataUnsafe&&tg.initDataUnsafe.query_id){
-  hsMesaj("Bu işlem için paneli sohbetteki alttaki \"📊 Panel\" düğmesinden açın. Düğme görünmüyorsa bota /panel yazın.",false);return false}
- try{tg.sendData(JSON.stringify(veri));return true}catch(e){hsMesaj('Gönderilemedi: '+e.message,false);return false}
-}
-function hesapGiris(){
+// ---- HESAP: Alpaca'ya doğrudan bağlanma (tarayıcıdan, paper API) ----
+const ALP='https://paper-api.alpaca.markets/v2/';
+let HK=null;
+const depo={
+ al:(f)=>{try{if(tg&&tg.CloudStorage&&tg.isVersionAtLeast&&tg.isVersionAtLeast('6.9'))return tg.CloudStorage.getItem('alpaca',(e,v)=>f(v||null));}catch(e){}try{f(sessionStorage.getItem('alpaca'))}catch(e){f(null)}},
+ yaz:(v)=>{try{if(tg&&tg.CloudStorage&&tg.isVersionAtLeast&&tg.isVersionAtLeast('6.9')){tg.CloudStorage.setItem('alpaca',v);return}}catch(e){}try{sessionStorage.setItem('alpaca',v)}catch(e){}},
+ sil:()=>{try{if(tg&&tg.CloudStorage&&tg.isVersionAtLeast&&tg.isVersionAtLeast('6.9'))tg.CloudStorage.removeItem('alpaca')}catch(e){}try{sessionStorage.removeItem('alpaca')}catch(e){}}};
+async function alp(yol,k){k=k||HK;const r=await fetch(ALP+yol,{headers:{'APCA-API-KEY-ID':k.k,'APCA-API-SECRET-KEY':k.s}});
+ if(r.status===401||r.status===403)throw new Error('Alpaca anahtarları kabul etmedi. Paper hesabın anahtarı olduğundan emin olun.');
+ if(!r.ok)throw new Error('Alpaca hatası ('+r.status+')');return r.json()}
+function hsMesaj(id,t,ok){const m=$(id);m.className='msg '+(ok?'ok':'err');m.textContent=t}
+function maske(k){return k?k.slice(0,4)+'…'+k.slice(-4):''}
+async function hesapGiris(){
  const k=$('hs-key').value.trim(),s=$('hs-secret').value.trim();
- if(!/^[A-Za-z0-9]{12,40}$/.test(k)){hsMesaj('API Key ID hatalı görünüyor (boşluksuz, harf ve rakam).',false);return}
- if(s.length<20||/\s/.test(s)){hsMesaj('Secret Key hatalı görünüyor.',false);return}
- if(!/^PK/i.test(k)&&!confirm('Bu anahtar paper (PK…) anahtarına benzemiyor. Yine de gönderilsin mi?'))return;
- if(gonder({t:'hesap',k:k,s:s})){$('hs-secret').value='';hsMesaj('Gönderildi. Bot doğrulayınca Telegram\'a mesaj gelecek.',true)}
-}
-function hesapCikis(){if(confirm('Panel hesabından çıkış yapılsın mı?')&&gonder({t:'cikis'}))hsMesaj('Gönderildi.',true)}
+ if(!/^[A-Za-z0-9]{12,40}$/.test(k)){hsMesaj('hs-msg','API Key ID hatalı görünüyor (boşluksuz, harf ve rakam).',false);return}
+ if(!/^[A-Za-z0-9]{20,80}$/.test(s)){hsMesaj('hs-msg','Secret Key hatalı görünüyor (boşluksuz, harf ve rakam).',false);return}
+ $('hs-btn').textContent='BAĞLANIYOR…';
+ try{await alp('account',{k,s});HK={k,s};depo.yaz(JSON.stringify(HK));$('hs-secret').value='';
+  tg&&tg.HapticFeedback&&tg.HapticFeedback.notificationOccurred('success');await hesapYukle()}
+ catch(e){hsMesaj('hs-msg',e.message,false)}finally{$('hs-btn').textContent='BAĞLAN'}}
+async function hesapYukle(){
+ if(!HK){$('hs-giris').style.display='';$('hs-ic').style.display='none';return}
+ $('hs-giris').style.display='none';$('hs-ic').style.display='';
+ try{
+  const [a,pz,em]=await Promise.all([alp('account'),alp('positions'),alp('orders?status=open&limit=100')]);
+  const eq=+a.equity,le=+a.last_equity,fark=eq-le;
+  $('hs-deger').textContent=usd(eq);
+  $('hs-gun').innerHTML=`<span class="${rk(fark)}">${sg(fark)} $ (${sg(le?fark/le*100:0)}%)</span> <span class="mut">bugün</span>`;
+  $('hs-nakit').textContent=usd(+a.cash);$('hs-guc').textContent=usd(+a.buying_power);$('hs-poz').textContent=pz.length;
+  const no=String(a.account_number||'');
+  const satir=(x,y)=>`<div class="krow"><span>${x}</span><b class="num">${esc(y)}</b></div>`;
+  $('hs-satirlar').innerHTML=satir('Hesap no',no.slice(0,2)+'•'.repeat(Math.max(0,no.length-6))+no.slice(-4))+
+   satir('Durum',a.status==='ACTIVE'?'Aktif':a.status)+satir('API anahtarı',maske(HK.k))+satir('Açık emir',em.length)+
+   satir('Açılış',a.created_at?new Date(a.created_at).toLocaleDateString('tr-TR'):'—');
+  $('hs-durum').className='tag up';$('hs-durum').textContent='● BAĞLI';
+  $('hs-poz-say').textContent=pz.length+' adet';
+  $('hs-pozlar').innerHTML=pz.length?pz.map(x=>`<div class="krow"><span><b style="color:var(--tx)">${esc(x.symbol)}</b> · ${tr(+x.qty,0)} adet @ ${tr(+x.avg_entry_price)}</span><b class="num ${rk(+x.unrealized_pl)}">${sg(+x.unrealized_pl)} $ (${sg(+x.unrealized_plpc*100)}%)</b></div>`).join(''):'<div class="empty">Açık pozisyon yok</div>';
+ }catch(e){$('hs-durum').className='tag dn';$('hs-durum').textContent='● HATA';hsMesaj('hs-msg2',e.message,false)}
+ botDurum()}
+function botDurum(){
+ if(!HK||!$('hs-bot'))return;const h=P&&P.hesap_bilgi;
+ const ayni=h&&h.key===maske(HK.k);
+ $('hs-bot-tag').textContent=ayni?'BOT BU HESAPTA':'BOT BAŞKA HESAPTA';
+ $('hs-bot').innerHTML=ayni?'✅ Bot bu hesapla al-sat yapıyor.':
+  `Bot şu an ${h&&h.key?'<b>'+esc(h.key)+'</b> anahtarlı hesapla':'başka bir hesapla'} çalışıyor. Botun bu hesapla çalışması için aşağıdaki düğmeye basın.`;
+ $('hs-bagla').style.display=ayni?'none':''}
+function botaBagla(){
+ const bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot',par='h_'+HK.k+'_'+HK.s;
+ if(par.length>64){hsMesaj('hs-msg2','Anahtar çok uzun; bota şu komutu yazın: /hesap '+HK.k+' <secret>',false);return}
+ const url='https://t.me/'+bot+'?start='+par;
+ hsMesaj('hs-msg2','Telegram sohbetine yönlendiriliyorsunuz. Bot anahtarları doğrulayıp mesajı silecek ve sonucu yazacak (seans dışında birkaç dakika sürebilir).',true);
+ setTimeout(()=>{try{tg&&tg.openTelegramLink?tg.openTelegramLink(url):location.href=url}catch(e){location.href=url}},900)}
+function hesapCikis(){
+ const bitir=(botda)=>{depo.sil();HK=null;hesapYukle();
+  if(botda){const bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot',url='https://t.me/'+bot+'?start=cikis';try{tg.openTelegramLink(url)}catch(e){location.href=url}}};
+ const h=P&&P.hesap_bilgi,botda=HK&&h&&h.kaynak==='Panel'&&h.key===maske(HK.k);
+ if(tg&&tg.showPopup){tg.showPopup({title:'Çıkış',message:botda?'Bu hesaptan çıkılsın mı? Bot da varsayılan hesaba dönsün mü?':'Bu hesaptan çıkılsın mı?',
+  buttons:botda?[{id:'b',type:'destructive',text:'Çık + botu döndür'},{id:'p',type:'default',text:'Sadece çık'},{type:'cancel'}]:[{id:'p',type:'destructive',text:'Çık'},{type:'cancel'}]},
+  id=>{if(id==='b')bitir(true);else if(id==='p')bitir(false)})}
+ else if(confirm('Bu hesaptan çıkılsın mı?'))bitir(false)}
+depo.al(v=>{try{HK=v?JSON.parse(v):null}catch(e){HK=null}hesapYukle()});
 
 async function yukle(elle){
  try{
@@ -430,7 +481,7 @@ async function yukle(elle){
  }catch(e){$('pill-t').textContent='VERİ YOK';const m='<div class="empty">Henüz veri yok. Bot ilk kez çalıştığında burada görünecek.</div>';$('firsatlar').innerHTML=m;$('ozet-firsat').innerHTML=m}
 }
 try{const s=localStorage.getItem('sembol');if(s)$('sembol').value=s}catch(e){}
-let ilk='ozet';try{ilk=location.hash.slice(1)||localStorage.getItem('sekme')||'ozet';if(ilk==='hesap')ilk='ozet'}catch(e){}
+let ilk='ozet';try{ilk=location.hash.slice(1)||localStorage.getItem('sekme')||'ozet'}catch(e){}
 show(SEKMELER.includes(ilk)?ilk:'ozet');
 yukle();setInterval(yukle,60000);
 </script></body></html>

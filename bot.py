@@ -274,12 +274,6 @@ def panel_url():
     return f"https://{sahip.lower()}.github.io/{ad}/"
 
 
-def panel_klavyesi(sohbet, metin="📊 Paneli alttaki düğmeden açabilirsiniz."):
-    _tg("sendMessage", chat_id=sohbet, text=metin, reply_markup={
-        "keyboard": [[{"text": "📊 Panel", "web_app": {"url": panel_url()}}]],
-        "resize_keyboard": True, "is_persistent": True})
-
-
 def telegram_dinle(durum):
     """Bota gelen mesajları okur: panelden hesap girişi/çıkışı, /hesap, /cikis, /panel komutları.
     Sadece TELEGRAM_CHAT_ID sohbetinden gelenler işlenir; anahtar içeren mesajlar okunur okunmaz silinir."""
@@ -287,9 +281,25 @@ def telegram_dinle(durum):
     degisti = False
     if not os.environ.get("TELEGRAM_TOKEN") or not sohbet:
         return degisti
-    if not durum.get("klavye_v1"):
-        panel_klavyesi(sohbet, "📊 Panel düğmesi eklendi. Hesap girişi için paneli bu düğmeden açın: Ayarlar → Hesap.")
-        durum["klavye_v1"] = True
+    if not durum.get("menu_v2"):
+        # alttaki klavye düğmesini kaldır; panel menü düğmesinden açılır, Alpaca girişi HESAP sekmesinde
+        try:
+            onceki = (_tg("getChatMenuButton", chat_id=int(sohbet)) or {}).get("result")
+            kaydet(f"   önceki menü düğmesi: {json.dumps(onceki, ensure_ascii=False)[:200]}")
+            _tg("setChatMenuButton", chat_id=int(sohbet), menu_button={
+                "type": "web_app", "text": "Panel", "web_app": {"url": panel_url() + "?v=3"}})
+            if durum.get("klavye_v1"):
+                _tg("sendMessage", chat_id=sohbet, reply_markup={"remove_keyboard": True},
+                    text="Alttaki Panel düğmesi kaldırıldı. Paneli sol alttaki menü düğmesinden açın; "
+                         "Alpaca hesabına giriş HESAP sekmesinde.")
+            durum["menu_v2"] = True
+        except Exception as e:
+            kaydet(f"   menü düğmesi ayarlanamadı: {e}")
+    if not durum.get("bot_kullanici"):
+        try:
+            durum["bot_kullanici"] = ((_tg("getMe") or {}).get("result") or {}).get("username")
+        except Exception:
+            pass
     try:
         cevap = _tg("getUpdates", offset=durum.get("tg_offset", 0), timeout=0,
                     allowed_updates=["message"]) or {}
@@ -316,8 +326,14 @@ def telegram_dinle(durum):
                 istek = {"t": "hesap", "k": parca[1] if len(parca) > 1 else "", "s": parca[2] if len(parca) > 2 else ""}
             elif parca and parca[0].split("@")[0] in ("/cikis", "/hesap_sil"):
                 istek = {"t": "cikis"}
-            elif parca and parca[0].split("@")[0] in ("/panel", "/start"):
-                panel_klavyesi(sohbet)
+            elif parca and parca[0].split("@")[0] == "/start" and len(parca) > 1:
+                # panelin HESAP sekmesinden gelen bağlantı: /start h_<KEY>_<SECRET> veya /start cikis
+                p1 = parca[1]
+                if p1.startswith("h_") and p1.count("_") >= 2:
+                    _, k_, s_ = p1.split("_", 2)
+                    istek = {"t": "hesap", "k": k_, "s": s_}
+                elif p1 == "cikis":
+                    istek = {"t": "cikis"}
         if not istek:
             continue
         if istek.get("t") == "hesap":
@@ -918,6 +934,7 @@ def panel_yaz(trading, durum):
         "gunluk_kz": round(deger - dunku, 2),
         "gunluk_yuzde": round((deger / dunku - 1) * 100, 2) if dunku else 0,
         "otomatik": OTOMATIK_ISLEM,
+        "bot_kullanici": durum.get("bot_kullanici"),
         "hesap_bilgi": {"no": _maske(hesap_no), "durum": str(getattr(hesap.status, "value", hesap.status)),
                         "para": "USD", **hesap_kaynak()},
         "pozisyonlar": pozisyonlar, "acik_emirler": acik_emirler, "islemler": islemler,
