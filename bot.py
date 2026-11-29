@@ -32,6 +32,7 @@ HISSELER = ["AAPL", "MSFT", "NVDA", "TSLA", "AMZN", "META", "GOOGL", "AMD",
             "UBER", "SHOP", "SNAP", "F"]
 BORSALAR = {"NYSE", "NASDAQ", "AMEX", "ARCA", "NYSEARCA", "BATS"}   # OTC hariç
 MIN_FIYAT = 1.0            # 1 $ altı (penny) hisseler alınmaz
+MAKS_FIYAT = 10.0          # günlük sıçramalar genelde 10 $ altında: üstü taranmaz
 MIN_GUNLUK_HACIM = 20000   # bugünkü (IEX) hacim en az bu kadar adet olmalı (sığ hisseleri eler)
 ADAY_YUKSELEN = 60         # tüm piyasadan bugün en çok yükselen kaç hisse ayrıntılı taranır
 ADAY_AKTIF = 40            # + en çok işlem gören kaç hisse ayrıntılı taranır
@@ -490,6 +491,7 @@ def _calistir(test_modu, durum):
     maks_fiyat = min(deger * POZISYON_ORANI, float(hesap.cash) * 0.98)
     if maks_fiyat < MIN_FIYAT:                  # nakit pozisyonlardaysa panel yine pozisyon bütçesine göre dolsun
         maks_fiyat = max(deger * POZISYON_ORANI, MIN_FIYAT)
+    maks_fiyat = min(maks_fiyat, MAKS_FIYAT)
     tara_ = lambda: tara(veri, simdi, trading, maks_fiyat)
 
     kaydet(f"🤖 BOT ÇALIŞTI  {simdi:%Y-%m-%d %H:%M} (New York)  ·  otomatik işlem: {'AÇIK' if OTOMATIK_ISLEM else 'KAPALI'}")
