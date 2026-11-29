@@ -685,7 +685,8 @@ def panel_yaz(trading, durum):
                             "hedef": yuvarla(g * (1 + GOSTERIM_HEDEF / 100)), "hedef_yuzde": GOSTERIM_HEDEF,
                             "stop": yuvarla(st) if st else None,
                             "stop_yuzde": round((st / g - 1) * 100, 2) if st else None,
-                            "kilit": bool(k.get("kilit"))})
+                            "kilit": bool(k.get("kilit")),
+                            "tepe": yuvarla(k["tepe"]) if k.get("tepe") else None})
     acik_emirler = [{"hisse": o.symbol, "yon": "AL" if o.side == OrderSide.BUY else "SAT",
                      "tur": str(o.type.value if hasattr(o.type, "value") else o.type),
                      "adet": float(o.qty or 0),

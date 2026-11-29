@@ -2,117 +2,140 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ABD Momentum</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap">
 <style>
-:root{--bg:#0A0D13;--s1:#121722;--s2:#181F2C;--line:#232B3A;--tx:#E9EDF5;--mut:#8A94A8;--dim:#5E6779;
---gold:#E9B949;--gold2:#F6D27A;--up:#2BD17E;--upbg:rgba(43,209,126,.12);--dn:#FF5C5C;--dnbg:rgba(255,92,92,.12);--blue:#5B9BFF;--blubg:rgba(91,155,255,.12)}
+:root{--bg:#050505;--s1:#0D0D0D;--s2:#151515;--line:#262626;--tx:#E6E1D3;--mut:#8C8677;--dim:#7A7466;
+--amb:#F5A524;--ambbg:rgba(245,165,36,.10);--up:#3DDC84;--upbg:rgba(61,220,132,.12);--dn:#FF5F56;--dnbg:rgba(255,95,86,.12);--blue:#22D3EE;--blubg:rgba(34,211,238,.12)}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--tx);font:15px/1.45 -apple-system,"SF Pro Text",Inter,Roboto,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:96px}
+body{background:var(--bg);color:var(--tx);font:13px/1.5 "JetBrains Mono",ui-monospace,Menlo,monospace;-webkit-font-smoothing:antialiased;padding-bottom:92px}
 .num{font-variant-numeric:tabular-nums}
-header{padding:14px 16px 10px;display:flex;align-items:center;gap:10px;position:sticky;top:0;background:linear-gradient(var(--bg) 80%,transparent);z-index:5}
-.logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--gold2),var(--gold));display:grid;place-items:center;color:#1A1405;font-weight:800;font-size:15px}
-.ttl b{display:block;font-size:16px;letter-spacing:-.01em}.ttl span{font-size:12px;color:var(--mut)}
-.pill{margin-left:auto;font-size:12px;font-weight:600;padding:5px 10px;border-radius:99px;display:flex;align-items:center;gap:6px}
+header{padding:14px 16px 10px;display:flex;align-items:center;gap:10px;position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+.logo{width:36px;height:36px;border-radius:4px;background:var(--amb);display:grid;place-items:center;color:#050505;font-weight:800;font-size:14px;flex:none}
+.ttl{min-width:0}.ttl b{display:block;font-size:15px;letter-spacing:.02em}.ttl span{font-size:11px;color:var(--mut);letter-spacing:.06em}
+.pill{margin-left:auto;font-size:11px;font-weight:700;padding:5px 9px;border-radius:3px;display:flex;align-items:center;gap:6px;letter-spacing:.04em;white-space:nowrap}
 .pill.kapali{background:var(--s2);color:var(--mut)}.pill.acik{background:var(--upbg);color:var(--up)}
-.dot{width:7px;height:7px;border-radius:50%;background:currentColor}
-.ticker{display:flex;gap:8px;overflow:hidden;padding:0 16px 12px}
-.tk{flex:none;background:var(--s1);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:12px}
-.tk b{font-size:13px;margin-right:6px}.tk .u{color:var(--up)}.tk .d{color:var(--dn)}
+.dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+.ticker{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 16px}.ticker::-webkit-scrollbar{display:none}
+.tk{flex:none;background:var(--s1);border:1px solid var(--line);border-radius:3px;padding:5px 8px;font-size:11px}
+.tk b{margin-right:6px}.tk .u{color:var(--up)}.tk .d{color:var(--dn)}
 main{padding:0 16px}
-.card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
-.h{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
-.h h2{font-size:15px;font-weight:650;letter-spacing:-.01em}.h small{font-size:12px;color:var(--mut)}
-.lbl{font-size:12px;color:var(--mut)}
-.btn{white-space:nowrap;border:0;border-radius:12px;padding:12px 16px;font-family:inherit;font-weight:650;font-size:14px;line-height:1}
-.btn.p{background:var(--gold);color:#1A1405}.btn.g{background:var(--s2);color:var(--tx);border:1px solid var(--line)}
-.row{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-top:1px solid var(--line);gap:10px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:4px;padding:14px;margin-bottom:10px}
+.h{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:8px}
+.h h2{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amb)}.h small{font-size:11px;color:var(--mut)}
+.h a{font-size:11px;color:var(--mut);text-decoration:none}
+.lbl{font-size:11px;color:var(--mut)}
+.btn{white-space:nowrap;border:0;border-radius:3px;padding:12px 14px;font-weight:700;font-size:13px;line-height:1;font-family:inherit;letter-spacing:.04em}
+.btn.p{background:var(--amb);color:#050505}.btn.g{background:var(--s2);color:var(--tx);border:1px solid var(--line)}
+.row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);gap:10px}
 .row:first-child{border-top:0;padding-top:0}
-.tag{font-size:11px;font-weight:700;padding:3px 7px;border-radius:6px}
-.tag.up{background:var(--upbg);color:var(--up)}.tag.dn{background:var(--dnbg);color:var(--dn)}.tag.bl{background:var(--blubg);color:var(--blue)}.tag.gy{background:var(--s2);color:var(--mut)}
+.tag{font-size:10px;font-weight:800;padding:2px 6px;border-radius:2px;letter-spacing:.04em}
+.tag.up{background:var(--upbg);color:var(--up)}.tag.dn{background:var(--dnbg);color:var(--dn)}.tag.bl{background:var(--blubg);color:var(--blue)}.tag.gy{background:var(--s2);color:var(--mut)}.tag.am{background:var(--ambbg);color:var(--amb)}
 .up{color:var(--up)}.dn{color:var(--dn)}.mut{color:var(--mut)}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.stat{background:var(--s2);border-radius:12px;padding:12px}.stat b{display:block;font-size:18px;margin-top:2px}
-nav{position:fixed;bottom:0;left:0;right:0;background:rgba(14,18,26,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;padding:8px 8px 22px}
-nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600;color:var(--dim);text-decoration:none;padding:6px 0;border-radius:12px}
-nav a.on{color:var(--gold)}nav svg{width:22px;height:22px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.stat{background:var(--s2);border-radius:3px;padding:10px;min-width:0}.stat b{display:block;font-size:14px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{position:fixed;bottom:0;left:0;right:0;background:#0A0A0A;border-top:1px solid var(--line);display:flex;padding:8px 6px 22px;z-index:6}
+nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:700;color:var(--dim);text-decoration:none;padding:6px 0;letter-spacing:.04em}
+nav a.on{color:var(--amb)}nav svg{width:22px;height:22px}
 .tab{display:none}.tab.on{display:block}
+/* özet */
+.hero>b{font-size:30px;font-weight:800;letter-spacing:-.04em;display:block;margin:2px 0}
+.poz{padding:12px 0;border-top:1px solid var(--line)}.poz:first-child{border-top:0;padding-top:0}
+.poz .ust{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.sbar{position:relative;height:8px;border-radius:2px;background:var(--s2);margin:10px 0 6px}
+.sbar i{position:absolute;top:0;bottom:0;border-radius:2px}
+.sbar em{position:absolute;top:-3px;width:3px;height:14px;border-radius:1px}
+.salt{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--mut)}
 /* radar */
-.radar{width:84px;height:84px;border-radius:50%;flex:none;position:relative;background:radial-gradient(circle,rgba(233,185,73,.10) 0 30%,transparent 31%),radial-gradient(circle,transparent 0 58%,rgba(233,185,73,.25) 59% 60%,transparent 61%);border:1.5px solid rgba(233,185,73,.45)}
-.radar::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,rgba(233,185,73,.55),transparent 70deg)}
-.radar i{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--up);box-shadow:0 0 8px var(--up);z-index:1}
+.radar{width:80px;height:80px;border-radius:50%;flex:none;position:relative;background:radial-gradient(circle,rgba(245,165,36,.10) 0 30%,transparent 31%),radial-gradient(circle,transparent 0 58%,rgba(245,165,36,.25) 59% 60%,transparent 61%);border:1.5px solid rgba(245,165,36,.45)}
+.radar::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,rgba(245,165,36,.5),transparent 70deg)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.chip{font-size:12px;padding:5px 9px;border-radius:8px;background:var(--s2);color:var(--mut);border:1px solid var(--line)}
-.opp{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:12px 0;border-top:1px solid var(--line)}
-.opp:first-of-type{border-top:0;padding-top:0}
-.opp .s{font-weight:700;font-size:16px}.opp .n{font-size:12px;color:var(--mut)}
-.bar{height:6px;border-radius:3px;background:var(--s2);overflow:hidden;grid-column:1/3;margin-top:8px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--up))}
-.warn{display:flex;gap:10px;background:rgba(233,185,73,.08);border:1px solid rgba(233,185,73,.25);border-radius:12px;padding:10px 12px;font-size:13px;color:#E8D3A0}
-/* manuel */
-.search{display:flex;gap:8px}.search input{flex:1;min-width:0;background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:11px 12px;color:var(--tx);font-family:inherit;font-weight:600;font-size:15px}
-.seg{display:flex;background:var(--s2);border-radius:10px;padding:3px;margin:12px 0}
-.seg span{flex:1;text-align:center;font-size:13px;font-weight:600;padding:7px 0;border-radius:8px;color:var(--mut)}.seg .on{background:var(--s1);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.4)}
-.leg{display:flex;gap:12px;font-size:12px;color:var(--mut);margin-bottom:6px}.leg i{display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
-.ind{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
-.verdict{display:flex;align-items:center;gap:12px;background:var(--upbg);border:1px solid rgba(43,209,126,.3);border-radius:14px;padding:14px}
-.score{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:17px;background:conic-gradient(var(--up) 0 72%,var(--s2) 72% 100%);position:relative}
-.score span{position:relative;z-index:1}.score::before{content:"";position:absolute;inset:5px;border-radius:50%;background:#0F1A16}
-/* hesap */
-.hero > b{font-size:32px;font-weight:750;letter-spacing:-.02em;display:block;margin:4px 0 2px}
-.toggle{display:flex;align-items:center;justify-content:space-between;background:var(--s2);border-radius:14px;padding:14px;border:1px solid var(--line)}
-.sw{width:50px;height:30px;border-radius:99px;background:#2A3242;position:relative;flex:none}.sw::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:.2s}
-.sw.on{background:var(--up)}.sw.on::after{left:23px}
-.risk{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
-.risk div{font-size:12px;color:var(--mut);background:var(--s2);border-radius:10px;padding:9px 10px}.risk b{display:block;color:var(--tx);font-size:14px}
-.empty{color:var(--mut);font-size:14px;text-align:center;padding:14px 0}
-.note{font-size:12px;color:var(--dim);text-align:center;padding:8px 8px 0;line-height:1.5}
-
-.ticker{overflow-x:auto;scrollbar-width:none}.ticker::-webkit-scrollbar{display:none}
-.search input{text-transform:uppercase}
+.chip{font-size:11px;padding:4px 8px;border-radius:2px;background:var(--s2);color:var(--mut);border:1px solid var(--line)}
+.opp{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:11px 0;border-top:1px solid var(--line)}
+.opp:first-child{border-top:0;padding-top:0}
+.opp .s{font-weight:800;font-size:14px}.opp .n{font-size:11px;color:var(--mut)}
+.bar{height:4px;border-radius:1px;background:var(--s2);overflow:hidden;grid-column:1/3;margin-top:8px}.bar i{display:block;height:100%;background:var(--amb)}
+.warn{display:flex;gap:10px;background:var(--ambbg);border:1px solid rgba(245,165,36,.3);border-radius:3px;padding:10px 12px;font-size:12px;color:#E9D7B0}
+.warn svg{flex:none;width:16px;height:16px;margin-top:1px;color:var(--amb)}
+/* analiz */
+.search{display:flex;gap:8px}.search input{flex:1;min-width:0;background:var(--s2);border:1px solid var(--line);border-radius:3px;padding:11px 12px;color:var(--tx);font-weight:700;font-size:14px;font-family:inherit;text-transform:uppercase}
+.seg{display:flex;background:var(--s2);border-radius:3px;padding:3px;margin:12px 0}
+.seg span{flex:1;text-align:center;font-size:12px;font-weight:700;padding:7px 0;border-radius:2px;color:var(--mut)}.seg .on{background:var(--amb);color:#050505}
+.leg{display:flex;gap:10px;font-size:11px;color:var(--mut);margin-bottom:6px;flex-wrap:wrap}.leg i{display:inline-block;width:10px;height:3px;margin-right:5px;vertical-align:middle}
+.ind{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.ind .stat .tag{display:inline-block;margin-top:4px}
+.verdict{display:flex;align-items:center;gap:12px;background:var(--upbg);border:1px solid rgba(61,220,132,.3);border-radius:4px;padding:14px}
+.score{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:16px;position:relative;flex:none}
+.score span{position:relative;z-index:1}.score::before{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--s1)}
 .sel{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-top:10px}.sel::-webkit-scrollbar{display:none}
-.sel span{flex:none;font-size:12px;font-weight:600;padding:6px 10px;border-radius:8px;background:var(--s2);color:var(--mut);border:1px solid var(--line)}
-.sel span.on{color:var(--gold);border-color:rgba(233,185,73,.5)}
+.sel span{flex:none;font-size:11px;font-weight:700;padding:6px 9px;border-radius:2px;background:var(--s2);color:var(--mut);border:1px solid var(--line)}
+.sel span.on{color:var(--amb);border-color:rgba(245,165,36,.6)}
+/* işlemler */
+.toggle{display:flex;align-items:center;justify-content:space-between;background:var(--s2);border-radius:3px;padding:12px;border:1px solid var(--line);gap:10px}
+.sw{width:46px;height:26px;border-radius:2px;background:#2A2A2A;position:relative;flex:none}.sw::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:1px;background:var(--tx);transition:.2s}
+.sw.on{background:var(--up)}.sw.on::after{left:23px;background:#050505}
+.risk{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:10px}
+.risk div{font-size:11px;color:var(--mut);background:var(--s2);border-radius:3px;padding:8px 10px}.risk b{display:block;color:var(--tx);font-size:12px}
 details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
-.log{font:12px/1.55 ui-monospace,Menlo,monospace;color:var(--mut);white-space:pre-wrap;word-break:break-word;margin-top:10px}
-.mini{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.mini:first-child{border-top:0}
-.mini .pb{flex:1;height:5px;border-radius:3px;background:var(--s2);overflow:hidden}.mini .pb i{display:block;height:100%;background:var(--dim)}
-.sw.kilit{opacity:.9}
+.log{font-size:11px;line-height:1.55;color:var(--mut);white-space:pre-wrap;word-break:break-word;margin-top:10px}
+.mini{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}.mini:first-child{border-top:0}
+.mini .pb{flex:1;height:4px;border-radius:1px;background:var(--s2);overflow:hidden}.mini .pb i{display:block;height:100%;background:var(--dim)}
+.empty{color:var(--mut);font-size:12px;text-align:center;padding:12px 0}
+.note{font-size:11px;color:var(--dim);text-align:center;padding:8px 8px 0;line-height:1.5}
 </style></head><body>
 
-<header><div class="logo">US</div><div class="ttl"><b>ABD Momentum</b><span>Paper trading · Alpaca</span></div>
-<div class="pill kapali" id="pill"><span class="dot"></span><span id="pill-t">Yükleniyor</span></div></header>
+<header><div class="logo">US</div><div class="ttl"><b>ABD MOMENTUM</b><span>PAPER · ALPACA</span></div>
+<div class="pill kapali" id="pill"><span class="dot"></span><span id="pill-t">YÜKLENİYOR</span></div></header>
 <div class="ticker num" id="ticker"></div>
 
 <main>
+<section class="tab" id="ozet">
+ <div class="card hero">
+  <div class="lbl">DEMO HESAP DEĞERİ</div><b class="num" id="h-deger">—</b>
+  <div class="num" id="h-gun" style="font-size:12px">—</div>
+  <svg id="h-grafik" viewBox="0 0 300 50" preserveAspectRatio="none" style="width:100%;height:50px;margin-top:10px"></svg>
+  <div class="grid3" style="margin-top:10px">
+   <div class="stat"><span class="lbl">NAKİT</span><b class="num" id="h-nakit">—</b></div>
+   <div class="stat"><span class="lbl">POZİSYON</span><b class="num" id="h-poz">—</b></div>
+   <div class="stat"><span class="lbl">BOT</span><b id="h-bot">—</b></div>
+  </div>
+ </div>
+ <div class="card"><div class="h"><h2>Açık pozisyonlar</h2><small id="poz-say">—</small></div><div id="pozlar"></div></div>
+ <div class="card"><div class="h"><h2>Radar · fırsatlar</h2><a href="#radar" id="tumu">Tümü ›</a></div><div id="ozet-firsat"></div></div>
+ <div id="bayat"></div>
+ <p class="note">Sadece paper (sanal) hesap · Gerçek para kullanılmaz</p>
+</section>
+
 <section class="tab" id="radar">
  <div class="card">
-  <div style="display:flex;gap:16px;align-items:center">
-   <div class="radar" id="radar-anim"></div>
+  <div style="display:flex;gap:14px;align-items:center">
+   <div class="radar"></div>
    <div style="flex:1;min-width:0">
     <span class="tag up" id="oto-tag">● OTONOM AKTİF</span>
-    <div style="font-size:17px;font-weight:650;margin-top:8px">Her 5 dakikada tarama</div>
+    <div style="font-size:14px;font-weight:700;margin-top:8px">Her 2 dakikada tarama</div>
     <div class="lbl num" id="son-tarama">—</div>
    </div>
   </div>
   <div class="chips" id="kural-chips"></div>
   <div class="warn" id="radar-isabet" style="margin-top:12px;display:none"></div>
-  <button class="btn g" style="width:100%;margin-top:12px" onclick="yukle(true)">Yenile</button>
+  <button class="btn g" style="width:100%;margin-top:12px" onclick="yukle(true)">YENİLE</button>
  </div>
  <div class="card"><div class="h"><h2>Fırsat hisseleri</h2><small id="firsat-say">—</small></div><div id="firsatlar"></div></div>
  <div class="card"><details><summary class="h" style="margin:0"><h2>Tüm hisseler</h2><small>puana göre ▸</small></summary><div id="tum" style="margin-top:12px"></div></details></div>
- <div id="bayat"></div>
  <p class="note">Anlık veri IEX'ten gelir; IEX tüm ABD hacminin bir kısmıdır. Doğruluk testi tam piyasa verisiyle yapılır.</p>
 </section>
 
 <section class="tab" id="manuel">
  <div class="card">
-  <div class="search"><input id="sembol" value="NVDA" autocomplete="off" enterkeyhint="go"><button class="btn p" onclick="analizEt()">Analiz et</button></div>
+  <div class="search"><input id="sembol" value="NVDA" autocomplete="off" enterkeyhint="go" aria-label="Hisse sembolü"><button class="btn p" onclick="analizEt()">ANALİZ</button></div>
   <div class="sel" id="sembol-sec"></div>
   <div id="analiz-hata" class="empty" style="display:none"></div>
   <div id="analiz-govde">
    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px">
-    <div><div class="lbl" id="a-ad">—</div><div class="num" style="font-size:26px;font-weight:750" id="fiyat">—</div></div>
-    <div class="num" style="font-weight:650" id="fdeg">—</div></div>
+    <div><div class="lbl" id="a-ad">—</div><div class="num" style="font-size:24px;font-weight:800;letter-spacing:-.03em" id="fiyat">—</div></div>
+    <div class="num" style="font-weight:700" id="fdeg">—</div></div>
    <div class="seg" id="seg"><span data-tf="5" class="on">5 dk</span><span data-tf="15">15 dk</span><span data-tf="30">30 dk</span><span data-tf="60">60 dk</span></div>
-   <div class="leg"><span><i style="background:var(--blue)"></i>EMA 9</span><span><i style="background:var(--gold)"></i>EMA 21</span><span><i style="background:#B488FF"></i>EMA 50</span><span style="margin-left:auto"><b class="up">▲</b> AL <b class="dn">▼</b> SAT</span></div>
+   <div class="leg"><span><i style="background:#22D3EE"></i>EMA 9</span><span><i style="background:#F5A524"></i>EMA 21</span><span><i style="background:#B488FF"></i>EMA 50</span><span style="margin-left:auto"><b class="up">▲</b> AL <b class="dn">▼</b> SAT</span></div>
    <svg id="chart" viewBox="0 0 340 240" style="width:100%;height:240px;display:block"></svg>
    <div class="lbl num" id="chart-alt" style="text-align:right"></div>
   </div>
@@ -128,43 +151,34 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
   </div>
   <div class="verdict" id="verdict"><div class="score" id="score"><span id="puan">—</span></div><div><b id="v-baslik">—</b><div class="lbl" id="v-alt">—</div></div></div>
   <div class="ind" id="ind"></div>
-  <div class="card" style="margin-top:12px"><div class="h"><h2>Analiz yorumu</h2><small>otomatik</small></div>
-   <div id="yorum" style="font-size:14px;line-height:1.6;color:#C9D1DF"></div></div>
+  <div class="card" style="margin-top:10px"><div class="h"><h2>Analiz yorumu</h2><small>otomatik</small></div>
+   <div id="yorum" style="font-size:12px;line-height:1.65;color:#CFC9BA"></div></div>
  </div>
 </section>
 
-<section class="tab" id="hesap">
- <div class="card hero">
-  <div class="lbl">Demo hesap değeri</div><b class="num" id="h-deger">—</b>
-  <span class="num" id="h-gun">—</span>
-  <svg id="h-grafik" viewBox="0 0 300 60" preserveAspectRatio="none" style="width:100%;height:60px;margin-top:12px"></svg>
-  <div class="grid2" style="margin-top:12px">
-   <div class="stat"><span class="lbl">Kullanılabilir nakit</span><b class="num" id="h-nakit">—</b></div>
-   <div class="stat"><span class="lbl">Alım gücü</span><b class="num" id="h-alim">—</b></div>
-  </div>
- </div>
- <div class="card">
-  <div class="toggle"><div><b>Otomatik al-sat</b><div class="lbl" id="oto-alt">—</div></div><div class="sw kilit" id="oto-sw"></div></div>
-  <div class="risk num" id="risk"></div>
-  <div class="warn" style="margin-top:12px"><span>ℹ️</span><div>Kâr-al ve zarar-kes emirleri alımla birlikte Alpaca'ya gönderilir; bot kapalıyken de çalışır. Ayarları değiştirmek için ayar dosyasını kullan.</div></div>
- </div>
- <div class="card"><div class="h"><h2>Portföy</h2><small id="poz-say">—</small></div><div id="pozlar"></div></div>
+<section class="tab" id="islemler">
+ <div class="card"><div class="h"><h2>Bugünün işlemleri</h2><small id="isl-say">—</small></div><div id="islem-liste"></div></div>
  <div class="card"><div class="h"><h2>Açık emirler</h2><small id="emir-say">—</small></div><div id="emirler"></div></div>
- <div class="card"><div class="h"><h2>Bugünün işlemleri</h2><small id="isl-say">—</small></div><div id="islemler"></div></div>
+ <div class="card">
+  <div class="h"><h2>Bot kuralları</h2></div>
+  <div class="toggle"><div><b>Otomatik al-sat</b><div class="lbl" id="oto-alt">—</div></div><div class="sw" id="oto-sw" role="img" aria-label="Otomatik al-sat durumu"></div></div>
+  <div class="risk num" id="risk"></div>
+  <div class="warn" style="margin-top:10px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Çıkış takip eden stopla yapılır: hisse yükseldikçe stop da yükselir, asla inmez. Maliyet geçilince pozisyon zararla kapanmaz. Kapanışa 20 dakika kala tüm pozisyonlar satılır.</div></div>
+ </div>
  <div class="card"><details><summary class="h" style="margin:0"><h2>Son çalışma kaydı</h2><small id="kayit-z">▸</small></summary><div class="log" id="kayit"></div></details></div>
- <p class="note">Sadece paper (sanal) hesap · Gerçek para kullanılmaz</p>
 </section>
 </main>
 
 <nav>
- <a href="#" data-t="radar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12 19 6"/></svg>Radar</a>
- <a href="#" data-t="manuel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-5 3 3 5-6"/></svg>Analiz</a>
- <a href="#" data-t="hesap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M16 12h2M3 10h18"/></svg>Hesap</a>
+ <a href="#" data-t="ozet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>ÖZET</a>
+ <a href="#" data-t="radar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12 19 6"/></svg>RADAR</a>
+ <a href="#" data-t="manuel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-5 3 3 5-6"/></svg>ANALİZ</a>
+ <a href="#" data-t="islemler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>İŞLEMLER</a>
 </nav>
 
 <script>
 const tg=window.Telegram&&Telegram.WebApp;
-if(tg){try{tg.ready();tg.expand();tg.setHeaderColor('#0A0D13');tg.setBackgroundColor('#0A0D13')}catch(e){}}
+if(tg){try{tg.ready();tg.expand();tg.setHeaderColor('#050505');tg.setBackgroundColor('#050505')}catch(e){}}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const tr=(v,d=2)=>Number(v).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});
@@ -173,20 +187,27 @@ const sg=(v,d=2)=>(v>0?'+':v<0?'−':'')+tr(Math.abs(v),d);
 const rk=v=>v>0?'up':v<0?'dn':'mut';
 const ist=iso=>new Date(iso).toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit'});
 const istTam=iso=>new Date(iso).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
+const UYARI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg>';
 let P=null,A=null,TF=5;
+const SEKMELER=['ozet','radar','manuel','islemler'];
 
 function show(t){document.querySelectorAll('.tab').forEach(e=>e.classList.toggle('on',e.id===t));
  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.t===t));
  try{localStorage.setItem('sekme',t)}catch(e){} scrollTo(0,0)}
 document.querySelectorAll('nav a').forEach(a=>a.onclick=e=>{e.preventDefault();tg&&tg.HapticFeedback&&tg.HapticFeedback.selectionChanged();show(a.dataset.t)});
+$('tumu').onclick=e=>{e.preventDefault();show('radar')};
 document.querySelectorAll('#seg span').forEach(s=>s.onclick=()=>{TF=+s.dataset.tf;document.querySelectorAll('#seg span').forEach(x=>x.classList.toggle('on',x===s));analizEt()});
 $('sembol').addEventListener('keydown',e=>{if(e.key==='Enter'){e.target.blur();analizEt()}});
+
+const firsatSatir=x=>`<div class="opp"><div><span class="s">${esc(x.Hisse)}</span> <span class="tag ${x.Etiket==='AL'?'up':'bl'}">${esc(x.Etiket)}</span><div class="n">${esc(x.Gerekce)}</div></div>
+   <div style="text-align:right" class="num"><b>${x.Fiyat}</b><div class="${rk(x['Gun%'])}" style="font-size:11px">${sg(x['Gun%'],2)}% <span class="mut">gün</span></div></div>
+   <div class="bar"><i style="width:${Math.min(100,x.Puan)}%"></i></div></div>`;
 
 /* ------------------------------------------------ RADAR */
 function radarCiz(){
  const t=P.tarama||[],k=P.kurallar||{};
  $('pill').className='pill '+(P.piyasa_acik?'acik':'kapali');
- $('pill-t').textContent=P.piyasa_acik?'Piyasa açık':'Piyasa kapalı';
+ $('pill-t').textContent=P.piyasa_acik?'AÇIK':'KAPALI '+new Date(P.sonraki_acilis).toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit'});
  $('ticker').innerHTML=t.slice().sort((a,b)=>Math.abs(b['Gun%'])-Math.abs(a['Gun%'])).map(x=>
   `<div class="tk"><b>${esc(x.Hisse)}</b>${x.Fiyat} <span class="${x['Gun%']>=0?'u':'d'}">${sg(x['Gun%'],1)}%</span></div>`).join('');
  $('oto-tag').className='tag '+(P.otomatik?'up':'bl');
@@ -196,41 +217,58 @@ function radarCiz(){
  $('kural-chips').innerHTML=[`Hacim ≥ ${tr(k.hacim,0)}x`,`15 dk ≥ %${tr(k.yukselis,1)}`,'EMA 9 > 21','VWAP üstü','Zirve kırılımı'].map(c=>`<span class="chip">${c}</span>`).join('');
  const dr=P.dogruluk&&P.dogruluk.radar;
  if(dr&&dr.isabet!=null){$('radar-isabet').style.display='flex';
-  $('radar-isabet').innerHTML=`<span>🎯</span><div><b>AL sinyalinin 1 yıllık isabeti: %${tr(dr.isabet,0)}</b> (${tr(dr.adet,0)} sinyal, 30 dk sonra ortalama ${sg(dr.ort,2)}%). ${dr.isabet<53?'Yazı-turadan belirgin şekilde iyi değil; sinyalleri temkinli yorumla.':'Rastgeleden iyi görünüyor.'}</div>`}
+  $('radar-isabet').innerHTML=`${UYARI}<div><b>AL sinyalinin 1 yıllık isabeti: %${tr(dr.isabet,0)}</b> (${tr(dr.adet,0)} sinyal, 30 dk sonra ortalama ${sg(dr.ort,2)}%). ${dr.isabet<53?'Yazı-turadan belirgin şekilde iyi değil; sinyalleri temkinli yorumla.':'Rastgeleden iyi görünüyor.'}</div>`}
  const f=t.filter(x=>x.Etiket);
  $('firsat-say').textContent=f.length+' hisse';
- $('firsatlar').innerHTML=f.length?f.map(x=>`<div class="opp"><div><span class="s">${esc(x.Hisse)}</span> <span class="tag ${x.Etiket==='AL'?'up':'bl'}">${x.Etiket}</span><div class="n">${esc(x.Gerekce)}</div></div>
-   <div style="text-align:right" class="num"><b>${x.Fiyat}</b><div class="${rk(x['15dk%'])}" style="font-size:13px">${sg(x['15dk%'])}% <span class="mut">15 dk</span></div></div>
-   <div class="bar"><i style="width:${Math.min(100,x.Puan)}%"></i></div></div>`).join('')
-  :`<div class="empty">Şu an eşiklere uyan fırsat yok.<br><span style="font-size:12px">En yüksek puanlı aday: ${t[0]?esc(t[0].Hisse)+' ('+t[0].Puan+')':'—'}</span></div>`;
- $('tum').innerHTML=t.map(x=>`<div class="mini"><b style="width:52px">${esc(x.Hisse)}</b><span class="num mut" style="width:44px;font-size:12px">${tr(x.HacimX,1)}x</span>
-   <div class="pb"><i style="width:${x.Puan}%;background:${x.Etiket==='AL'?'var(--up)':x.Etiket?'var(--blue)':'var(--dim)'}"></i></div><span class="num" style="width:26px;text-align:right;font-size:13px">${x.Puan}</span></div>`).join('');
- $('bayat').innerHTML=(P.piyasa_acik&&dk>15)?`<div class="warn"><span>⚠️</span><div><b>Veri ${dk} dakikadır güncellenmedi.</b> GitHub zamanlaması gecikmiş olabilir; birkaç dakika içinde düzelmezse Actions sayfasını kontrol et.</div></div>`:'';
+ const bos=`<div class="empty">Şu an eşiklere uyan fırsat yok.<br><span style="font-size:11px">En yüksek puanlı aday: ${t[0]?esc(t[0].Hisse)+' ('+t[0].Puan+')':'—'}</span></div>`;
+ $('firsatlar').innerHTML=f.length?f.map(firsatSatir).join(''):bos;
+ $('ozet-firsat').innerHTML=f.length?f.slice(0,3).map(firsatSatir).join(''):bos;
+ $('tumu').textContent=f.length>3?`Tümü (${f.length}) ›`:'Radar ›';
+ $('tum').innerHTML=t.map(x=>`<div class="mini"><b style="width:52px">${esc(x.Hisse)}</b><span class="num mut" style="width:48px;font-size:11px">${tr(x.HacimX,1)}x</span>
+   <div class="pb"><i style="width:${x.Puan}%;background:${x.Etiket==='AL'?'var(--up)':x.Etiket?'var(--blue)':'var(--dim)'}"></i></div><span class="num" style="width:28px;text-align:right;font-size:12px">${x.Puan}</span></div>`).join('');
+ $('bayat').innerHTML=(P.piyasa_acik&&dk>15)?`<div class="warn" style="margin-bottom:10px">${UYARI}<div><b>Veri ${dk} dakikadır güncellenmedi.</b> GitHub zamanlaması gecikmiş olabilir; birkaç dakika içinde düzelmezse Actions sayfasını kontrol et.</div></div>`:'';
 }
 
-/* ------------------------------------------------ HESAP */
-function hesapCiz(){
+/* ------------------------------------------------ ÖZET */
+function pozSatir(x){
+ let alt='';
+ if(x.stop!=null){
+  const tepe=x.tepe||Math.max(x.simdi,x.giris),lo=Math.min(x.stop,x.giris,x.simdi),hi=Math.max(tepe,x.simdi,x.giris),r=(hi-lo)||1,p=v=>((v-lo)/r*94+3).toFixed(1);
+  const tepeY=(tepe/x.giris-1)*100;
+  alt=`<div class="sbar"><i style="left:${p(Math.min(x.giris,x.simdi))}%;width:${Math.abs(p(x.simdi)-p(x.giris)).toFixed(1)}%;background:${x.simdi>=x.giris?'var(--up)':'var(--dn)'}"></i>
+   <em style="left:${p(x.giris)}%;background:var(--tx)"></em><em style="left:${p(x.stop)}%;background:var(--amb)"></em></div>
+   <div class="salt num"><span><span style="color:var(--amb)">■</span> Stop ${x.stop} (${sg(x.stop_yuzde)}%)${x.kilit?' · kilitli':''}</span><span>Zirve ${sg(tepeY)}%</span></div>`}
+ return `<div class="poz"><div class="ust"><div><b style="font-size:15px">${esc(x.hisse)}</b><div class="lbl num">${tr(x.adet,0)} adet · giriş ${x.giris}</div></div>
+  <div class="num" style="text-align:right"><b style="font-size:15px">${x.simdi}</b><div class="${rk(x.kz)}" style="font-size:11px;font-weight:700">${sg(x.kz)} $ (${sg(x.kz_yuzde)}%)</div></div></div>${alt}</div>`}
+
+function ozetCiz(){
  $('h-deger').textContent=usd(P.hesap);
  const top=P.hesap-(P.baslangic||P.hesap);
  $('h-gun').innerHTML=`<span class="${rk(P.gunluk_kz)}">${sg(P.gunluk_kz)} $ (${sg(P.gunluk_yuzde)}%) bugün</span> <span class="mut">· başlangıca göre ${sg(top)} $</span>`;
- $('h-nakit').textContent=usd(P.nakit);$('h-alim').textContent=usd(P.alim_gucu);
+ $('h-nakit').textContent=usd(P.nakit);
+ const pz=P.pozisyonlar||[],mx=(P.risk||{})['En fazla hisse'];
+ $('h-poz').textContent=pz.length+(mx?' / '+mx:'');
+ $('h-bot').textContent=P.otomatik?'Otonom':'Sinyal';$('h-bot').className=P.otomatik?'up':'';
  const g=Object.values(P.gecmis||{}),sv=$('h-grafik');
- if(g.length>1){const mn=Math.min(...g),mx=Math.max(...g),r=mx-mn||1,pts=g.map((v,i)=>[i/(g.length-1)*300,52-(v-mn)/r*44]);
-  const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' '),c=g[g.length-1]>=g[0]?'#2BD17E':'#FF5C5C';
-  sv.innerHTML=`<path d="${d} L300 60 L0 60Z" fill="${c}" opacity=".12"/><path d="${d}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/>`;sv.style.display='block'}
- else{sv.innerHTML=`<text x="150" y="34" text-anchor="middle" font-size="11" fill="#5E6779">Grafik birkaç gün sonra oluşacak</text>`}
- $('oto-sw').className='sw kilit'+(P.otomatik?' on':'');
+ if(g.length>1){const mn=Math.min(...g),mx2=Math.max(...g),r=mx2-mn||1,pts=g.map((v,i)=>[i/(g.length-1)*300,44-(v-mn)/r*38]);
+  const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' '),c=g[g.length-1]>=g[0]?'#3DDC84':'#FF5F56';
+  sv.innerHTML=`<path d="${d} L300 50 L0 50Z" fill="${c}" opacity=".10"/><path d="${d}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/>`}
+ else{sv.innerHTML=`<text x="150" y="30" text-anchor="middle" font-size="10" font-family="JetBrains Mono,monospace" fill="#7A7466">Grafik birkaç gün sonra oluşacak</text>`}
+ $('poz-say').textContent=pz.length+' pozisyon';
+ $('pozlar').innerHTML=pz.length?pz.map(pozSatir).join(''):'<div class="empty">Açık pozisyon yok</div>';
+}
+
+/* ------------------------------------------------ İŞLEMLER */
+function islemCiz(){
+ $('oto-sw').className='sw'+(P.otomatik?' on':'');
  $('oto-alt').textContent=P.otomatik?'Açık · bot sinyallerde kendisi alım yapıyor':'Kapalı · sinyaller sadece bildiriliyor';
  $('risk').innerHTML=Object.entries(P.risk||{}).map(([k,v])=>`<div>${esc(k)}<b>${esc(v)}</b></div>`).join('');
- const pz=P.pozisyonlar||[];$('poz-say').textContent=pz.length+' pozisyon';
- $('pozlar').innerHTML=pz.length?pz.map(x=>`<div class="row"><div><b>${esc(x.hisse)}</b><div class="lbl num">${tr(x.adet,0)} adet · giriş ${x.giris}</div>${x.stop!=null?`<div class="lbl num">🎯 hedef ${x.hedef} (+${tr(x.hedef_yuzde,1)}%) · ${x.kilit?'🔒':'🛑'} stop ${x.stop} (${sg(x.stop_yuzde)}%)</div>`:''}</div>
-  <div class="num" style="text-align:right">${x.simdi}<div class="${rk(x.kz)}" style="font-size:13px">${sg(x.kz)} $ (${sg(x.kz_yuzde)}%)</div></div></div>`).join(''):'<div class="empty">Açık pozisyon yok</div>';
  const em=P.acik_emirler||[];$('emir-say').textContent=em.length;
- $('emirler').innerHTML=em.length?em.map(x=>`<div class="row"><div><span class="tag ${x.yon==='AL'?'up':'dn'}">${x.yon}</span> <b>${esc(x.hisse)}</b><div class="lbl">${x.tur==='limit'?'Kâr al':x.tur==='stop'?'Zarar kes':esc(x.tur)}</div></div>
+ $('emirler').innerHTML=em.length?em.map(x=>`<div class="row"><div><span class="tag ${x.yon==='AL'?'up':'dn'}">${x.yon}</span> <b>${esc(x.hisse)}</b><div class="lbl">${x.tur==='limit'?'Limit':x.tur==='stop'?'Stop':esc(x.tur)}</div></div>
   <div class="num" style="text-align:right">${tr(x.adet,0)} × ${x.fiyat||'piyasa'}</div></div>`).join(''):'<div class="empty">Bekleyen emir yok</div>';
  const is=P.islemler||[];$('isl-say').textContent=is.length+' işlem';
  const giris={};
- $('islemler').innerHTML=is.length?is.map(x=>{let ek='';if(x.yon==='AL')giris[x.hisse]=x.fiyat;else if(giris[x.hisse]){const y=(x.fiyat/giris[x.hisse]-1)*100;ek=`<div class="${rk(y)}" style="font-size:12px">${sg(y)}%</div>`}
+ $('islem-liste').innerHTML=is.length?is.map(x=>{let ek='';if(x.yon==='AL')giris[x.hisse]=x.fiyat;else if(giris[x.hisse]){const y=(x.fiyat/giris[x.hisse]-1)*100;ek=`<div class="${rk(y)}" style="font-size:11px">${sg(y)}%</div>`}
   return `<div class="row"><div><span class="tag ${x.yon==='AL'?'up':'dn'}">${x.yon}</span> <b>${esc(x.hisse)}</b><div class="lbl num">${x.zaman} NY · ${tr(x.adet,0)} adet</div></div><div class="num" style="text-align:right">${x.fiyat}${ek}</div></div>`}).reverse().join(''):'<div class="empty">Bugün işlem yok</div>';
  $('kayit').textContent=(P.kayit||[]).join('\n');$('kayit-z').textContent=ist(P.guncelleme)+' ▸';
 }
@@ -267,15 +305,15 @@ function analizEt(){
  // görünür pencere: son 80 mum (EMA'lar öncesinden ısınmış olur)
  const B=Math.max(0,N-80),V=N-B,W=340/V,H=240;
  const lo=Math.min(...d.l.slice(B)),hi=Math.max(...d.h.slice(B)),pad=(hi-lo)*.12||1,mn=lo-pad,mx=hi+pad,Y=q=>H-10-(q-mn)/(mx-mn)*(H-20),X=i=>(i-B)*W+W/2;
- let g='';for(let i=0;i<5;i++)g+=`<line x1="0" x2="340" y1="${10+i*55}" y2="${10+i*55}" stroke="#1C2330"/>`;
- for(let i=B+1;i<N;i++)if(d.gun[i]!==d.gun[i-1])g+=`<line x1="${X(i)-W/2}" x2="${X(i)-W/2}" y1="0" y2="${H}" stroke="#2A3242" stroke-dasharray="2 3"/><text x="${X(i)-W/2+3}" y="10" font-size="8" fill="#5E6779">${d.gun[i]}</text>`;
+ let g='';for(let i=0;i<5;i++)g+=`<line x1="0" x2="340" y1="${10+i*55}" y2="${10+i*55}" stroke="#1A1A1A"/>`;
+ for(let i=B+1;i<N;i++)if(d.gun[i]!==d.gun[i-1])g+=`<line x1="${X(i)-W/2}" x2="${X(i)-W/2}" y1="0" y2="${H}" stroke="#2A2A2A" stroke-dasharray="2 3"/><text x="${X(i)-W/2+3}" y="10" font-size="8" font-family="JetBrains Mono,monospace" fill="#7A7466">${d.gun[i]}</text>`;
  const yol=a=>a.slice(B).map((q,k)=>(k?'L':'M')+X(k+B).toFixed(1)+' '+Y(q).toFixed(1)).join(' ');
- g+=`<path d="${yol(vwap)}" fill="none" stroke="#8A94A8" stroke-width="1" stroke-dasharray="3 3"/>`;
- for(let i=B;i<N;i++){const up=d.c[i]>=d.o[i],col=up?'#2BD17E':'#FF5C5C',x=X(i);g+=`<line x1="${x}" x2="${x}" y1="${Y(d.h[i])}" y2="${Y(d.l[i])}" stroke="${col}" stroke-width=".8"/><rect x="${x-W*.33}" y="${Y(Math.max(d.o[i],d.c[i]))}" width="${W*.66}" height="${Math.max(1,Math.abs(Y(d.o[i])-Y(d.c[i])))}" fill="${col}"/>`}
- [[e9,'#5B9BFF'],[e21,'#E9B949'],[e50,'#B488FF']].forEach(([a,c])=>g+=`<path d="${yol(a)}" fill="none" stroke="${c}" stroke-width="1.5"/>`);
- sin.filter(x=>x.i>=B).forEach(x=>{const cx=X(x.i),A2=x.tip==='AL',col=A2?'#2BD17E':'#FF5C5C',y=A2?Y(d.l[x.i])+9:Y(d.h[x.i])-9;
+ g+=`<path d="${yol(vwap)}" fill="none" stroke="#8C8677" stroke-width="1" stroke-dasharray="3 3"/>`;
+ for(let i=B;i<N;i++){const up=d.c[i]>=d.o[i],col=up?'#3DDC84':'#FF5F56',x=X(i);g+=`<line x1="${x}" x2="${x}" y1="${Y(d.h[i])}" y2="${Y(d.l[i])}" stroke="${col}" stroke-width=".8"/><rect x="${x-W*.33}" y="${Y(Math.max(d.o[i],d.c[i]))}" width="${W*.66}" height="${Math.max(1,Math.abs(Y(d.o[i])-Y(d.c[i])))}" fill="${col}"/>`}
+ [[e9,'#22D3EE'],[e21,'#F5A524'],[e50,'#B488FF']].forEach(([a,c])=>g+=`<path d="${yol(a)}" fill="none" stroke="${c}" stroke-width="1.5"/>`);
+ sin.filter(x=>x.i>=B).forEach(x=>{const cx=X(x.i),A2=x.tip==='AL',col=A2?'#3DDC84':'#FF5F56',y=A2?Y(d.l[x.i])+9:Y(d.h[x.i])-9;
   g+=A2?`<path d="M${cx} ${y-5} l5 8 h-10z" fill="${col}"/>`:`<path d="M${cx} ${y+5} l5 -8 h-10z" fill="${col}"/>`;
-  const lab=x.dogru===undefined?(x.gece?'–':'…'):x.dogru?'✓':'✗';g+=`<text x="${cx}" y="${A2?y+16:y-9}" font-size="9" text-anchor="middle" font-weight="700" fill="${x.dogru===undefined?'#8A94A8':x.dogru?'#2BD17E':'#FF5C5C'}">${lab}</text>`});
+  const lab=x.dogru===undefined?(x.gece?'–':'…'):x.dogru?'✓':'✗';g+=`<text x="${cx}" y="${A2?y+16:y-9}" font-size="9" text-anchor="middle" font-weight="700" fill="${x.dogru===undefined?'#8C8677':x.dogru?'#3DDC84':'#FF5F56'}">${lab}</text>`});
  $('chart').innerHTML=g;$('chart-alt').textContent=`${d.t[B]} → ${d.t[N-1]} (NY) · ${TF} dk mum`;
  // fiyat başlığı
  const son=d.c[N-1],gunler=[...new Set(d.gun)],dun=d.c[d.gun.lastIndexOf(gunler[gunler.length-2])]||d.o[0],df=son-dun;
@@ -296,10 +334,10 @@ function analizEt(){
  const kosul=[son>e50[L],yukari,son>vw,rs>50&&rs<70,gh>1.2],ok=kosul.filter(Boolean).length,puan=Math.round(ok/5*100);
  const ss=sin[sin.length-1];
  $('puan').textContent=puan;
- const renk=puan>=60?'#2BD17E':puan<=40?'#FF5C5C':'#E9B949';
+ const renk=puan>=60?'#3DDC84':puan<=40?'#FF5F56':'#F5A524';
  $('score').style.background=`conic-gradient(${renk} 0 ${puan}%,var(--s2) ${puan}% 100%)`;
- $('verdict').style.background=puan>=60?'var(--upbg)':puan<=40?'var(--dnbg)':'rgba(233,185,73,.08)';
- $('verdict').style.borderColor=puan>=60?'rgba(43,209,126,.3)':puan<=40?'rgba(255,92,92,.3)':'rgba(233,185,73,.3)';
+ $('verdict').style.background=puan>=60?'var(--upbg)':puan<=40?'var(--dnbg)':'var(--ambbg)';
+ $('verdict').style.borderColor=puan>=60?'rgba(61,220,132,.3)':puan<=40?'rgba(255,95,86,.3)':'rgba(245,165,36,.3)';
  $('v-baslik').textContent=puan>=60?'Güçlü yükseliş momentumu':puan<=40?'Zayıf / düşüş eğilimi':'Kararsız';$('v-baslik').style.color=renk;
  $('v-alt').textContent=`5 koşuldan ${ok}'i olumlu · son sinyal: ${ss?ss.tip+' ('+d.t[ss.i].split(' ')[1]+')':'yok'}`;
  const vf=(son/vw-1)*100;
@@ -331,14 +369,14 @@ async function yukle(elle){
   const p=yeni(p1,p2),a=yeni(a1,a2);
   if(!p)throw new Error('veri yok');
   P=p;A=a;
-  radarCiz();hesapCiz();
-  if(A){const liste=Object.keys(A.hisseler);$('sembol-sec').innerHTML=liste.map(x=>`<span>${x}</span>`).join('');
+  radarCiz();ozetCiz();islemCiz();
+  if(A){const liste=Object.keys(A.hisseler);if(liste.length&&!A.hisseler[$('sembol').value.trim().toUpperCase()])$('sembol').value=liste[0];$('sembol-sec').innerHTML=liste.map(x=>`<span>${esc(x)}</span>`).join('');
    document.querySelectorAll('#sembol-sec span').forEach(x=>x.onclick=()=>{$('sembol').value=x.textContent;analizEt()});analizEt()}
   if(elle&&tg&&tg.HapticFeedback)tg.HapticFeedback.notificationOccurred('success');
- }catch(e){$('pill-t').textContent='Veri yok';$('firsatlar').innerHTML='<div class="empty">Henüz veri yok. Bot ilk kez çalıştığında burada görünecek.</div>'}
+ }catch(e){$('pill-t').textContent='VERİ YOK';const m='<div class="empty">Henüz veri yok. Bot ilk kez çalıştığında burada görünecek.</div>';$('firsatlar').innerHTML=m;$('ozet-firsat').innerHTML=m}
 }
 try{const s=localStorage.getItem('sembol');if(s)$('sembol').value=s}catch(e){}
-let ilk='radar';try{ilk=location.hash.slice(1)||localStorage.getItem('sekme')||'radar'}catch(e){}
-show(['radar','manuel','hesap'].includes(ilk)?ilk:'radar');
+let ilk='ozet';try{ilk=location.hash.slice(1)||localStorage.getItem('sekme')||'ozet';if(ilk==='hesap')ilk='ozet'}catch(e){}
+show(SEKMELER.includes(ilk)?ilk:'ozet');
 yukle();setInterval(yukle,60000);
 </script></body></html>
