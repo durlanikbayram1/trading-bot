@@ -241,9 +241,6 @@ def ana():
         sebep = pd.Series([x["sebep"] for x in tum_is]).value_counts().to_dict()
         yaz(f"\nÖZET {adim} dk: {len(s)} işlem · kazanan %{100 * (s > 0).mean():.0f} · ort. %{s.mean():+.2f} · "
             f"toplam {tutar:+.2f} $ · en iyi %{s.max():+.2f} · en kötü %{s.min():+.2f} · çıkışlar {sebep}")
-        pdt = sorted(tum_is, key=lambda x: (x["gun"], x["giris_zaman"]))[:3]
-        yaz(f"   PDT kuralıyla (25.000 $ altı hesap: 5 günde en fazla 3 gün içi işlem) sadece ilk 3 işlem yapılabilirdi: "
-            + ", ".join(f"{x['gun'][5:]} {x['hisse']} %{x['sonuc']:+.2f}" for x in pdt))
         sonuc[f"ozet_{adim}"] = {"adet": len(s), "kazanan": round(100 * (s > 0).mean(), 1), "ort": round(s.mean(), 3),
                                  "toplam_usd": round(tutar, 2), "sebep": sebep}
     with open("test_sonuc.json", "w") as f:

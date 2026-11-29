@@ -698,7 +698,7 @@ def _calistir(test_modu, durum, tam=True):
 
     if tam:
         kaydet(f"🤖 BOT ÇALIŞTI  {simdi:%Y-%m-%d %H:%M} (New York)  ·  otomatik işlem: {'AÇIK' if OTOMATIK_ISLEM else 'KAPALI'}")
-        kaydet(f"💼 Hesap: {deger:,.0f} $   Bugün: %{gunluk:+.2f}   Gün içi işlem (5 gün): {gun_ici_islem}")
+        kaydet(f"💼 Hesap: {deger:,.0f} $   Bugün: %{gunluk:+.2f}   Gün içi işlem: sınırsız")
 
     if not test_modu:
         try:
@@ -774,9 +774,7 @@ def _calistir(test_modu, durum, tam=True):
     if simdi.strftime("%H:%M") < ILK_ISLEM_SAATI:
         kaydet("⏳ Açılışın ilk 15 dakikası, bekleniyor.")
         return
-    if deger < 25000 and gun_ici_islem >= 3:
-        kaydet("⚠️ 25.000 $ altı hesapta 5 günde 3 gün içi işlem sınırı doldu. Yeni işlem yok.")
-        return
+    # PDT (5 günde 3 gün içi işlem) kuralı 4 Haziran 2026'da kaldırıldı: gün içi işlem sınırı yok.
     bos = MAKS_POZISYON - len(pozisyonlar)
     if bos <= 0 or sinyaller.empty:
         return
