@@ -58,7 +58,7 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
                             kapanis - pd.Timedelta(minutes=bot.HEPSINI_KAPAT_DK), freq=f"{adim_dk}min")
     b5_ny = b5.copy()
     zaman = b5_ny.index.get_level_values(1).tz_convert(NY)
-    acik, islemler, sinyal_say, dk_cache = {}, [], [], {}
+    acik, islemler, sinyal_say, dk_cache, halt = {}, [], [], {}, []
 
     def dk(h):
         if h not in dk_cache:
@@ -71,6 +71,7 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
         m = dk(h)
         m = m[(m.index >= bas) & (m.index < son)]
         for t, r in m.iterrows():
+            p["dip"] = min(p["dip"], r["low"])
             if p.get("bekle"):             # maliyet fiyatına limit satış bekliyor
                 if r["high"] >= p["limit"]:
                     return t, p["limit"], "BASABAS"
@@ -86,7 +87,6 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
                     continue
                 return t, cikis * (1 - bot.KAYMA_YUZDE / 100), "ZARAR DURDUR"
             p["tepe_gercek"] = max(p["tepe_gercek"], r["high"])
-            p["dip"] = min(p["dip"], r["low"])
         return None
 
     for t in adimlar:
@@ -103,7 +103,7 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
                 acik.pop(h)
                 continue
             # bot çalıştı: son çare kontrolü ve stop yükseltme (botun kendi fonksiyonuyla)
-            m = dk(h); m = m[m.index < t]
+            m = dk(h); m = m[(m.index >= p["giris_t"]) & (m.index < t)]
             anlik = float(m["close"].iloc[-1]) if len(m) else p["giris"]
             if p.get("bekle") and anlik <= p["stop0"]:
                 islemler.append({**p["bilgi"], "cikis_zaman": t.strftime("%H:%M"), "cikis": bot.yuvarla(anlik),
@@ -160,7 +160,8 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
             if h in acik or any(x["hisse"] == h and x["cikis_zaman"] >= t.strftime("%H:%M") for x in islemler):
                 continue
             m = dk(h); m = m[m.index >= t]
-            if m.empty:
+            if m.empty or m.index[0] - t > pd.Timedelta(minutes=1):   # işlem durdurulmuş (halt) / veri yok
+                halt.append(h)
                 continue
             giris = float(m["open"].iloc[0]) * (1 + bot.KAYMA_YUZDE / 100)
             adet = int(BUTCE / giris)
@@ -170,7 +171,7 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
             st = bot.takip_stop_fiyati(giris, giris, z, bot.TAKIP_MESAFE)
             acik[h] = {"giris": giris, "zararsiz": z, "stop": st, "stop0": st, "limit": bot.tavan(z),
                        "emir_stop": bot.yuvarla(st), "emir_kilit": False, "tepe_gercek": giris, "dip": giris,
-                       "son": m.index[0], "bilgi": {"gun": str(gun), "hisse": h, "giris_zaman": m.index[0].strftime("%H:%M"),
+                       "son": m.index[0], "giris_t": m.index[0], "bilgi": {"gun": str(gun), "hisse": h, "giris_zaman": m.index[0].strftime("%H:%M"),
                                                     "giris": bot.yuvarla(giris), "adet": adet, "puan": int(s["Puan"]),
                                                     "hacimx": s["HacimX"], "15dk": s["15dk%"], "gun%": s["Gun%"]}}
     # kapanışa 20 dk kala hepsini sat
@@ -184,7 +185,7 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
                          "sonuc": round((s[1] / p["giris"] - 1) * 100, 2),
                          "max": round((p["tepe_gercek"] / p["giris"] - 1) * 100, 2),
                          "min": round((p["dip"] / p["giris"] - 1) * 100, 2)})
-    return islemler, sinyal_say
+    return islemler, sinyal_say, halt
 
 
 def ana():
@@ -211,9 +212,10 @@ def ana():
         yaz(f"\n=== {gun} · havuz {len(havuz)} hisse (önceki gün 0,5–15 $, en hacimli) ===")
         sonuc["gunler"][str(gun)] = {}
         for adim in ADIMLAR:
-            islemler, ss = simule(gun, onceki, adim, gunluk, b5, f)
-            sonuc["gunler"][str(gun)][adim] = {"islemler": islemler, "sinyal_adim": ss}
-            yaz(f"-- bot {adim} dk'da bir çalışırsa: {len(ss)} tarama, ort. {np.mean(ss) if ss else 0:.1f} AL sinyali/tarama, {len(islemler)} işlem")
+            islemler, ss, halt = simule(gun, onceki, adim, gunluk, b5, f)
+            sonuc["gunler"][str(gun)][adim] = {"islemler": islemler, "sinyal_adim": ss, "halt": halt}
+            yaz(f"-- bot {adim} dk'da bir çalışırsa: {len(ss)} tarama, ort. {np.mean(ss) if ss else 0:.1f} AL sinyali/tarama, "
+                f"{len(islemler)} işlem, işlemi durdurulmuş (halt) sinyal: {len(set(halt))}")
             for x in islemler:
                 yaz(f"   {x['hisse']:6} {x['giris_zaman']}→{x['cikis_zaman']} {x['giris']}→{x['cikis']} "
                     f"%{x['sonuc']:+.2f} (en yüksek %{x['max']:+.2f}, en düşük %{x['min']:+.2f}) {x['sebep']} · puan {x['puan']} hacim {x['hacimx']}x 15dk %{x['15dk']}")
@@ -226,6 +228,9 @@ def ana():
         sebep = pd.Series([x["sebep"] for x in tum_is]).value_counts().to_dict()
         yaz(f"\nÖZET {adim} dk: {len(s)} işlem · kazanan %{100 * (s > 0).mean():.0f} · ort. %{s.mean():+.2f} · "
             f"toplam {tutar:+.2f} $ · en iyi %{s.max():+.2f} · en kötü %{s.min():+.2f} · çıkışlar {sebep}")
+        pdt = sorted(tum_is, key=lambda x: (x["gun"], x["giris_zaman"]))[:3]
+        yaz(f"   PDT kuralıyla (25.000 $ altı hesap: 5 günde en fazla 3 gün içi işlem) sadece ilk 3 işlem yapılabilirdi: "
+            + ", ".join(f"{x['gun'][5:]} {x['hisse']} %{x['sonuc']:+.2f}" for x in pdt))
         sonuc[f"ozet_{adim}"] = {"adet": len(s), "kazanan": round(100 * (s > 0).mean(), 1), "ort": round(s.mean(), 3),
                                  "toplam_usd": round(tutar, 2), "sebep": sebep}
     with open("test_sonuc.json", "w") as f:
