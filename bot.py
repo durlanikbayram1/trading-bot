@@ -10,6 +10,8 @@ GitHub Actions'ta hafta içi her 5 dakikada bir çalışır:
 """
 import os
 import json
+import subprocess
+import shutil
 from datetime import timedelta
 import numpy as np
 import pandas as pd
@@ -54,7 +56,7 @@ POZISYON_ORANI = 0.50      # her pozisyon için bakiyenin en fazla %50'si (sadec
 #    Fiyat maliyetin altına sıçrarsa piyasadan satılmaz, maliyet fiyatında limit satış bekler;
 #    ani çöküşte (ilk stop seviyesi) son çare olarak piyasadan satılır.
 #  - Sabit hedef yok; hedef sadece gösterim içindir (bu fiyatta satılmaz).
-TAKIP_MESAFE = 1.0          # % (kripto botundaki ayar: 1)
+TAKIP_MESAFE = 1.5          # % (kripto botundaki 150 ayarı; 5 günlük simülasyonda en iyi sonuç)
 KAR_KILIT_BASLA = 1.0       # coin bu kadar yükselince kâr kilidi devreye girer
 KAR_KORU_ORAN = 0.70        # kilit devredeyken net kârın en az %70'i korunur
 BASABAS_KILIT_NET_YUZDE = 0.0
@@ -67,6 +69,12 @@ YENI_ISLEM_BITIS_DK = 45
 HEPSINI_KAPAT_DK = 20
 KONTROL_MUM = 6            # sinyal doğruluğu: 6 mum (30 dk) sonra kontrol
 TEST_GUN = 365             # doğruluk testi kaç günlük veriyle yapılır
+# ---- Sürekli çalışma (GitHub Actions içinde seans boyunca döngü) ----
+DONGU = os.environ.get("DONGU") == "1"
+DONGU_DK = int(os.environ.get("DONGU_DK", "330"))   # bir çalışmanın en uzun süresi (GitHub sınırı 360 dk)
+HAFIF_SN = 20              # stop/satış kontrolü kaç saniyede bir
+TARAMA_SN = 120            # tüm piyasa taraması kaç saniyede bir
+YAYIN_SN = 60              # mini uygulama verisi kaç saniyede bir yayınlansın
 # =================================================================
 
 NY = "America/New_York"
@@ -91,7 +99,14 @@ def panel_adresi():
     return f"https://{sahip.lower()}.github.io/{ad}/"
 
 
+_SON_BILDIRIM = {}
+
+
 def bildir(mesaj):
+    simdi_sn = time.time() if "time" in globals() else 0
+    if mesaj.startswith("⚠️") and simdi_sn - _SON_BILDIRIM.get(mesaj[:80], -1e9) < 900:
+        return                      # aynı hata mesajını 15 dk içinde tekrar gönderme
+    _SON_BILDIRIM[mesaj[:80]] = simdi_sn
     token, sohbet = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not sohbet:
         return
@@ -214,13 +229,21 @@ def gostergeler(bars, simdi):
     return pd.DataFrame(satirlar), analiz
 
 
+_HISSE_ONBELLEK = {}
+
+
 def tum_hisseler(trading):
-    """Alpaca'da işlem görebilen tüm ABD hisseleri (OTC hariç)."""
+    """Alpaca'da işlem görebilen tüm ABD hisseleri (OTC hariç). Liste günde bir kez çekilir."""
+    gun = pd.Timestamp.now(tz=NY).strftime("%Y-%m-%d")
+    if _HISSE_ONBELLEK.get("gun") == gun:
+        return _HISSE_ONBELLEK["liste"]
     varliklar = trading.get_all_assets(GetAssetsRequest(asset_class=AssetClass.US_EQUITY,
                                                         status=AssetStatus.ACTIVE))
-    return [a.symbol for a in varliklar
+    liste = [a.symbol for a in varliklar
             if a.tradable and str(getattr(a.exchange, "value", a.exchange)) in BORSALAR
             and "." not in a.symbol and "/" not in a.symbol]
+    _HISSE_ONBELLEK.update(gun=gun, liste=liste)
+    return liste
 
 
 def aday_sec(trading, veri, maks_fiyat):
@@ -517,6 +540,11 @@ def _stop_tek(trading, veri, kayitlar, h, p, simdi):
                    f"Artık zararla kapanmaz · fiyat yükseldikçe stop %{TAKIP_MESAFE:g} geriden takip ediyor.")
 
         emirler = satis_emirleri(trading, h)
+        for o in emirler:               # Alpaca'daki stop asla aşağı çekilmez (eski durum kaydına karşı koruma)
+            if emir_tur(o) in ("stop", "stop_limit") and o.stop_price:
+                k["stop"] = max(k["stop"], float(o.stop_price) if emir_tur(o) == "stop" or float(o.stop_price) > k["zararsiz"] * 1.0001
+                                else k["stop"])
+        kilitli = k["stop"] >= k["zararsiz"] * (1 - 1e-9)
         def hepsini_iptal():
             for o in emirler:
                 try:
@@ -652,7 +680,7 @@ def panel_yaz(trading, durum):
 
 
 # ---------------------------------------------------------------- ana akış
-def _calistir(test_modu, durum):
+def _calistir(test_modu, durum, tam=True):
     trading, veri = istemciler()
     saat, hesap = trading.get_clock(), trading.get_account()
     deger, dunku = float(hesap.equity), float(hesap.last_equity)
@@ -668,8 +696,9 @@ def _calistir(test_modu, durum):
     maks_fiyat = min(maks_fiyat, MAKS_FIYAT)
     tara_ = lambda: tara(veri, simdi, trading, maks_fiyat)
 
-    kaydet(f"🤖 BOT ÇALIŞTI  {simdi:%Y-%m-%d %H:%M} (New York)  ·  otomatik işlem: {'AÇIK' if OTOMATIK_ISLEM else 'KAPALI'}")
-    kaydet(f"💼 Hesap: {deger:,.0f} $   Bugün: %{gunluk:+.2f}   Gün içi işlem (5 gün): {gun_ici_islem}")
+    if tam:
+        kaydet(f"🤖 BOT ÇALIŞTI  {simdi:%Y-%m-%d %H:%M} (New York)  ·  otomatik işlem: {'AÇIK' if OTOMATIK_ISLEM else 'KAPALI'}")
+        kaydet(f"💼 Hesap: {deger:,.0f} $   Bugün: %{gunluk:+.2f}   Gün içi işlem (5 gün): {gun_ici_islem}")
 
     if not test_modu:
         try:
@@ -678,6 +707,8 @@ def _calistir(test_modu, durum):
             kaydet(f"Satış kontrolü hatası: {e}")
 
     if not saat.is_open:
+        if not tam:
+            return saat
         kaydet(f"🔒 Piyasa kapalı. Sonraki açılış: {saat.next_open.astimezone(simdi.tzinfo):%Y-%m-%d %H:%M} (NY)")
         if test_modu:
             tablo = tara_()
@@ -700,7 +731,7 @@ def _calistir(test_modu, durum):
                        f"radar sinyali isabeti %{d['radar']['isabet']} ({d['radar']['adet']} sinyal)")
             except Exception as e:
                 kaydet(f"Doğruluk testi hatası: {e}")
-        return
+        return saat
 
     kalan_dk = (saat.next_close - saat.timestamp).total_seconds() / 60
     if kalan_dk > HEPSINI_KAPAT_DK:
@@ -719,8 +750,11 @@ def _calistir(test_modu, durum):
             trading.close_all_positions(cancel_orders=True)
             kaydet("🔔 Kapanışa az kaldı: tüm pozisyonlar kapatıldı.")
             bildir("🔔 Kapanışa az kaldı: tüm pozisyonlar kapatıldı.")
-        tara_()
-        return
+        if tam:
+            tara_()
+        return saat
+    if not tam:                                 # hafif tur: sadece stop / satış kontrolü
+        return saat
     tablo = tara_()
     sinyaller = sinyal_bul(tablo)
     kaydet(f"🔍 Tarama: {len(tablo)} hisse, {len(sinyaller)} AL sinyali, "
@@ -791,7 +825,83 @@ def _calistir(test_modu, durum):
             bildir(f"⚠️ Yeni pozisyona stop konamadı: {str(e)[:200]}")
 
 
+def yayinla(durum=None):
+    """Mini uygulama verisini (ve durumu) 'veri' dalına yazar: uygulama seans boyunca canlı veri görür."""
+    ws, depo = os.environ.get("GITHUB_WORKSPACE"), os.environ.get("GITHUB_REPOSITORY")
+    if not ws or not depo:
+        return
+    try:
+        baslik = subprocess.run(["git", "-C", ws, "config", "--get", "http.https://github.com/.extraheader"],
+                                capture_output=True, text=True).stdout.strip()
+        d = "/tmp/veri_dali"
+        shutil.rmtree(d, ignore_errors=True)
+        os.makedirs(d)
+        for kaynak, hedef in (("site/panel.json", "panel.json"), ("site/analiz.json", "analiz.json"), (DURUM_DOSYASI, "durum.json")):
+            if os.path.exists(kaynak):
+                shutil.copy(kaynak, os.path.join(d, hedef))
+        git = lambda *a: subprocess.run(["git", "-C", d, "-c", "user.name=bot", "-c", "user.email=bot@users.noreply.github.com",
+                                         *a], capture_output=True, text=True, timeout=60)
+        git("init", "-q", "-b", "veri")
+        git("add", "-A")
+        git("commit", "-q", "-m", "canlı veri")
+        r = subprocess.run(["git", "-C", d, "-c", f"http.https://github.com/.extraheader={baslik}", "push", "-q", "-f",
+                            f"https://github.com/{depo}.git", "veri"], capture_output=True, text=True, timeout=60)
+        if r.returncode:
+            kaydet(f"   veri yayın hatası: {r.stderr.strip()[:150]}")
+    except Exception as e:
+        kaydet(f"   veri yayın hatası: {e}")
+
+
+def dongu():
+    """Seans boyunca sürekli çalışır: her HAFIF_SN saniyede stop/satış kontrolü,
+    her TARAMA_SN saniyede tüm piyasa taraması ve alım."""
+    durum = durum_oku()
+    trading = istemciler()[0]
+    bas = time.time()
+    son_tarama = son_yayin = 0.0
+    kapali_tur = False
+    while time.time() - bas < DONGU_DK * 60:
+        tur = time.time()
+        tam = tur - son_tarama >= TARAMA_SN
+        try:
+            saat = trading.get_clock()
+            if not saat.is_open and kapali_tur:
+                tam = False                 # kapalıyken kapanış işleri (özet, test) sadece bir kez
+            _calistir(False, durum, tam)
+            if tam:
+                son_tarama = tur
+                kapali_tur = kapali_tur or not saat.is_open
+        except Exception as e:
+            kaydet(f"⚠️ Döngü hatası: {type(e).__name__}: {e}")
+            bildir(f"⚠️ BOT HATASI: {type(e).__name__}: {str(e)[:300]}")
+            saat = None
+        del KAYIT[:-60]
+        if time.time() - son_yayin >= YAYIN_SN or tam:
+            try:
+                panel_yaz(trading, durum)
+            except Exception as e:
+                kaydet(f"Panel hatası: {e}")
+            durum_yaz(durum)
+            yayinla()
+            son_yayin = time.time()
+        if saat is not None and not saat.is_open:
+            bekle = (saat.next_open - saat.timestamp).total_seconds()
+            if bekle > 40 * 60:
+                break                       # bugün seans bitti / henüz uzak: çalışmayı bitir
+            time.sleep(max(5, min(bekle, 60)))
+            continue
+        time.sleep(max(1, HAFIF_SN - (time.time() - tur)))
+    try:
+        panel_yaz(trading, durum)
+    except Exception as e:
+        kaydet(f"Panel hatası: {e}")
+    durum_yaz(durum)
+    yayinla()
+
+
 def calistir(test_modu=False):
+    if DONGU and not test_modu:
+        return dongu()
     durum = durum_oku()
     try:
         _calistir(test_modu, durum)

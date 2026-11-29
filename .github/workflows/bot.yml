@@ -1,19 +1,21 @@
 name: Trading Bot
 on:
   schedule:
-    - cron: "*/5 13-21 * * 1-5"   # hafta içi, ABD borsa saatlerini kapsayan her 5 dk (UTC)
+    # Hafta içi ABD seansı. Bot artık her çalışmada seans boyunca sürekli döner (20 sn'de bir stop,
+    # 2 dk'da bir tarama). Bu tetikler sadece botu başlatmak / bir çalışma bitince devam ettirmek için.
+    - cron: "*/30 12-21 * * 1-5"
   workflow_dispatch:              # elle çalıştırma düğmesi
 concurrency:
   group: bot
-  cancel-in-progress: false
+  cancel-in-progress: false       # çalışan bot kesilmez; yeni tetik sırada bekler ve devralır
 permissions:
-  contents: read
+  contents: write                 # canlı panel verisi 'veri' dalına yazılır
   pages: write
   id-token: write
 jobs:
   calistir:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 355
     environment:
       name: github-pages
     steps:
@@ -29,9 +31,15 @@ jobs:
           path: durum.json
           key: durum-${{ github.run_id }}
           restore-keys: durum-
+      - name: En güncel durumu 'veri' dalından al
+        run: |
+          if git fetch -q --depth 1 origin veri 2>/dev/null; then
+            git show FETCH_HEAD:durum.json > /tmp/durum.json 2>/dev/null && mv /tmp/durum.json durum.json || true
+          fi
       - name: Botu çalıştır
         run: python bot.py
         env:
+          DONGU: "1"
           ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
           ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}

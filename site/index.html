@@ -323,8 +323,13 @@ function analizEt(){
 /* ------------------------------------------------ YÜKLEME */
 async function yukle(elle){
  try{
-  const [p,a]=await Promise.all([fetch('panel.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()),
-   fetch('analiz.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]);
+  // Canlı veri: bot seans boyunca 'veri' dalına yazar; yoksa / daha eskiyse sitedeki kopya kullanılır
+  const CANLI='https://raw.githubusercontent.com/durlanikbayram1/trading-bot/veri/';
+  const al=(u)=>fetch(u+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const [p1,p2,a1,a2]=await Promise.all([al(CANLI+'panel.json'),al('panel.json'),al(CANLI+'analiz.json'),al('analiz.json')]);
+  const yeni=(x,y)=>!x?y:!y?x:(new Date(x.guncelleme)>=new Date(y.guncelleme)?x:y);
+  const p=yeni(p1,p2),a=yeni(a1,a2);
+  if(!p)throw new Error('veri yok');
   P=p;A=a;
   radarCiz();hesapCiz();
   if(A){const liste=Object.keys(A.hisseler);$('sembol-sec').innerHTML=liste.map(x=>`<span>${x}</span>`).join('');
