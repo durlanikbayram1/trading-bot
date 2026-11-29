@@ -85,10 +85,15 @@ KAYIT = []
 
 
 # ---------------------------------------------------------------- yardımcılar
+OLAYLAR = []               # zaman damgalı tüm olaylar (GitHub 'kayit' dalına yazılır)
+SINYAL_KAYDI = []          # her AL sinyali ve bot ne yaptı
+ISLEM_KAYDI = []           # kapanan her işlem, ayrıntılarıyla
+
+
 def kaydet(*parcalar):
     satir = " ".join(str(p) for p in parcalar)
-    (lambda *a,**k:None)(satir)
     KAYIT.append(satir)
+    OLAYLAR.append(f"{pd.Timestamp.now(tz=NY):%Y-%m-%d %H:%M:%S} {satir}")
 
 
 def panel_adresi():
@@ -407,6 +412,7 @@ def satislari_bildir(trading, veri, durum, simdi):
         fiyat = float(o.filled_avg_price)
         giris, al_zaman = alislar.get(o.symbol, (None, None))
         kz = f" ({yuzde(fiyat, giris)})" if giris else ""
+        tepe = None
         mesaj = f"{'💰' if giris and fiyat > giris else '🔻'} SATILDI: {o.symbol} {o.filled_qty} adet @ {fiyat:.2f} ${kz}"
         if giris:
             mesaj += f"\nGiriş: {giris:.2f} $"
@@ -418,7 +424,42 @@ def satislari_bildir(trading, veri, durum, simdi):
                 kaydet(f"   zirve okunamadı: {e}")
         kaydet(mesaj)
         bildir(mesaj)
+        try:
+            k = durum.get("pozlar", {}).get(o.symbol, {})
+            b = durum.get("giris_bilgi", {}).pop(o.symbol, {})
+            g = giris or k.get("giris")
+            tepe_k = max(k.get("tepe", 0) or 0, tepe or 0)
+            ISLEM_KAYDI.append({
+                "tarih": pd.Timestamp(o.filled_at).tz_convert(NY).strftime("%Y-%m-%d"),
+                "hisse": o.symbol, "adet": float(o.filled_qty),
+                "giris_zaman": pd.Timestamp(al_zaman).tz_convert(NY).strftime("%H:%M:%S") if al_zaman else "",
+                "giris": g, "cikis_zaman": pd.Timestamp(o.filled_at).tz_convert(NY).strftime("%H:%M:%S"), "cikis": fiyat,
+                "sonuc_yuzde": round((fiyat / g - 1) * 100, 3) if g else None,
+                "sonuc_usd": round((fiyat - g) * float(o.filled_qty), 2) if g else None,
+                "en_yuksek_yuzde": round((tepe_k / g - 1) * 100, 3) if g and tepe_k else None,
+                "en_dusuk_yuzde": round((k["dip"] / g - 1) * 100, 3) if g and k.get("dip") else None,
+                "son_stop": k.get("stop"), "ilk_stop": k.get("stop0"), "maliyet_kilidi": bool(k.get("kilit")),
+                "emir_turu": emir_tur(o), "cikis_sebebi": cikis_sebebi(o, k, fiyat),
+                "sinyal_fiyat": b.get("fiyat"), "puan": b.get("puan"), "hacimx": b.get("hacimx"),
+                "degisim_15dk": b.get("15dk"), "gun_yuzde": b.get("gun"), "gerekce": b.get("gerekce"),
+                "kayma_yuzde": round((g / b["fiyat"] - 1) * 100, 3) if g and b.get("fiyat") else None,
+            })
+        except Exception as e:
+            kaydet(f"   işlem kaydı hatası: {e}")
     durum["son_kontrol"] = pd.Timestamp(simdi).isoformat()
+
+
+def cikis_sebebi(o, k, fiyat):
+    t = emir_tur(o)
+    if t == "market":
+        return "KAPANIS/PIYASA"
+    if t == "limit":
+        return "BASABAS (limit)"
+    if t == "stop_limit":
+        return "IZ STOP (kilitli)"
+    if t == "stop":
+        return "ZARAR DURDUR" if k.get("giris") and fiyat < k["giris"] else "IZ STOP"
+    return t
 
 
 def gun_sonu_ozeti(trading, veri, hesap, durum, simdi):
@@ -471,6 +512,12 @@ def gun_sonu_ozeti(trading, veri, hesap, durum, simdi):
     mesaj = "\n".join(satirlar)
     kaydet(mesaj)
     bildir(mesaj)
+    GUN_OZETI[bugun] = {"tarih": bugun, "hesap": deger, "dunku": dunku, "gunluk_kz": round(deger - dunku, 2),
+                        "gunluk_yuzde": round((deger / dunku - 1) * 100, 3) if dunku else None,
+                        "alim": alim, "satim": len(emirler) - alim, "hisse_kz": hisse_kz, "islemler": bugunku,
+                        "ayarlar": {"takip_mesafe": TAKIP_MESAFE, "kar_koru": KAR_KORU_ORAN, "hacim_esigi": HACIM_ESIGI,
+                                    "fiyat_esigi": FIYAT_ESIGI, "fiyat_araligi": [MIN_FIYAT, MAKS_FIYAT],
+                                    "maks_pozisyon": MAKS_POZISYON, "pozisyon_orani": POZISYON_ORANI}}
     durum["son_ozet"] = bugun
 
 
@@ -531,6 +578,7 @@ def _stop_tek(trading, veri, kayitlar, h, p, simdi):
         except Exception:
             tepe = None
         k["tepe"] = max(k["tepe"], anlik, tepe or 0)
+        k["dip"] = min(k.get("dip", giris), anlik)
         k["stop"] = max(k["stop"], takip_stop_fiyati(k["tepe"], giris, k["zararsiz"], TAKIP_MESAFE))  # asla aşağı inmez
         kilitli = k["stop"] >= k["zararsiz"] * (1 - 1e-9)
         if kilitli and not k["kilit"]:
@@ -757,6 +805,18 @@ def _calistir(test_modu, durum, tam=True):
         return saat
     tablo = tara_()
     sinyaller = sinyal_bul(tablo)
+    karar = {}                                  # sinyal -> bot ne yaptı (kayıt için)
+    try:
+        return _sinyal_isle(trading, veri, durum, simdi, hesap, deger, kalan_dk, pozisyonlar, tablo, sinyaller, karar)
+    finally:
+        an = pd.Timestamp(simdi).strftime("%Y-%m-%d %H:%M:%S")
+        for _, x in sinyaller.iterrows():
+            SINYAL_KAYDI.append({"zaman": an, "hisse": x["Hisse"], "fiyat": x["Fiyat"], "hacimx": x["HacimX"],
+                                 "degisim_15dk": x["15dk%"], "gun_yuzde": x["Gun%"], "puan": x["Puan"],
+                                 "gerekce": x["Gerekce"], "karar": karar.get(x["Hisse"], karar.get("*", "değerlendirilmedi"))})
+
+
+def _sinyal_isle(trading, veri, durum, simdi, hesap, deger, kalan_dk, pozisyonlar, tablo, sinyaller, karar):
     kaydet(f"🔍 Tarama: {len(tablo)} hisse, {len(sinyaller)} AL sinyali, "
            f"{int((tablo['Etiket'] == 'İZLE').sum())} izlemede.")
 
@@ -767,15 +827,19 @@ def _calistir(test_modu, durum, tam=True):
                 bildir(f"📡 SİNYAL (otomatik işlem kapalı): {s['Hisse']} {s['Fiyat']} $\n{s['Gerekce']}")
                 durum.setdefault("bildirilen_sinyaller", []).append(anahtar)
         durum["bildirilen_sinyaller"] = durum.get("bildirilen_sinyaller", [])[-50:]
+        karar["*"] = "otomatik işlem kapalı"
         return
     if kalan_dk <= YENI_ISLEM_BITIS_DK:
         kaydet(f"⏳ Kapanışa {YENI_ISLEM_BITIS_DK} dk'dan az kaldı, yeni işlem açılmıyor.")
+        karar["*"] = "kapanışa yakın"
         return
     if simdi.strftime("%H:%M") < ILK_ISLEM_SAATI:
         kaydet("⏳ Açılışın ilk 15 dakikası, bekleniyor.")
+        karar["*"] = "açılışın ilk 15 dk"
         return
     # PDT (5 günde 3 gün içi işlem) kuralı 4 Haziran 2026'da kaldırıldı: gün içi işlem sınırı yok.
     bos = MAKS_POZISYON - len(pozisyonlar)
+    karar["*"] = "pozisyon yeri dolu"
     if bos <= 0 or sinyaller.empty:
         return
 
@@ -786,12 +850,14 @@ def _calistir(test_modu, durum, tam=True):
         if bos <= 0:
             break
         if s["Hisse"] in eldekiler or s["Hisse"] in bekleyen:
+            karar[s["Hisse"]] = "zaten elde / emri var"
             continue
         fiyat = s["Fiyat"]
         butce = min(deger * POZISYON_ORANI, nakit * 0.98)
         adet = int(butce / fiyat)
         if adet < 1:
             kaydet(f"   {s['Hisse']}: {fiyat} $, bütçe {butce:.2f} $ — 1 tam adet alınamıyor, atlandı.")
+            karar[s["Hisse"]] = "bütçe yetmedi"
             continue
         emir = MarketOrderRequest(symbol=s["Hisse"], qty=adet, side=OrderSide.BUY, time_in_force=TimeInForce.DAY)
         try:
@@ -810,10 +876,15 @@ def _calistir(test_modu, durum, tam=True):
                    f"Stop {yuvarla(st)} (%{(st / g - 1) * 100:+.2f}) · takip eden stop")
             kaydet(msg)
             bildir(msg)
+            karar[s["Hisse"]] = f"ALINDI {adet} adet @ {yuvarla(g)}"
+            durum.setdefault("giris_bilgi", {})[s["Hisse"]] = {
+                "fiyat": fiyat, "puan": int(s["Puan"]), "hacimx": s["HacimX"], "15dk": s["15dk%"],
+                "gun": s["Gun%"], "gerekce": s["Gerekce"], "zaman": pd.Timestamp(simdi).isoformat()}
             bos -= 1
             nakit -= adet * g
         except Exception as e:
             kaydet(f"❌ {s['Hisse']} emri reddedildi: {e}")
+            karar[s["Hisse"]] = f"emir reddedildi: {str(e)[:120]}"
             bildir(f"❌ {s['Hisse']} emri reddedildi: {str(e)[:200]}")
     if bos < MAKS_POZISYON - len(pozisyonlar):    # yeni alım yapıldı: stop emrini hemen koy
         try:
@@ -850,6 +921,87 @@ def yayinla(durum=None):
         kaydet(f"   veri yayın hatası: {e}")
 
 
+KAYIT_DIZIN = "/tmp/kayit_dali"
+KAYIT_SN = 300             # kayıtlar kaç saniyede bir GitHub'a yazılsın
+GUN_OZETI = {}
+
+
+def _git_kimlik():
+    ws = os.environ.get("GITHUB_WORKSPACE")
+    baslik = subprocess.run(["git", "-C", ws, "config", "--get", "http.https://github.com/.extraheader"],
+                            capture_output=True, text=True).stdout.strip()
+    return ["-c", f"http.https://github.com/.extraheader={baslik}"]
+
+
+def _csv_ekle(yol, satirlar):
+    if not satirlar:
+        return
+    df = pd.DataFrame(satirlar)
+    yeni = not os.path.exists(yol)
+    if not yeni:                                # sütunlar değiştiyse eski başlığa uydur
+        eski = pd.read_csv(yol, nrows=0).columns.tolist()
+        df = df.reindex(columns=eski)
+    df.to_csv(yol, mode="a", header=yeni, index=False)
+
+
+def kayit_yayinla():
+    """Tüm verileri (işlemler, sinyaller, olaylar, gün özeti) GitHub'daki 'kayit' dalına GEÇMİŞİYLE yazar.
+    Claude buradan inceleme yapar."""
+    global OLAYLAR, SINYAL_KAYDI, ISLEM_KAYDI
+    ws, depo = os.environ.get("GITHUB_WORKSPACE"), os.environ.get("GITHUB_REPOSITORY")
+    if not ws or not depo:
+        return
+    try:
+        url, kim = f"https://github.com/{depo}.git", _git_kimlik()
+        git = lambda *a: subprocess.run(["git", "-C", KAYIT_DIZIN, "-c", "user.name=bot",
+                                         "-c", "user.email=bot@users.noreply.github.com", *kim, *a],
+                                        capture_output=True, text=True, timeout=120)
+        if not os.path.isdir(os.path.join(KAYIT_DIZIN, ".git")):
+            shutil.rmtree(KAYIT_DIZIN, ignore_errors=True)
+            r = subprocess.run(["git", *kim, "clone", "-q", "--depth", "20", "-b", "kayit", url, KAYIT_DIZIN],
+                               capture_output=True, text=True, timeout=120)
+            if r.returncode:                    # dal yok: ilk kez oluştur
+                os.makedirs(KAYIT_DIZIN, exist_ok=True)
+                git("init", "-q", "-b", "kayit")
+                with open(os.path.join(KAYIT_DIZIN, "README.md"), "w") as f:
+                    f.write("# Bot kayıtları\n\nHer seans günü için klasör: islemler.csv (kapanan işlemler), "
+                            "sinyaller.csv (her AL sinyali ve botun kararı), olaylar.log (tüm olaylar), ozet.json.\n"
+                            "Kök dizinde: tum_islemler.csv (tüm işlemler), hatalar.log (tüm hata/red mesajları).\n")
+        olaylar, sinyaller, islemler = OLAYLAR, SINYAL_KAYDI, ISLEM_KAYDI
+        OLAYLAR, SINYAL_KAYDI, ISLEM_KAYDI = [], [], []
+        gun_olay = {}
+        for o in olaylar:
+            gun_olay.setdefault(o[:10], []).append(o)
+        for gun, satirlar in gun_olay.items():
+            os.makedirs(os.path.join(KAYIT_DIZIN, gun), exist_ok=True)
+            with open(os.path.join(KAYIT_DIZIN, gun, "olaylar.log"), "a") as f:
+                f.write("\n".join(satirlar) + "\n")
+        hatalar = [o for o in olaylar if any(x in o for x in ("⚠️", "❌", "hata", "Hata", "HATA", "reddedildi"))]
+        if hatalar:
+            with open(os.path.join(KAYIT_DIZIN, "hatalar.log"), "a") as f:
+                f.write("\n".join(hatalar) + "\n")
+        for gun in {x["zaman"][:10] for x in sinyaller}:
+            os.makedirs(os.path.join(KAYIT_DIZIN, gun), exist_ok=True)
+            _csv_ekle(os.path.join(KAYIT_DIZIN, gun, "sinyaller.csv"), [x for x in sinyaller if x["zaman"][:10] == gun])
+        for gun in {x["tarih"] for x in islemler}:
+            os.makedirs(os.path.join(KAYIT_DIZIN, gun), exist_ok=True)
+            _csv_ekle(os.path.join(KAYIT_DIZIN, gun, "islemler.csv"), [x for x in islemler if x["tarih"] == gun])
+        _csv_ekle(os.path.join(KAYIT_DIZIN, "tum_islemler.csv"), islemler)
+        for gun, oz in list(GUN_OZETI.items()):
+            os.makedirs(os.path.join(KAYIT_DIZIN, gun), exist_ok=True)
+            with open(os.path.join(KAYIT_DIZIN, gun, "ozet.json"), "w") as f:
+                json.dump(oz, f, ensure_ascii=False, indent=1)
+        git("add", "-A")
+        if git("diff", "--cached", "--quiet").returncode == 0:
+            return
+        git("commit", "-q", "-m", f"kayıt {pd.Timestamp.now(tz=NY):%Y-%m-%d %H:%M}")
+        r = git("push", "-q", url, "HEAD:kayit")
+        if r.returncode:
+            kaydet(f"   kayıt yayın hatası: {r.stderr.strip()[:150]}")
+    except Exception as e:
+        kaydet(f"   kayıt yayın hatası: {e}")
+
+
 def dongu():
     """Seans boyunca sürekli çalışır: her HAFIF_SN saniyede stop/satış kontrolü,
     her TARAMA_SN saniyede tüm piyasa taraması ve alım."""
@@ -857,6 +1009,7 @@ def dongu():
     trading = istemciler()[0]
     bas = time.time()
     son_tarama = son_yayin = -1e9
+    son_kayit = time.time()
     kapali_tur = False
     while time.time() - bas < DONGU_DK * 60:
         tur = time.time()
@@ -882,6 +1035,9 @@ def dongu():
             durum_yaz(durum)
             yayinla()
             son_yayin = time.time()
+        if time.time() - son_kayit >= KAYIT_SN:
+            kayit_yayinla()
+            son_kayit = time.time()
         if saat is not None and not saat.is_open:
             bekle = (saat.next_open - saat.timestamp).total_seconds()
             if bekle > 40 * 60:
@@ -895,6 +1051,7 @@ def dongu():
         kaydet(f"Panel hatası: {e}")
     durum_yaz(durum)
     yayinla()
+    kayit_yayinla()
 
 
 def calistir(test_modu=False):
@@ -910,6 +1067,7 @@ def calistir(test_modu=False):
             except Exception as e:
                 (lambda *a,**k:None)(f"Panel hatası: {e}")
             durum_yaz(durum)
+            kayit_yayinla()
 
 
 if __name__ == "__main__":
