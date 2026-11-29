@@ -138,9 +138,213 @@ def durum_yaz(durum):
         json.dump(durum, f)
 
 
+# ---------------------------------------------------------------- hesap (panelden giriş)
+# Mini uygulamadaki Ayarlar → Hesap bölümünden girilen Alpaca anahtarları Telegram üzerinden bota gelir,
+# bot anahtarları doğrular, TELEGRAM_TOKEN'dan türetilen anahtarla ŞİFRELEYİP 'hesap' dalına yazar.
+# Kayıtlı hesap varsa bot onu kullanır; yoksa GitHub'daki ALPACA_KEY / ALPACA_SECRET kullanılır.
+HESAP_DAL = "hesap"
+_HESAP = {}
+
+
+def _sifre():
+    from cryptography.fernet import Fernet
+    import hashlib, base64
+    tok = os.environ.get("TELEGRAM_TOKEN", "")
+    if not tok:
+        raise RuntimeError("TELEGRAM_TOKEN yok")
+    return Fernet(base64.urlsafe_b64encode(hashlib.sha256(("hesap-v1:" + tok).encode()).digest()))
+
+
+def _git_dal_oku(dal, dosya):
+    ws = os.environ.get("GITHUB_WORKSPACE")
+    if not ws:
+        return None
+    r = subprocess.run(["git", "-C", ws, "fetch", "-q", "--depth", "1", "origin", dal], capture_output=True, text=True, timeout=60)
+    if r.returncode:
+        return None
+    r = subprocess.run(["git", "-C", ws, "show", f"FETCH_HEAD:{dosya}"], capture_output=True, text=True, timeout=30)
+    return r.stdout if r.returncode == 0 else None
+
+
+def _git_dal_yaz(dal, dosyalar):
+    """dosyalar: {ad: içerik veya None}. Dalı tek commit olarak (geçmişsiz) yeniden yazar."""
+    ws, depo = os.environ.get("GITHUB_WORKSPACE"), os.environ.get("GITHUB_REPOSITORY")
+    if not ws or not depo:
+        raise RuntimeError("GitHub ortamı yok")
+    d = f"/tmp/dal_{dal}"
+    shutil.rmtree(d, ignore_errors=True)
+    os.makedirs(d)
+    for ad, icerik in dosyalar.items():
+        with open(os.path.join(d, ad), "w") as f:
+            f.write(icerik)
+    git = lambda *a: subprocess.run(["git", "-C", d, "-c", "user.name=bot", "-c", "user.email=bot@users.noreply.github.com",
+                                     *_git_kimlik(), *a], capture_output=True, text=True, timeout=60)
+    git("init", "-q", "-b", dal)
+    git("add", "-A")
+    git("commit", "-q", "-m", "hesap")
+    r = git("push", "-q", "-f", f"https://github.com/{depo}.git", dal)
+    if r.returncode:
+        raise RuntimeError(r.stderr.strip()[:200])
+
+
+def hesap_oku():
+    if "yuklendi" in _HESAP:
+        return _HESAP.get("bilgi")
+    _HESAP["yuklendi"] = True
+    try:
+        ham = _git_dal_oku(HESAP_DAL, "hesap.enc")
+        if ham and ham.strip():
+            _HESAP["bilgi"] = json.loads(_sifre().decrypt(ham.strip().encode()).decode())
+    except Exception as e:
+        kaydet(f"⚠️ Kayıtlı hesap okunamadı, GitHub anahtarları kullanılıyor: {type(e).__name__}")
+    return _HESAP.get("bilgi")
+
+
 def istemciler():
-    key, secret = os.environ["ALPACA_KEY"], os.environ["ALPACA_SECRET"]
+    b = hesap_oku()
+    if b:
+        key, secret = b["key"], b["secret"]
+    else:
+        key, secret = os.environ["ALPACA_KEY"], os.environ["ALPACA_SECRET"]
     return TradingClient(key, secret, paper=True), StockHistoricalDataClient(key, secret)
+
+
+def hesap_kaynak():
+    b = hesap_oku()
+    if b:
+        return {"kaynak": "Panel", "baglanma": b.get("zaman"), "key": b["key"][:4] + "…" + b["key"][-4:]}
+    k = os.environ.get("ALPACA_KEY", "")
+    return {"kaynak": "GitHub", "baglanma": None, "key": (k[:4] + "…" + k[-4:]) if len(k) > 8 else ""}
+
+
+def _maske(no):
+    no = str(no or "")
+    return (no[:2] + "•" * max(0, len(no) - 6) + no[-4:]) if len(no) > 6 else no
+
+
+def hesap_baglan(key, secret):
+    """Anahtarları doğrular; eski hesaptaki açık pozisyonları kapatır; yeni hesabı şifreli kaydeder."""
+    key, secret = key.strip(), secret.strip()
+    if not (12 <= len(key) <= 40 and 20 <= len(secret) <= 80) or not key.isalnum():
+        return False, "Anahtar biçimi hatalı. API Key ID ve Secret Key'i Alpaca'daki gibi, boşluksuz girin."
+    try:
+        yeni = TradingClient(key, secret, paper=True)
+        h = yeni.get_account()
+    except Exception as e:
+        return False, f"Alpaca bu anahtarları kabul etmedi ({str(e)[:120]}). Paper (demo) hesabın anahtarı olduğundan emin olun."
+    eski_not = ""
+    try:
+        eski = istemciler()[0]
+        if str(eski.get_account().account_number) != str(h.account_number):
+            pozlar = eski.get_all_positions()
+            if pozlar:
+                eski.close_all_positions(cancel_orders=True)
+                eski_not = f"\nEski hesaptaki {len(pozlar)} açık pozisyon kapatıldı (sahipsiz kalmasın diye)."
+    except Exception:
+        pass
+    bilgi = {"key": key, "secret": secret, "zaman": pd.Timestamp.now(tz=NY).isoformat(), "hesap_no": str(h.account_number)}
+    _git_dal_yaz(HESAP_DAL, {"hesap.enc": _sifre().encrypt(json.dumps(bilgi).encode()).decode(),
+                             "README.md": "Panelden bağlanan Alpaca hesabı (şifreli). Silmek için panelde Çıkış yap.\n"})
+    _HESAP.clear()
+    _HESAP.update(yuklendi=True, bilgi=bilgi)
+    return True, (f"✅ Hesaba giriş yapıldı: {_maske(h.account_number)}\n"
+                  f"Bakiye {float(h.equity):,.2f} $ · nakit {float(h.cash):,.2f} $\n"
+                  f"Bot bundan sonra bu hesapla çalışır.{eski_not}")
+
+
+def hesap_cikis():
+    _git_dal_yaz(HESAP_DAL, {"README.md": "Panelden bağlı hesap yok; bot GitHub'daki anahtarları kullanır.\n"})
+    _HESAP.clear()
+    _HESAP.update(yuklendi=True, bilgi=None)
+    return "🚪 Panel hesabından çıkış yapıldı. Bot GitHub'daki varsayılan anahtarlarla çalışacak."
+
+
+# ---------------------------------------------------------------- Telegram komutları
+def _tg(metod, **veri):
+    token = os.environ.get("TELEGRAM_TOKEN")
+    if not token:
+        return None
+    r = requests.post(f"https://api.telegram.org/bot{token}/{metod}", json=veri, timeout=15)
+    return r.json()
+
+
+def panel_url():
+    depo = os.environ.get("GITHUB_REPOSITORY", "durlanikbayram1/trading-bot")
+    sahip, ad = depo.split("/")
+    return f"https://{sahip.lower()}.github.io/{ad}/"
+
+
+def panel_klavyesi(sohbet, metin="📊 Paneli alttaki düğmeden açabilirsiniz."):
+    _tg("sendMessage", chat_id=sohbet, text=metin, reply_markup={
+        "keyboard": [[{"text": "📊 Panel", "web_app": {"url": panel_url()}}]],
+        "resize_keyboard": True, "is_persistent": True})
+
+
+def telegram_dinle(durum):
+    """Bota gelen mesajları okur: panelden hesap girişi/çıkışı, /hesap, /cikis, /panel komutları.
+    Sadece TELEGRAM_CHAT_ID sohbetinden gelenler işlenir; anahtar içeren mesajlar okunur okunmaz silinir."""
+    sohbet = str(os.environ.get("TELEGRAM_CHAT_ID", ""))
+    degisti = False
+    if not os.environ.get("TELEGRAM_TOKEN") or not sohbet:
+        return degisti
+    if not durum.get("klavye_v1"):
+        panel_klavyesi(sohbet, "📊 Panel düğmesi eklendi. Hesap girişi için paneli bu düğmeden açın: Ayarlar → Hesap.")
+        durum["klavye_v1"] = True
+    try:
+        cevap = _tg("getUpdates", offset=durum.get("tg_offset", 0), timeout=0,
+                    allowed_updates=["message"]) or {}
+    except Exception as e:
+        kaydet(f"   Telegram okunamadı: {e}")
+        return degisti
+    if not cevap.get("ok"):
+        kaydet(f"⚠️ Telegram mesajları okunamadı: {str(cevap.get('description'))[:120]}")
+        return degisti
+    for u in cevap.get("result", []):
+        durum["tg_offset"] = u["update_id"] + 1
+        m = u.get("message") or {}
+        if str(m.get("chat", {}).get("id")) != sohbet:
+            continue
+        istek = None
+        if m.get("web_app_data"):
+            try:
+                istek = json.loads(m["web_app_data"].get("data") or "{}")
+            except Exception:
+                istek = {}
+        else:
+            parca = (m.get("text") or "").split()
+            if parca and parca[0].split("@")[0] in ("/hesap", "/giris"):
+                istek = {"t": "hesap", "k": parca[1] if len(parca) > 1 else "", "s": parca[2] if len(parca) > 2 else ""}
+            elif parca and parca[0].split("@")[0] in ("/cikis", "/hesap_sil"):
+                istek = {"t": "cikis"}
+            elif parca and parca[0].split("@")[0] in ("/panel", "/start"):
+                panel_klavyesi(sohbet)
+        if not istek:
+            continue
+        if istek.get("t") == "hesap":
+            try:
+                _tg("deleteMessage", chat_id=sohbet, message_id=m["message_id"])   # anahtarlar sohbette kalmasın
+            except Exception:
+                pass
+            try:
+                tamam, mesaj = hesap_baglan(istek.get("k", ""), istek.get("s", ""))
+            except Exception as e:
+                tamam, mesaj = False, f"Hesap kaydedilemedi: {str(e)[:150]}"
+            if tamam:
+                degisti = True
+                for a in ("pozlar", "giris_bilgi"):
+                    durum.pop(a, None)
+            kaydet(("🔑 " if tamam else "❌ Hesap girişi: ") + mesaj.split(chr(10))[0])
+            _tg("sendMessage", chat_id=sohbet, text=mesaj if tamam else "❌ " + mesaj)
+        elif istek.get("t") == "cikis":
+            try:
+                mesaj = hesap_cikis()
+                degisti = True
+                durum.pop("pozlar", None)
+            except Exception as e:
+                mesaj = f"❌ Çıkış yapılamadı: {str(e)[:150]}"
+            kaydet(mesaj)
+            _tg("sendMessage", chat_id=sohbet, text=mesaj)
+    return degisti
 
 
 def yuvarla(fiyat):
@@ -699,6 +903,12 @@ def panel_yaz(trading, durum):
     tarama = []
     if SON_TARAMA is not None and not SON_TARAMA.empty:
         tarama = SON_TARAMA.sort_values("Puan", ascending=False).head(PANEL_SATIR).replace({np.nan: None}).to_dict("records")
+    elif os.path.exists("site/panel.json"):         # bu çalışmada tarama yapılmadıysa son taramayı koru
+        try:
+            with open("site/panel.json") as f:
+                tarama = json.load(f).get("tarama") or []
+        except Exception:
+            pass
 
     panel = {
         "guncelleme": simdi.isoformat(), "piyasa_acik": bool(saat.is_open),
@@ -708,6 +918,8 @@ def panel_yaz(trading, durum):
         "gunluk_kz": round(deger - dunku, 2),
         "gunluk_yuzde": round((deger / dunku - 1) * 100, 2) if dunku else 0,
         "otomatik": OTOMATIK_ISLEM,
+        "hesap_bilgi": {"no": _maske(hesap_no), "durum": str(getattr(hesap.status, "value", hesap.status)),
+                        "para": "USD", **hesap_kaynak()},
         "pozisyonlar": pozisyonlar, "acik_emirler": acik_emirler, "islemler": islemler,
         "tarama": tarama, "gecmis": durum["gecmis"], "kayit": KAYIT[-15:],
         "dogruluk": durum.get("dogruluk"),
@@ -1019,6 +1231,10 @@ def dongu():
             saat = trading.get_clock()
             if not saat.is_open and kapali_tur:
                 tam = False                 # kapalıyken kapanış işleri (özet, test) sadece bir kez
+            try:
+                telegram_dinle(durum)
+            except Exception as e:
+                kaydet(f"⚠️ Telegram komut hatası: {e}")
             _calistir(False, durum, tam)
             if tam:
                 son_tarama = tur
@@ -1030,7 +1246,7 @@ def dongu():
         del KAYIT[:-60]
         if time.time() - son_yayin >= YAYIN_SN or tam:
             try:
-                panel_yaz(trading, durum)
+                panel_yaz(istemciler()[0], durum)
             except Exception as e:
                 kaydet(f"Panel hatası: {e}")
             durum_yaz(durum)
@@ -1047,7 +1263,7 @@ def dongu():
             continue
         time.sleep(max(1, HAFIF_SN - (time.time() - tur)))
     try:
-        panel_yaz(trading, durum)
+        panel_yaz(istemciler()[0], durum)
     except Exception as e:
         kaydet(f"Panel hatası: {e}")
     durum_yaz(durum)
@@ -1059,6 +1275,21 @@ def calistir(test_modu=False):
     if DONGU and not test_modu:
         return dongu()
     durum = durum_oku()
+    degisti = False
+    if not test_modu:
+        try:
+            degisti = telegram_dinle(durum)
+        except Exception as e:
+            kaydet(f"⚠️ Telegram komut hatası: {e}")
+    if os.environ.get("SADECE_TELEGRAM") == "1":     # sadece komut işleme (seans dışı kısa çalışma)
+        if degisti:
+            try:
+                panel_yaz(istemciler()[0], durum)
+            except Exception as e:
+                kaydet(f"Panel hatası: {e}")
+        durum_yaz(durum)
+        yayinla()
+        return
     try:
         _calistir(test_modu, durum)
     finally:
@@ -1068,6 +1299,7 @@ def calistir(test_modu=False):
             except Exception as e:
                 (lambda *a,**k:None)(f"Panel hatası: {e}")
             durum_yaz(durum)
+            yayinla()
             kayit_yayinla()
 
 

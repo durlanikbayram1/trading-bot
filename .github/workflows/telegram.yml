@@ -1,0 +1,51 @@
+name: Telegram komutları
+# Panelden hesap girişi gibi komutları bot seans dışında da işlesin diye 15 dk'da bir kısa çalışır.
+# Seans içinde ana bot zaten 20 sn'de bir komutları okur; o çalışıyorsa bu iş hemen biter.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: read
+jobs:
+  komutlar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Ana bot çalışıyor mu?
+        id: kontrol
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list -R "$GITHUB_REPOSITORY" -w bot.yml --status in_progress --json databaseId -q 'length')
+          echo "calisiyor=$([ "$n" -gt 0 ] && echo 1 || echo 0)" >> "$GITHUB_OUTPUT"
+      - if: steps.kontrol.outputs.calisiyor == '0'
+        uses: actions/checkout@v4
+      - if: steps.kontrol.outputs.calisiyor == '0'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - if: steps.kontrol.outputs.calisiyor == '0'
+        run: pip install -r requirements.txt
+      - name: Canlı veriyi 'veri' dalından al
+        if: steps.kontrol.outputs.calisiyor == '0'
+        run: |
+          if git fetch -q --depth 1 origin veri 2>/dev/null; then
+            git show FETCH_HEAD:durum.json > /tmp/d && mv /tmp/d durum.json || true
+            git show FETCH_HEAD:panel.json > /tmp/d && mv /tmp/d site/panel.json || true
+            git show FETCH_HEAD:analiz.json > /tmp/d && mv /tmp/d site/analiz.json || true
+          fi
+      - name: Komutları işle
+        if: steps.kontrol.outputs.calisiyor == '0'
+        run: python bot.py
+        env:
+          SADECE_TELEGRAM: "1"
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
