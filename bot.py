@@ -15,18 +15,27 @@ import numpy as np
 import pandas as pd
 import requests
 from alpaca.trading.client import TradingClient
-from alpaca.trading.requests import (MarketOrderRequest, TakeProfitRequest,
-                                     StopLossRequest, GetOrdersRequest, GetCalendarRequest)
-from alpaca.trading.enums import OrderSide, TimeInForce, OrderClass, QueryOrderStatus
+from alpaca.trading.requests import (MarketOrderRequest, TakeProfitRequest, StopLossRequest,
+                                     GetOrdersRequest, GetCalendarRequest, GetAssetsRequest)
+from alpaca.trading.enums import (OrderSide, TimeInForce, OrderClass, QueryOrderStatus,
+                                  AssetClass, AssetStatus)
 from alpaca.data.historical import StockHistoricalDataClient
-from alpaca.data.requests import StockBarsRequest
+from alpaca.data.requests import StockBarsRequest, StockSnapshotRequest
 from alpaca.data.timeframe import TimeFrame, TimeFrameUnit
 from alpaca.data.enums import DataFeed
 
 # ============================ AYARLAR ============================
+# Sabit liste artık sadece günlük doğruluk testi için kullanılır.
+# Canlı tarama TÜM ABD hisselerinden (NYSE, NASDAQ, AMEX, ARCA, BATS) her seferinde yeniden seçilir.
 HISSELER = ["AAPL", "MSFT", "NVDA", "TSLA", "AMZN", "META", "GOOGL", "AMD",
             "NFLX", "PLTR", "INTC", "COIN", "SOFI", "MARA", "RIVN", "NIO",
             "UBER", "SHOP", "SNAP", "F"]
+BORSALAR = {"NYSE", "NASDAQ", "AMEX", "ARCA", "NYSEARCA", "BATS"}   # OTC hariç
+MIN_FIYAT = 1.0            # 1 $ altı (penny) hisseler alınmaz
+MIN_GUNLUK_HACIM = 20000   # bugünkü (IEX) hacim en az bu kadar adet olmalı (sığ hisseleri eler)
+ADAY_YUKSELEN = 60         # tüm piyasadan bugün en çok yükselen kaç hisse ayrıntılı taranır
+ADAY_AKTIF = 40            # + en çok işlem gören kaç hisse ayrıntılı taranır
+PANEL_SATIR = 40           # mini uygulamada gösterilecek en iyi aday sayısı
 OTOMATIK_ISLEM = os.environ.get("OTOMATIK", "acik").lower() != "kapali"   # GitHub değişkeni
 HACIM_ESIGI = 3.0          # hacim, önceki günlerin aynı saatindeki ortalamanın kaç katı
 FIYAT_ESIGI = 0.5          # son 15 dk'da en az % kaç yükseliş
@@ -165,11 +174,66 @@ def gostergeler(bars, simdi):
     return pd.DataFrame(satirlar), analiz
 
 
-def tara(veri, simdi):
+def tum_hisseler(trading):
+    """Alpaca'da işlem görebilen tüm ABD hisseleri (OTC hariç)."""
+    varliklar = trading.get_all_assets(GetAssetsRequest(asset_class=AssetClass.US_EQUITY,
+                                                        status=AssetStatus.ACTIVE))
+    return [a.symbol for a in varliklar
+            if a.tradable and str(getattr(a.exchange, "value", a.exchange)) in BORSALAR
+            and "." not in a.symbol and "/" not in a.symbol]
+
+
+def aday_sec(trading, veri, maks_fiyat):
+    """Tüm piyasanın anlık görüntüsünü alır; alınabilir fiyattaki en çok yükselen ve
+    en aktif hisseleri ayrıntılı tarama için seçer."""
+    semboller = tum_hisseler(trading)
+    satirlar = []
+    for i in range(0, len(semboller), 500):
+        try:
+            snap = veri.get_stock_snapshot(StockSnapshotRequest(symbol_or_symbols=semboller[i:i + 500],
+                                                                feed=DataFeed.IEX))
+        except Exception as e:
+            kaydet(f"   anlık veri hatası ({i}): {e}")
+            continue
+        for s, v in snap.items():
+            if not v or not v.daily_bar or not v.previous_daily_bar or not v.latest_trade:
+                continue
+            fiyat, onceki = float(v.latest_trade.price), float(v.previous_daily_bar.close)
+            if onceki <= 0 or not (MIN_FIYAT <= fiyat <= maks_fiyat):
+                continue
+            hacim = float(v.daily_bar.volume or 0)
+            if hacim < MIN_GUNLUK_HACIM:
+                continue
+            satirlar.append((s, (fiyat / onceki - 1) * 100, hacim))
+    df = pd.DataFrame(satirlar, columns=["s", "gun", "hacim"])
+    if df.empty:
+        return [], len(semboller)
+    yukselen = df[df["gun"] > 0].nlargest(ADAY_YUKSELEN, "gun")["s"].tolist()
+    aktif = df.nlargest(ADAY_AKTIF, "hacim")["s"].tolist()
+    return list(dict.fromkeys(yukselen + aktif)), len(semboller)
+
+
+def tara(veri, simdi, trading=None, maks_fiyat=None):
     global SON_TARAMA, SON_BARS
-    istek = StockBarsRequest(symbol_or_symbols=HISSELER, timeframe=TimeFrame(5, TimeFrameUnit.Minute),
+    adaylar, toplam = [], 0
+    if trading is not None:
+        try:
+            adaylar, toplam = aday_sec(trading, veri, maks_fiyat or 1e9)
+        except Exception as e:
+            kaydet(f"   tüm piyasa taraması hatası: {e}")
+    if not adaylar:
+        adaylar = HISSELER                     # yedek: piyasa görüntüsü alınamazsa eski liste
+    else:
+        kaydet(f"🌎 Tüm piyasa: {toplam} hisse tarandı, {len(adaylar)} aday ayrıntılı inceleniyor "
+               f"(fiyat {MIN_FIYAT:g}-{maks_fiyat:.0f} $)")
+    istek = StockBarsRequest(symbol_or_symbols=adaylar, timeframe=TimeFrame(5, TimeFrameUnit.Minute),
                              start=simdi - timedelta(days=12), end=simdi, feed=DataFeed.IEX)
-    SON_TARAMA, SON_BARS = gostergeler(veri.get_stock_bars(istek).df, simdi)
+    tablo, bars = gostergeler(veri.get_stock_bars(istek).df, simdi)
+    if not tablo.empty:
+        tablo = tablo.sort_values("Puan", ascending=False)
+        en_iyi = set(tablo.head(PANEL_SATIR)["Hisse"])
+        bars = {h: v for h, v in bars.items() if h in en_iyi}
+    SON_TARAMA, SON_BARS = tablo, bars
     return SON_TARAMA
 
 
@@ -383,7 +447,7 @@ def panel_yaz(trading, durum):
                 for o in dolan_emirler(trading, simdi.normalize().to_pydatetime())]
     tarama = []
     if SON_TARAMA is not None and not SON_TARAMA.empty:
-        tarama = SON_TARAMA.sort_values("Puan", ascending=False).replace({np.nan: None}).to_dict("records")
+        tarama = SON_TARAMA.sort_values("Puan", ascending=False).head(PANEL_SATIR).replace({np.nan: None}).to_dict("records")
 
     panel = {
         "guncelleme": simdi.isoformat(), "piyasa_acik": bool(saat.is_open),
@@ -418,6 +482,9 @@ def _calistir(test_modu, durum):
     gun_ici_islem = int(hesap.daytrade_count or 0)
     gunluk = (deger / dunku - 1) * 100 if dunku else 0.0
     simdi = pd.Timestamp.now(tz=NY).to_pydatetime()
+    # 1 tam adet alınabilecek en yüksek fiyat (100 $ hesapta ~50 $)
+    maks_fiyat = max(deger * POZISYON_ORANI, MIN_FIYAT)
+    tara_ = lambda: tara(veri, simdi, trading, maks_fiyat)
 
     kaydet(f"🤖 BOT ÇALIŞTI  {simdi:%Y-%m-%d %H:%M} (New York)  ·  otomatik işlem: {'AÇIK' if OTOMATIK_ISLEM else 'KAPALI'}")
     kaydet(f"💼 Hesap: {deger:,.0f} $   Bugün: %{gunluk:+.2f}   Gün içi işlem (5 gün): {gun_ici_islem}")
@@ -431,7 +498,7 @@ def _calistir(test_modu, durum):
     if not saat.is_open:
         kaydet(f"🔒 Piyasa kapalı. Sonraki açılış: {saat.next_open.astimezone(simdi.tzinfo):%Y-%m-%d %H:%M} (NY)")
         if test_modu:
-            tablo = tara(veri, simdi)
+            tablo = tara_()
             kaydet(tablo.sort_values("Puan", ascending=False).to_string(index=False))
             return
         try:
@@ -439,7 +506,7 @@ def _calistir(test_modu, durum):
         except Exception as e:
             kaydet(f"Özet hatası: {e}")
         try:
-            tara(veri, simdi)                       # panel kapalıyken de son veriyi göstersin
+            tara_()                       # panel kapalıyken de son veriyi göstersin
         except Exception as e:
             kaydet(f"Tarama hatası: {e}")
         if durum.get("dogruluk", {}).get("tarih") != simdi.strftime("%Y-%m-%d") and simdi.hour >= 16:
@@ -464,7 +531,7 @@ def _calistir(test_modu, durum):
             trading.close_all_positions(cancel_orders=True)
             kaydet("🔔 Kapanışa az kaldı: tüm pozisyonlar kapatıldı.")
             bildir("🔔 Kapanışa az kaldı: tüm pozisyonlar kapatıldı.")
-        tara(veri, simdi)
+        tara_()
         return
     if gunluk <= -GUNLUK_ZARAR_LIMITI:
         trading.close_all_positions(cancel_orders=True)
@@ -473,10 +540,10 @@ def _calistir(test_modu, durum):
         if durum.get("limit_bildirildi") != simdi.strftime("%Y-%m-%d"):
             bildir(msg)
             durum["limit_bildirildi"] = simdi.strftime("%Y-%m-%d")
-        tara(veri, simdi)
+        tara_()
         return
 
-    tablo = tara(veri, simdi)
+    tablo = tara_()
     sinyaller = sinyal_bul(tablo)
     kaydet(f"🔍 Tarama: {len(tablo)} hisse, {len(sinyaller)} AL sinyali, "
            f"{int((tablo['Etiket'] == 'İZLE').sum())} izlemede.")
