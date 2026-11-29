@@ -1,0 +1,29 @@
+name: Test (Fibonacci simülasyonu)
+on:
+  workflow_dispatch:
+    inputs:
+      gun:
+        description: "Kaç tam seans günü test edilsin"
+        default: "10"
+jobs:
+  fib:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Simülasyon (emir göndermez)
+        run: python test_fib.py
+        env:
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          TEST_GUN: ${{ inputs.gun }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fib-sonuc
+          path: fib_*
