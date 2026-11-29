@@ -229,6 +229,9 @@ def tara(veri, simdi, trading=None, maks_fiyat=None):
     istek = StockBarsRequest(symbol_or_symbols=adaylar, timeframe=TimeFrame(5, TimeFrameUnit.Minute),
                              start=simdi - timedelta(days=12), end=simdi, feed=DataFeed.IEX)
     tablo, bars = gostergeler(veri.get_stock_bars(istek).df, simdi)
+    if maks_fiyat and not tablo.empty:          # bakiye üstündeki hisseler listeye hiç girmez (yedek liste dahil)
+        tablo = tablo[tablo["Fiyat"] <= maks_fiyat]
+        bars = {h: v for h, v in bars.items() if h in set(tablo["Hisse"])}
     if not tablo.empty:
         tablo = tablo.sort_values("Puan", ascending=False)
         en_iyi = set(tablo.head(PANEL_SATIR)["Hisse"])
@@ -483,7 +486,11 @@ def _calistir(test_modu, durum):
     gunluk = (deger / dunku - 1) * 100 if dunku else 0.0
     simdi = pd.Timestamp.now(tz=NY).to_pydatetime()
     # 1 tam adet alınabilecek en yüksek fiyat (100 $ hesapta ~50 $)
-    maks_fiyat = max(deger * POZISYON_ORANI, MIN_FIYAT)
+    # Tarama bakiyeye göre yapılır: 1 tam adet alınabilecek en yüksek fiyatın üstündeki hisseler taranmaz.
+    # Bir pozisyona en fazla bakiyenin POZISYON_ORANI kadarı ayrılır, eldeki nakit de aşılamaz.
+    maks_fiyat = min(deger * POZISYON_ORANI, float(hesap.cash) * 0.98)
+    if maks_fiyat < MIN_FIYAT:                  # nakit pozisyonlardaysa panel yine pozisyon bütçesine göre dolsun
+        maks_fiyat = max(deger * POZISYON_ORANI, MIN_FIYAT)
     tara_ = lambda: tara(veri, simdi, trading, maks_fiyat)
 
     kaydet(f"🤖 BOT ÇALIŞTI  {simdi:%Y-%m-%d %H:%M} (New York)  ·  otomatik işlem: {'AÇIK' if OTOMATIK_ISLEM else 'KAPALI'}")
