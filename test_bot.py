@@ -22,6 +22,11 @@ GUN_SAYISI = int(os.environ.get("TEST_GUN", "3"))
 HAVUZ = int(os.environ.get("TEST_HAVUZ", "1500"))
 BUTCE = 50.0                      # 100 $ hesap, pozisyon başına %50
 ADIMLAR = [int(x) for x in os.environ.get("TEST_ADIM", "5,60").split(",")]   # bot kaç dakikada bir çalışıyor
+# Denenecek ayar (varsayılan: botun şu anki ayarları)
+bot.TAKIP_MESAFE = float(os.environ.get("TEST_MESAFE", bot.TAKIP_MESAFE))
+KOVALAMA = float(os.environ.get("TEST_KOVALAMA", "0"))    # % ; giriş fiyatı sinyal fiyatının bu kadar üstündeyse alma (0 = kapalı)
+TEYIT = os.environ.get("TEST_TEYIT", "0") == "1"          # 1 dk bekle: fiyat sinyal fiyatının üstünde kaldıysa al
+VARYANT = os.environ.get("TEST_VARYANT", "mevcut")
 
 trading, veri = bot.istemciler()
 satir = []
@@ -163,7 +168,14 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
             if m.empty or m.index[0] - t > pd.Timedelta(minutes=1):   # işlem durdurulmuş (halt) / veri yok
                 halt.append(h)
                 continue
+            sinyal_fiyat = float(s["Fiyat"])
+            if TEYIT:
+                if len(m) < 2 or float(m["close"].iloc[0]) <= sinyal_fiyat or m.index[1] - m.index[0] > pd.Timedelta(minutes=1):
+                    continue
+                m = m.iloc[1:]
             giris = float(m["open"].iloc[0]) * (1 + bot.KAYMA_YUZDE / 100)
+            if KOVALAMA and giris > sinyal_fiyat * (1 + KOVALAMA / 100):
+                continue
             adet = int(BUTCE / giris)
             if adet < 1:
                 continue
@@ -191,6 +203,7 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
 def ana():
     tam_gunler, tum = gunler()
     test_gunleri = tam_gunler[-GUN_SAYISI:]
+    yaz(f"VARYANT {VARYANT}: mesafe %{bot.TAKIP_MESAFE:g} · kovalama %{KOVALAMA:g} · teyit {'açık' if TEYIT else 'kapalı'}")
     yaz(f"Test günleri: {', '.join(map(str, test_gunleri))}")
     semboller = bot.tum_hisseler(trading)
     yaz(f"Tüm piyasa: {len(semboller)} hisse")
