@@ -858,7 +858,7 @@ def dongu():
     durum = durum_oku()
     trading = istemciler()[0]
     bas = time.time()
-    son_tarama = son_yayin = 0.0
+    son_tarama = son_yayin = -1e9
     kapali_tur = False
     while time.time() - bas < DONGU_DK * 60:
         tur = time.time()
