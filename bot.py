@@ -43,7 +43,6 @@ MAKS_POZISYON = 2          # küçük hesap: aynı anda en fazla 2 hisse
 POZISYON_ORANI = 0.50      # her pozisyon için bakiyenin en fazla %50'si (sadece TAM adet alınır)
 KAR_AL = 1.5
 ZARAR_KES = 1.0
-GUNLUK_ZARAR_LIMITI = 3.0
 ILK_ISLEM_SAATI = "09:45"
 YENI_ISLEM_BITIS_DK = 45
 HEPSINI_KAPAT_DK = 20
@@ -466,7 +465,7 @@ def panel_yaz(trading, durum):
         "kurallar": {"hacim": HACIM_ESIGI, "yukselis": FIYAT_ESIGI, "kontrol_mum": KONTROL_MUM},
         "risk": {"Pozisyon büyüklüğü": f"%{int(POZISYON_ORANI * 100)}", "En fazla hisse": MAKS_POZISYON,
                  "Kâr al": f"%{KAR_AL:g}".replace(".", ","), "Zarar kes": f"%{ZARAR_KES:g}".replace(".", ","),
-                 "Günlük zarar limiti": f"%{GUNLUK_ZARAR_LIMITI:g}".replace(".", ","), "Kapanışta": "Hepsini sat",
+                 "Günlük zarar limiti": "Yok", "Kapanışta": "Hepsini sat",
                  **mfe_ozet(durum)},
     }
     os.makedirs("site", exist_ok=True)
@@ -540,16 +539,6 @@ def _calistir(test_modu, durum):
             bildir("🔔 Kapanışa az kaldı: tüm pozisyonlar kapatıldı.")
         tara_()
         return
-    if gunluk <= -GUNLUK_ZARAR_LIMITI:
-        trading.close_all_positions(cancel_orders=True)
-        msg = f"🛑 Günlük zarar limiti (%{GUNLUK_ZARAR_LIMITI}) aşıldı. Her şey kapatıldı, bugün işlem yok."
-        kaydet(msg)
-        if durum.get("limit_bildirildi") != simdi.strftime("%Y-%m-%d"):
-            bildir(msg)
-            durum["limit_bildirildi"] = simdi.strftime("%Y-%m-%d")
-        tara_()
-        return
-
     tablo = tara_()
     sinyaller = sinyal_bul(tablo)
     kaydet(f"🔍 Tarama: {len(tablo)} hisse, {len(sinyaller)} AL sinyali, "
