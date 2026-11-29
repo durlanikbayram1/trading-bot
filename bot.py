@@ -47,11 +47,11 @@ HACIM_ESIGI = 3.0          # hacim, önceki günlerin aynı saatindeki ortalaman
 FIYAT_ESIGI = 0.5          # son 15 dk'da en az % kaç yükseliş
 MAKS_POZISYON = 2          # küçük hesap: aynı anda en fazla 2 hisse
 POZISYON_ORANI = 0.50      # her pozisyon için bakiyenin en fazla %50'si (sadece TAM adet alınır)
-MAKS_ISLEM_USD = 50.0      # bakiye ne olursa olsun bir işleme en fazla bu kadar $ (gerçek plan: 100 $ hesap)
+MAKS_ISLEM_USD = None      # işlem başına üst sınır ($); None = sınır yok, bakiyeye göre (POZISYON_ORANI)
 
 
 def pozisyon_butcesi(deger):
-    return min(deger * POZISYON_ORANI, MAKS_ISLEM_USD)
+    return min(deger * POZISYON_ORANI, MAKS_ISLEM_USD) if MAKS_ISLEM_USD else deger * POZISYON_ORANI
 # ---- Çıkış yöntemi: kripto botundaki "takip eden stop" ile birebir aynı ----
 # Her şey MALİYETE göre (alış + satış komisyonu + kayma dahil):
 #  - Başlangıç stopu: stop'ta satılırsa net zarar = TAKIP_MESAFE (%1).

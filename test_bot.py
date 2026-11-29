@@ -20,7 +20,8 @@ from alpaca.data.enums import DataFeed
 NY = bot.NY
 GUN_SAYISI = int(os.environ.get("TEST_GUN", "3"))
 HAVUZ = int(os.environ.get("TEST_HAVUZ", "1500"))
-BUTCE = 50.0                      # 100 $ hesap, pozisyon başına %50
+BUTCE = float(os.environ.get("TEST_BUTCE", "50"))   # pozisyon başına $ (100 $ hesapta 50, 100.000 $ hesapta 50.000)
+LIKIDITE = float(os.environ.get("TEST_LIKIDITE", "0.10"))   # alımda en fazla giriş mumu hacminin bu oranı kadar adet
 ADIMLAR = [int(x) for x in os.environ.get("TEST_ADIM", "5,60").split(",")]   # bot kaç dakikada bir çalışıyor
 # Denenecek ayar (varsayılan: botun şu anki ayarları)
 bot.TAKIP_MESAFE = float(os.environ.get("TEST_MESAFE", bot.TAKIP_MESAFE))
@@ -177,6 +178,8 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
             if KOVALAMA and giris > sinyal_fiyat * (1 + KOVALAMA / 100):
                 continue
             adet = int(BUTCE / giris)
+            if LIKIDITE:                               # büyük hesapta: mum hacminin %10'undan fazlası alınamaz
+                adet = min(adet, int(float(m["volume"].iloc[0]) * LIKIDITE))
             if adet < 1:
                 continue
             z = bot.zararsiz_fiyat(giris)

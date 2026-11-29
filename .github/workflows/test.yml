@@ -8,6 +8,9 @@ on:
       karsilastir:
         description: "Ayar karşılaştırması da yapılsın mı (evet/hayir)"
         default: "hayir"
+      butce:
+        description: "Pozisyon başına $ (100 $ hesap = 50, 100.000 $ hesap = 50000)"
+        default: "50"
       mesafe:
         description: "Sadece bu stop mesafesini dene (örn. 5). Boşsa yukarıdaki seçim geçerli"
         default: ""
@@ -32,6 +35,7 @@ jobs:
           ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
           ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
           TEST_GUN: ${{ inputs.gun }}
+          TEST_BUTCE: ${{ inputs.butce }}
           TEST_ADIM: "5"
           TEST_VARYANT: ${{ matrix.v[0] }}
           TEST_MESAFE: ${{ matrix.v[1] }}
