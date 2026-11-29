@@ -15,10 +15,13 @@ import numpy as np
 import pandas as pd
 import requests
 from alpaca.trading.client import TradingClient
-from alpaca.trading.requests import (MarketOrderRequest, TakeProfitRequest, StopLossRequest,
+from alpaca.trading.requests import (MarketOrderRequest, StopOrderRequest, StopLimitOrderRequest,
+                                     LimitOrderRequest, ReplaceOrderRequest,
                                      GetOrdersRequest, GetCalendarRequest, GetAssetsRequest)
-from alpaca.trading.enums import (OrderSide, TimeInForce, OrderClass, QueryOrderStatus,
+from alpaca.trading.enums import (OrderSide, TimeInForce, QueryOrderStatus,
                                   AssetClass, AssetStatus)
+import math
+import time
 from alpaca.data.historical import StockHistoricalDataClient
 from alpaca.data.requests import StockBarsRequest, StockSnapshotRequest
 from alpaca.data.timeframe import TimeFrame, TimeFrameUnit
@@ -42,8 +45,23 @@ HACIM_ESIGI = 3.0          # hacim, önceki günlerin aynı saatindeki ortalaman
 FIYAT_ESIGI = 0.5          # son 15 dk'da en az % kaç yükseliş
 MAKS_POZISYON = 2          # küçük hesap: aynı anda en fazla 2 hisse
 POZISYON_ORANI = 0.50      # her pozisyon için bakiyenin en fazla %50'si (sadece TAM adet alınır)
-KAR_AL = 1.5
-ZARAR_KES = 1.0
+# ---- Çıkış yöntemi: kripto botundaki "takip eden stop" ile birebir aynı ----
+# Her şey MALİYETE göre (alış + satış komisyonu + kayma dahil):
+#  - Başlangıç stopu: stop'ta satılırsa net zarar = TAKIP_MESAFE (%1).
+#  - Hisse ne kadar yükselirse stop da o kadar yükselir (sadece yukarı, asla aşağı inmez).
+#  - Yükseliş +%1'e ulaşınca (dahil) net kârın en az %70'i korunur.
+#  - Fiyat komisyon dahil maliyeti bir kez geçince stop en az maliyete çekilir: artık zararla kapanmaz.
+#    Fiyat maliyetin altına sıçrarsa piyasadan satılmaz, maliyet fiyatında limit satış bekler;
+#    ani çöküşte (ilk stop seviyesi) son çare olarak piyasadan satılır.
+#  - Sabit hedef yok; hedef sadece gösterim içindir (bu fiyatta satılmaz).
+TAKIP_MESAFE = 1.0          # % (kripto botundaki ayar: 1)
+KAR_KILIT_BASLA = 1.0       # coin bu kadar yükselince kâr kilidi devreye girer
+KAR_KORU_ORAN = 0.70        # kilit devredeyken net kârın en az %70'i korunur
+BASABAS_KILIT_NET_YUZDE = 0.0
+GOSTERIM_HEDEF = 2.0        # panelde gösterilen hedef (%), bu fiyatta satılmaz
+ALIS_KOMISYON_YUZDE = 0.0   # Alpaca hisse komisyonu yok
+SATIS_KOMISYON_YUZDE = 0.0
+KAYMA_YUZDE = 0.05          # piyasa emrinde kayma payı (kripto botuyla aynı)
 ILK_ISLEM_SAATI = "09:45"
 YENI_ISLEM_BITIS_DK = 45
 HEPSINI_KAPAT_DK = 20
@@ -108,6 +126,23 @@ def istemciler():
 def yuvarla(fiyat):
     """Alpaca kuralı: 1 $ altı fiyatlarda en fazla 4, üstünde 2 ondalık."""
     return round(float(fiyat), 4 if fiyat < 1 else 2)
+
+
+def zararsiz_fiyat(giris):
+    """Bu fiyatın altında satılırsa (alış + satış komisyonu + kayma sonrası) zarar edilir."""
+    return giris / ((1 - ALIS_KOMISYON_YUZDE / 100) * (1 - KAYMA_YUZDE / 100) * (1 - SATIS_KOMISYON_YUZDE / 100))
+
+
+def takip_stop_fiyati(tepe, giris, zararsiz, mesafe):
+    """Kripto botundaki fonksiyonun birebir aynısı."""
+    yukselis = (tepe / giris - 1) * 100
+    net = yukselis - mesafe                                  # stop'ta satılırsa net sonuç (%)
+    net_kar = (tepe / zararsiz - 1) * 100                    # tepede satılsaydı net kâr
+    if yukselis >= KAR_KILIT_BASLA - 1e-9:                   # %1 dahil
+        net = max(net, KAR_KORU_ORAN * net_kar)
+    if net_kar >= BASABAS_KILIT_NET_YUZDE - 1e-9:            # maliyet kilidi
+        net = max(net, 0.0)
+    return zararsiz * (1 + net / 100)
 
 
 def ema(seri, n):
@@ -416,6 +451,128 @@ def gun_sonu_ozeti(trading, veri, hesap, durum, simdi):
     durum["son_ozet"] = bugun
 
 
+# ---------------------------------------------------------------- takip eden stop
+def tavan(x):
+    return math.ceil(x * (1e4 if x < 1 else 100) - 1e-9) / (1e4 if x < 1 else 100)
+
+
+def satis_emirleri(trading, sembol):
+    return [o for o in trading.get_orders(GetOrdersRequest(status=QueryOrderStatus.OPEN, symbols=[sembol]))
+            if o.side == OrderSide.SELL]
+
+
+def emir_tur(o):
+    return str(getattr(o.type, "value", o.type))
+
+
+def emir_gonder(trading, istek):
+    for _ in range(5):                      # iptal edilen emrin adetleri serbest kalana kadar bekle
+        try:
+            return trading.submit_order(istek)
+        except Exception as e:
+            hata = e
+            time.sleep(1.5)
+    raise hata
+
+
+def stop_yonet(trading, veri, durum, simdi):
+    """Açık her pozisyon için takip eden stopu hesaplar ve Alpaca'daki satış emrini günceller.
+    Emir Alpaca sunucusunda durduğu için stop, bot çalışmadığı anlarda da canlı olarak korur."""
+    kayitlar = durum.setdefault("pozlar", {})
+    pozisyonlar = {p.symbol: p for p in trading.get_all_positions()}
+    for h in list(kayitlar):
+        if h not in pozisyonlar:
+            kayitlar.pop(h)
+    for h, p in pozisyonlar.items():
+        try:
+            _stop_tek(trading, veri, kayitlar, h, p, simdi)
+        except Exception as e:
+            kaydet(f"⚠️ {h} stop hatası: {e}")
+            bildir(f"⚠️ {h} stop emri güncellenemedi: {str(e)[:200]}")
+
+
+def _stop_tek(trading, veri, kayitlar, h, p, simdi):
+    if True:
+        adet, giris, anlik = int(float(p.qty)), float(p.avg_entry_price), float(p.current_price)
+        if adet <= 0:
+            return
+        k = kayitlar.get(h)
+        if not k or abs(k["giris"] - giris) > 1e-9:
+            z = zararsiz_fiyat(giris)
+            st = takip_stop_fiyati(giris, giris, z, TAKIP_MESAFE)
+            k = kayitlar[h] = {"giris": giris, "zararsiz": z, "tepe": giris, "stop": st, "stop0": st,
+                               "zaman": pd.Timestamp(simdi).isoformat(), "kilit": False}
+        # tepe: girişten bu yana görülen en yüksek fiyat (1 dk mumlar) ve anlık fiyat
+        try:
+            tepe = zirve(veri, h, k["zaman"], simdi)
+        except Exception:
+            tepe = None
+        k["tepe"] = max(k["tepe"], anlik, tepe or 0)
+        k["stop"] = max(k["stop"], takip_stop_fiyati(k["tepe"], giris, k["zararsiz"], TAKIP_MESAFE))  # asla aşağı inmez
+        kilitli = k["stop"] >= k["zararsiz"] * (1 - 1e-9)
+        if kilitli and not k["kilit"]:
+            k["kilit"] = True
+            kz = (k["stop"] / giris - 1) * 100
+            bildir(f"🔒 {h} +%{(k['tepe'] / giris - 1) * 100:.2f}: stop kâra geçti ({yuvarla(k['stop'])}, girişe göre %{kz:+.2f}).\n"
+                   f"Artık zararla kapanmaz · fiyat yükseldikçe stop %{TAKIP_MESAFE:g} geriden takip ediyor.")
+
+        emirler = satis_emirleri(trading, h)
+        def hepsini_iptal():
+            for o in emirler:
+                try:
+                    trading.cancel_order_by_id(o.id)
+                except Exception:
+                    pass
+
+        # Fiyat zaten stopun altında
+        if anlik <= k["stop"]:
+            if kilitli and anlik < k["zararsiz"]:
+                if anlik <= k["stop0"]:            # ani çöküş: son çare piyasadan sat
+                    hepsini_iptal()
+                    emir_gonder(trading, MarketOrderRequest(symbol=h, qty=adet, side=OrderSide.SELL, time_in_force=TimeInForce.DAY))
+                    kaydet(f"🛑 {h}: son çare stop ({yuvarla(k['stop0'])}) — piyasadan satıldı.")
+                    return
+                limit = tavan(k["zararsiz"])
+                if not any(emir_tur(o) == "limit" and abs(float(o.limit_price) - limit) < 1e-6 for o in emirler):
+                    hepsini_iptal()
+                    emir_gonder(trading, LimitOrderRequest(symbol=h, qty=adet, side=OrderSide.SELL,
+                                                           time_in_force=TimeInForce.DAY, limit_price=limit))
+                    bildir(f"⏳ {h} maliyetin altına hızlı düştü ({yuvarla(anlik)}). Zararla satılmadı: maliyet fiyatına "
+                           f"({limit}) limit satış bekliyor. Ani çöküşe karşı son çare stop: {yuvarla(k['stop0'])}.")
+                return
+            hepsini_iptal()
+            emir_gonder(trading, MarketOrderRequest(symbol=h, qty=adet, side=OrderSide.SELL, time_in_force=TimeInForce.DAY))
+            kaydet(f"🔻 {h}: fiyat stopun altında ({yuvarla(anlik)} ≤ {yuvarla(k['stop'])}) — piyasadan satıldı.")
+            return
+
+        # Normal durum: Alpaca'da stop emri dursun
+        stop = yuvarla(k["stop"])
+        if kilitli:     # tetiklenince en az maliyet fiyatından satar (zararla kapanmaz)
+            limit = tavan(k["zararsiz"])
+            stop = max(stop, limit)
+            uygun = [o for o in emirler if emir_tur(o) == "stop_limit"]
+            if len(emirler) == 1 and uygun and abs(float(uygun[0].stop_price) - stop) < 1e-6 \
+                    and abs(float(uygun[0].limit_price) - limit) < 1e-6:
+                return
+            if len(emirler) == 1 and uygun:
+                trading.replace_order_by_id(uygun[0].id, ReplaceOrderRequest(stop_price=stop, limit_price=limit))
+            else:
+                hepsini_iptal()
+                emir_gonder(trading, StopLimitOrderRequest(symbol=h, qty=adet, side=OrderSide.SELL,
+                                                           time_in_force=TimeInForce.DAY, stop_price=stop, limit_price=limit))
+        else:
+            uygun = [o for o in emirler if emir_tur(o) == "stop"]
+            if len(emirler) == 1 and uygun and abs(float(uygun[0].stop_price) - stop) < 1e-6:
+                return
+            if len(emirler) == 1 and uygun:
+                trading.replace_order_by_id(uygun[0].id, ReplaceOrderRequest(stop_price=stop))
+            else:
+                hepsini_iptal()
+                emir_gonder(trading, StopOrderRequest(symbol=h, qty=adet, side=OrderSide.SELL,
+                                                      time_in_force=TimeInForce.DAY, stop_price=stop))
+        kaydet(f"🎯 {h}: tepe {yuvarla(k['tepe'])} · stop {stop} (girişe göre %{(stop / giris - 1) * 100:+.2f})")
+
+
 # ---------------------------------------------------------------- panel
 def mfe_ozet(durum):
     tum = durum.get("mfe", [])
@@ -441,9 +598,18 @@ def panel_yaz(trading, durum):
     gecmis[simdi.strftime("%Y-%m-%d")] = round(deger, 2)
     durum["gecmis"] = dict(sorted(gecmis.items())[-90:])
 
-    pozisyonlar = [{"hisse": p.symbol, "adet": float(p.qty), "giris": round(float(p.avg_entry_price), 2),
-                    "simdi": round(float(p.current_price), 2), "kz": round(float(p.unrealized_pl), 2),
-                    "kz_yuzde": round(100 * float(p.unrealized_plpc), 2)} for p in trading.get_all_positions()]
+    pozisyonlar = []
+    for p in trading.get_all_positions():
+        g = float(p.avg_entry_price)
+        k = durum.get("pozlar", {}).get(p.symbol, {})
+        st = k.get("stop")
+        pozisyonlar.append({"hisse": p.symbol, "adet": float(p.qty), "giris": yuvarla(g),
+                            "simdi": yuvarla(float(p.current_price)), "kz": round(float(p.unrealized_pl), 2),
+                            "kz_yuzde": round(100 * float(p.unrealized_plpc), 2),
+                            "hedef": yuvarla(g * (1 + GOSTERIM_HEDEF / 100)), "hedef_yuzde": GOSTERIM_HEDEF,
+                            "stop": yuvarla(st) if st else None,
+                            "stop_yuzde": round((st / g - 1) * 100, 2) if st else None,
+                            "kilit": bool(k.get("kilit"))})
     acik_emirler = [{"hisse": o.symbol, "yon": "AL" if o.side == OrderSide.BUY else "SAT",
                      "tur": str(o.type.value if hasattr(o.type, "value") else o.type),
                      "adet": float(o.qty or 0),
@@ -470,7 +636,10 @@ def panel_yaz(trading, durum):
         "dogruluk": durum.get("dogruluk"),
         "kurallar": {"hacim": HACIM_ESIGI, "yukselis": FIYAT_ESIGI, "kontrol_mum": KONTROL_MUM},
         "risk": {"Pozisyon büyüklüğü": f"%{int(POZISYON_ORANI * 100)}", "En fazla hisse": MAKS_POZISYON,
-                 "Kâr al": f"%{KAR_AL:g}".replace(".", ","), "Zarar kes": f"%{ZARAR_KES:g}".replace(".", ","),
+                 "Çıkış": "Takip eden stop (sabit hedef yok)",
+                 "Başlangıç stopu": f"Maliyetin %{TAKIP_MESAFE:g} altı".replace(".", ","),
+                 "Kâr koruma": f"+%{KAR_KILIT_BASLA:g}'den itibaren kârın %{int(KAR_KORU_ORAN * 100)}'i".replace(".", ","),
+                 "Maliyet kilidi": "Maliyeti geçince zararla kapanmaz",
                  "Günlük zarar limiti": "Yok", "Kapanışta": "Hepsini sat",
                  **mfe_ozet(durum)},
     }
@@ -534,6 +703,12 @@ def _calistir(test_modu, durum):
         return
 
     kalan_dk = (saat.next_close - saat.timestamp).total_seconds() / 60
+    if kalan_dk > HEPSINI_KAPAT_DK:
+        try:
+            stop_yonet(trading, veri, durum, simdi)
+        except Exception as e:
+            kaydet(f"Stop yönetimi hatası: {e}")
+            bildir(f"⚠️ Stop yönetimi hatası: {str(e)[:200]}")
     pozisyonlar = trading.get_all_positions()
     for p in pozisyonlar:
         kaydet(f"📂 {p.symbol}: {p.qty} adet, giriş {float(p.avg_entry_price):.2f}, "
@@ -586,22 +761,34 @@ def _calistir(test_modu, durum):
         if adet < 1:
             kaydet(f"   {s['Hisse']}: {fiyat} $, bütçe {butce:.2f} $ — 1 tam adet alınamıyor, atlandı.")
             continue
-        emir = MarketOrderRequest(
-            symbol=s["Hisse"], qty=adet, side=OrderSide.BUY, time_in_force=TimeInForce.DAY,
-            order_class=OrderClass.BRACKET,
-            take_profit=TakeProfitRequest(limit_price=yuvarla(fiyat * (1 + KAR_AL / 100))),
-            stop_loss=StopLossRequest(stop_price=yuvarla(fiyat * (1 - ZARAR_KES / 100))))
+        emir = MarketOrderRequest(symbol=s["Hisse"], qty=adet, side=OrderSide.BUY, time_in_force=TimeInForce.DAY)
         try:
-            trading.submit_order(emir)
-            msg = (f"✅ ALINDI: {s['Hisse']} {adet} adet ~{fiyat} $ (≈{adet * fiyat:.2f} $)\n{s['Gerekce']} · 15 dk %{s['15dk%']}\n"
-                   f"Kâr-al {yuvarla(fiyat * (1 + KAR_AL / 100))} / Zarar-kes {yuvarla(fiyat * (1 - ZARAR_KES / 100))}")
+            gonderilen = trading.submit_order(emir)
+            g = fiyat
+            for _ in range(10):             # dolmasını bekle, sonra stop hemen konsun
+                o = trading.get_order_by_id(gonderilen.id)
+                if o.filled_avg_price and float(o.filled_qty or 0) >= adet:
+                    g = float(o.filled_avg_price)
+                    break
+                time.sleep(2)
+            z = zararsiz_fiyat(g)
+            st = takip_stop_fiyati(g, g, z, TAKIP_MESAFE)
+            msg = (f"✅ ALINDI: {s['Hisse']} {adet} adet ~{yuvarla(g)} $ (≈{adet * g:.2f} $)\n{s['Gerekce']} · 15 dk %{s['15dk%']}\n"
+                   f"Hedef (gösterim) {yuvarla(g * (1 + GOSTERIM_HEDEF / 100))} (%+{GOSTERIM_HEDEF:g}) · "
+                   f"Stop {yuvarla(st)} (%{(st / g - 1) * 100:+.2f}) · takip eden stop")
             kaydet(msg)
             bildir(msg)
             bos -= 1
-            nakit -= adet * fiyat
+            nakit -= adet * g
         except Exception as e:
             kaydet(f"❌ {s['Hisse']} emri reddedildi: {e}")
             bildir(f"❌ {s['Hisse']} emri reddedildi: {str(e)[:200]}")
+    if bos < MAKS_POZISYON - len(pozisyonlar):    # yeni alım yapıldı: stop emrini hemen koy
+        try:
+            stop_yonet(trading, veri, durum, simdi)
+        except Exception as e:
+            kaydet(f"Stop yönetimi hatası: {e}")
+            bildir(f"⚠️ Yeni pozisyona stop konamadı: {str(e)[:200]}")
 
 
 def calistir(test_modu=False):

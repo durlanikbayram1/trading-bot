@@ -223,7 +223,7 @@ function hesapCiz(){
  $('oto-alt').textContent=P.otomatik?'Açık · bot sinyallerde kendisi alım yapıyor':'Kapalı · sinyaller sadece bildiriliyor';
  $('risk').innerHTML=Object.entries(P.risk||{}).map(([k,v])=>`<div>${esc(k)}<b>${esc(v)}</b></div>`).join('');
  const pz=P.pozisyonlar||[];$('poz-say').textContent=pz.length+' pozisyon';
- $('pozlar').innerHTML=pz.length?pz.map(x=>`<div class="row"><div><b>${esc(x.hisse)}</b><div class="lbl num">${tr(x.adet,0)} adet · giriş ${x.giris}</div></div>
+ $('pozlar').innerHTML=pz.length?pz.map(x=>`<div class="row"><div><b>${esc(x.hisse)}</b><div class="lbl num">${tr(x.adet,0)} adet · giriş ${x.giris}</div>${x.stop!=null?`<div class="lbl num">🎯 hedef ${x.hedef} (+${tr(x.hedef_yuzde,1)}%) · ${x.kilit?'🔒':'🛑'} stop ${x.stop} (${sg(x.stop_yuzde)}%)</div>`:''}</div>
   <div class="num" style="text-align:right">${x.simdi}<div class="${rk(x.kz)}" style="font-size:13px">${sg(x.kz)} $ (${sg(x.kz_yuzde)}%)</div></div></div>`).join(''):'<div class="empty">Açık pozisyon yok</div>';
  const em=P.acik_emirler||[];$('emir-say').textContent=em.length;
  $('emirler').innerHTML=em.length?em.map(x=>`<div class="row"><div><span class="tag ${x.yon==='AL'?'up':'dn'}">${x.yon}</span> <b>${esc(x.hisse)}</b><div class="lbl">${x.tur==='limit'?'Kâr al':x.tur==='stop'?'Zarar kes':esc(x.tur)}</div></div>
