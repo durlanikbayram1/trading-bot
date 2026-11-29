@@ -47,6 +47,11 @@ HACIM_ESIGI = 3.0          # hacim, önceki günlerin aynı saatindeki ortalaman
 FIYAT_ESIGI = 0.5          # son 15 dk'da en az % kaç yükseliş
 MAKS_POZISYON = 2          # küçük hesap: aynı anda en fazla 2 hisse
 POZISYON_ORANI = 0.50      # her pozisyon için bakiyenin en fazla %50'si (sadece TAM adet alınır)
+MAKS_ISLEM_USD = 50.0      # bakiye ne olursa olsun bir işleme en fazla bu kadar $ (gerçek plan: 100 $ hesap)
+
+
+def pozisyon_butcesi(deger):
+    return min(deger * POZISYON_ORANI, MAKS_ISLEM_USD)
 # ---- Çıkış yöntemi: kripto botundaki "takip eden stop" ile birebir aynı ----
 # Her şey MALİYETE göre (alış + satış komisyonu + kayma dahil):
 #  - Başlangıç stopu: stop'ta satılırsa net zarar = TAKIP_MESAFE (%1).
@@ -751,7 +756,7 @@ def gun_sonu_ozeti(trading, veri, hesap, durum, simdi):
                         "alim": alim, "satim": len(emirler) - alim, "hisse_kz": hisse_kz, "islemler": bugunku,
                         "ayarlar": {"takip_mesafe": TAKIP_MESAFE, "kar_koru": KAR_KORU_ORAN, "hacim_esigi": HACIM_ESIGI,
                                     "fiyat_esigi": FIYAT_ESIGI, "fiyat_araligi": [MIN_FIYAT, MAKS_FIYAT],
-                                    "maks_pozisyon": MAKS_POZISYON, "pozisyon_orani": POZISYON_ORANI}}
+                                    "maks_pozisyon": MAKS_POZISYON, "pozisyon_orani": POZISYON_ORANI, "maks_islem_usd": MAKS_ISLEM_USD}}
     durum["son_ozet"] = bugun
 
 
@@ -955,7 +960,7 @@ def panel_yaz(trading, durum):
         "tarama": tarama, "gecmis": durum["gecmis"], "kayit": KAYIT[-15:],
         "dogruluk": durum.get("dogruluk"),
         "kurallar": {"hacim": HACIM_ESIGI, "yukselis": FIYAT_ESIGI, "kontrol_mum": KONTROL_MUM},
-        "risk": {"Pozisyon büyüklüğü": f"%{int(POZISYON_ORANI * 100)}", "En fazla hisse": MAKS_POZISYON,
+        "risk": {"İşlem başına": f"en fazla {pozisyon_butcesi(deger):,.0f} $", "En fazla hisse": MAKS_POZISYON,
                  "Çıkış": "Takip eden stop (sabit hedef yok)",
                  "Başlangıç stopu": f"Maliyetin %{TAKIP_MESAFE:g} altı".replace(".", ","),
                  "Kâr koruma": f"+%{KAR_KILIT_BASLA:g}'den itibaren kârın %{int(KAR_KORU_ORAN * 100)}'i".replace(".", ","),
@@ -982,9 +987,9 @@ def _calistir(test_modu, durum, tam=True):
     # 1 tam adet alınabilecek en yüksek fiyat (100 $ hesapta ~50 $)
     # Tarama bakiyeye göre yapılır: 1 tam adet alınabilecek en yüksek fiyatın üstündeki hisseler taranmaz.
     # Bir pozisyona en fazla bakiyenin POZISYON_ORANI kadarı ayrılır, eldeki nakit de aşılamaz.
-    maks_fiyat = min(deger * POZISYON_ORANI, float(hesap.cash) * 0.98)
+    maks_fiyat = min(pozisyon_butcesi(deger), float(hesap.cash) * 0.98)
     if maks_fiyat < MIN_FIYAT:                  # nakit pozisyonlardaysa panel yine pozisyon bütçesine göre dolsun
-        maks_fiyat = max(deger * POZISYON_ORANI, MIN_FIYAT)
+        maks_fiyat = max(pozisyon_butcesi(deger), MIN_FIYAT)
     maks_fiyat = min(maks_fiyat, MAKS_FIYAT)
     tara_ = lambda: tara(veri, simdi, trading, maks_fiyat)
 
@@ -1097,7 +1102,7 @@ def _sinyal_isle(trading, veri, durum, simdi, hesap, deger, kalan_dk, pozisyonla
             karar[s["Hisse"]] = "zaten elde / emri var"
             continue
         fiyat = s["Fiyat"]
-        butce = min(deger * POZISYON_ORANI, nakit * 0.98)
+        butce = min(pozisyon_butcesi(deger), nakit * 0.98)
         adet = int(butce / fiyat)
         if adet < 1:
             kaydet(f"   {s['Hisse']}: {fiyat} $, bütçe {butce:.2f} $ — 1 tam adet alınamıyor, atlandı.")
