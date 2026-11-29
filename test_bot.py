@@ -28,6 +28,7 @@ bot.TAKIP_MESAFE = float(os.environ.get("TEST_MESAFE", bot.TAKIP_MESAFE))
 KOVALAMA = float(os.environ.get("TEST_KOVALAMA", "0"))    # % ; giriş fiyatı sinyal fiyatının bu kadar üstündeyse alma (0 = kapalı)
 TEYIT = os.environ.get("TEST_TEYIT", "0") == "1"          # 1 dk bekle: fiyat sinyal fiyatının üstünde kaldıysa al
 VARYANT = os.environ.get("TEST_VARYANT", "mevcut")
+bot.ILK_ISLEM_SAATI = os.environ.get("TEST_ILK") or bot.ILK_ISLEM_SAATI   # ilk alım saati (NY), örn. 09:35
 
 trading, veri = bot.istemciler()
 satir = []
@@ -206,7 +207,7 @@ def simule(gun, onceki_gun, adim_dk, gunluk, b5, sembol_onceki):
 def ana():
     tam_gunler, tum = gunler()
     test_gunleri = tam_gunler[-GUN_SAYISI:]
-    yaz(f"VARYANT {VARYANT}: mesafe %{bot.TAKIP_MESAFE:g} · kovalama %{KOVALAMA:g} · teyit {'açık' if TEYIT else 'kapalı'}")
+    yaz(f"VARYANT {VARYANT}: ilk alım {bot.ILK_ISLEM_SAATI} NY · bütçe {BUTCE:g} $ · mesafe %{bot.TAKIP_MESAFE:g} · kovalama %{KOVALAMA:g} · teyit {'açık' if TEYIT else 'kapalı'}")
     yaz(f"Test günleri: {', '.join(map(str, test_gunleri))}")
     semboller = bot.tum_hisseler(trading)
     yaz(f"Tüm piyasa: {len(semboller)} hisse")

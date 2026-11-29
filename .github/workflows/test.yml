@@ -11,6 +11,9 @@ on:
       butce:
         description: "Pozisyon başına $ (100 $ hesap = 50, 100.000 $ hesap = 50000)"
         default: "50"
+      ilk:
+        description: "İlk alım saati, New York (09:35 = TR 17:35). Boşsa botun ayarı (09:45)"
+        default: ""
       mesafe:
         description: "Sadece bu stop mesafesini dene (örn. 5). Boşsa yukarıdaki seçim geçerli"
         default: ""
@@ -36,6 +39,7 @@ jobs:
           ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
           TEST_GUN: ${{ inputs.gun }}
           TEST_BUTCE: ${{ inputs.butce }}
+          TEST_ILK: ${{ inputs.ilk }}
           TEST_ADIM: "5"
           TEST_VARYANT: ${{ matrix.v[0] }}
           TEST_MESAFE: ${{ matrix.v[1] }}
