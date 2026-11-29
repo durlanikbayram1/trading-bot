@@ -31,7 +31,7 @@ HISSELER = ["AAPL", "MSFT", "NVDA", "TSLA", "AMZN", "META", "GOOGL", "AMD",
             "NFLX", "PLTR", "INTC", "COIN", "SOFI", "MARA", "RIVN", "NIO",
             "UBER", "SHOP", "SNAP", "F"]
 BORSALAR = {"NYSE", "NASDAQ", "AMEX", "ARCA", "NYSEARCA", "BATS"}   # OTC hariç
-MIN_FIYAT = 1.0            # 1 $ altı (penny) hisseler alınmaz
+MIN_FIYAT = 0.50           # 0,50 $ altı hisseler taranmaz
 MAKS_FIYAT = 10.0          # günlük sıçramalar genelde 10 $ altında: üstü taranmaz
 MIN_GUNLUK_HACIM = 20000   # bugünkü (IEX) hacim en az bu kadar adet olmalı (sığ hisseleri eler)
 ADAY_YUKSELEN = 60         # tüm piyasadan bugün en çok yükselen kaç hisse ayrıntılı taranır
@@ -105,6 +105,11 @@ def istemciler():
     return TradingClient(key, secret, paper=True), StockHistoricalDataClient(key, secret)
 
 
+def yuvarla(fiyat):
+    """Alpaca kuralı: 1 $ altı fiyatlarda en fazla 4, üstünde 2 ondalık."""
+    return round(float(fiyat), 4 if fiyat < 1 else 2)
+
+
 def ema(seri, n):
     return seri.ewm(span=n, adjust=False).mean()
 
@@ -159,7 +164,7 @@ def gostergeler(bars, simdi):
 
         satirlar.append({
             "Hisse": h, "Zaman": d.index[-1].strftime("%m-%d %H:%M"),
-            "Fiyat": round(float(son["close"]), 2),
+            "Fiyat": yuvarla(son["close"]),
             "HacimX": round(hx, 1), "15dk%": round(dg, 2),
             "Gun%": round((son["close"] / dunku_kapanis.iloc[-1] - 1) * 100, 2) if len(dunku_kapanis) else 0.0,
             "Puan": puan, "Etiket": etiket, "Gerekce": " · ".join(gerekce),
@@ -225,7 +230,7 @@ def tara(veri, simdi, trading=None, maks_fiyat=None):
         adaylar = HISSELER                     # yedek: piyasa görüntüsü alınamazsa eski liste
     else:
         kaydet(f"🌎 Tüm piyasa: {toplam} hisse tarandı, {len(adaylar)} aday ayrıntılı inceleniyor "
-               f"(fiyat {MIN_FIYAT:g}-{maks_fiyat:.0f} $)")
+               f"(fiyat {MIN_FIYAT:g}-{maks_fiyat:g} $)")
     istek = StockBarsRequest(symbol_or_symbols=adaylar, timeframe=TimeFrame(5, TimeFrameUnit.Minute),
                              start=simdi - timedelta(days=12), end=simdi, feed=DataFeed.IEX)
     tablo, bars = gostergeler(veri.get_stock_bars(istek).df, simdi)
@@ -584,12 +589,12 @@ def _calistir(test_modu, durum):
         emir = MarketOrderRequest(
             symbol=s["Hisse"], qty=adet, side=OrderSide.BUY, time_in_force=TimeInForce.DAY,
             order_class=OrderClass.BRACKET,
-            take_profit=TakeProfitRequest(limit_price=round(fiyat * (1 + KAR_AL / 100), 2)),
-            stop_loss=StopLossRequest(stop_price=round(fiyat * (1 - ZARAR_KES / 100), 2)))
+            take_profit=TakeProfitRequest(limit_price=yuvarla(fiyat * (1 + KAR_AL / 100))),
+            stop_loss=StopLossRequest(stop_price=yuvarla(fiyat * (1 - ZARAR_KES / 100))))
         try:
             trading.submit_order(emir)
             msg = (f"✅ ALINDI: {s['Hisse']} {adet} adet ~{fiyat} $ (≈{adet * fiyat:.2f} $)\n{s['Gerekce']} · 15 dk %{s['15dk%']}\n"
-                   f"Kâr-al {fiyat * (1 + KAR_AL / 100):.2f} / Zarar-kes {fiyat * (1 - ZARAR_KES / 100):.2f}")
+                   f"Kâr-al {yuvarla(fiyat * (1 + KAR_AL / 100))} / Zarar-kes {yuvarla(fiyat * (1 - ZARAR_KES / 100))}")
             kaydet(msg)
             bildir(msg)
             bos -= 1
