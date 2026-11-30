@@ -277,6 +277,16 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
   <div class="toggle"><div><b style="font-size:13px">Alış / satış / stop mesajları</b><div class="lbl" id="bl-alt" style="margin-top:2px">—</div></div><button class="sw" id="bl-sw" onclick="bildirimDegis()" aria-label="Alış satış mesajları"></button></div>
   <div class="msg" id="bl-msg"></div>
  </div>
+ <div class="card">
+  <div class="h"><h2>Anlık veri · Finnhub</h2><small id="fh-tag">—</small></div>
+  <div class="lbl" id="fh-alt" style="line-height:1.5">—</div>
+  <div id="fh-gir">
+   <label class="fld"><span>FINNHUB API KEY</span><input id="fh-key" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="finnhub.io → Dashboard → API Key"></label>
+   <button class="btn p" style="width:100%;margin-top:12px" onclick="fhKaydet()">ANAHTARI BOTA GÖNDER</button>
+  </div>
+  <button class="btn g" id="fh-sil" style="width:100%;margin-top:12px;display:none" onclick="fhSil()">ANAHTARI SİL</button>
+  <div class="msg" id="fh-msg"></div>
+ </div>
  <div id="hs-giris">
   <div class="card">
    <div class="h"><h2>Alpaca hesabına bağlan</h2><small>PAPER</small></div>
@@ -323,7 +333,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 </nav>
 
 <script>
-const SURUM='2026-11-30t';
+const SURUM='2026-12-01a';
 fetch('surum.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
  if(v&&v!==SURUM&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+encodeURIComponent(v)+location.hash)}).catch(()=>{});
 const tg=window.Telegram&&Telegram.WebApp;
@@ -390,7 +400,7 @@ function qIslemler(){ // bugünkü al/sat'ları eşleştir → kapanan işlemler
  const g={},out=[];(P.islemler||[]).forEach(x=>{if(x.yon==='AL')g[x.hisse]=x;else if(g[x.hisse]){const a=g[x.hisse];
   out.push({h:x.hisse,usd:(x.fiyat-a.fiyat)*x.adet,pct:(x.fiyat/a.fiyat-1)*100,t:x.zaman});delete g[x.hisse]}});return out}
 function ozetCiz(){
- $('h-deger').textContent=usd(P.hesap);botDurum();bildirimCiz();otoCiz();
+ $('h-deger').textContent=usd(P.hesap);botDurum();bildirimCiz();otoCiz();fhCiz();
  const dk=Math.round((Date.now()-new Date(P.guncelleme))/60000), acik=P.piyasa_acik;
  const t=P.tarama||[], pz=P.pozisyonlar||[];
  $('q-sub').textContent='PAPER · '+(t.length?t.length+' ADAY · ':'')+'0,50–10 $ · TÜM ABD';
@@ -690,6 +700,19 @@ function otoDegis(){
  OTO_BEKLE=yeni;otoCiz();
  hsMesaj('q-otoMsg',(yeni?'Açılıyor':'Kapatılıyor')+': bot sohbetine yönlendiriliyorsunuz, bot onay mesajı gönderecek.'+(yeni?'':' Açık pozisyonların stopları çalışmaya devam eder.'),true);
  tgAc('https://t.me/'+bot+'?start='+(yeni?'oto_ac':'oto_kapat'))}
+function fhCiz(){
+ if(!P||!$('fh-tag'))return;const f=P.finnhub||{var:false};
+ $('fh-tag').textContent=!f.var?'YOK':(f.bagli?'BAĞLI':'KAYITLI');
+ $('fh-alt').innerHTML=!f.var?'Ücretsiz anlık veri. finnhub.io\'dan ücretsiz kayıt olup aldığınız <b>API Key</b>\'i girin. Bot en hareketli 50 hisseyi anlık izleyip kayda alır; <b>alım-satıma karışmaz</b>.':
+  `Anahtar <b>${esc(f.key||'')}</b> · ${f.bagli?'akış açık, '+(f.abone||0)+' hisse izleniyor, '+(f.islem||0)+' işlem alındı':'akış seans sırasında açılır'}${f.hata?'<br>Son hata: '+esc(f.hata):''}`;
+ $('fh-gir').style.display=f.var?'none':'';$('fh-sil').style.display=f.var?'':'none'}
+function fhKaydet(){
+ const k=($('fh-key').value||'').trim(),bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot';
+ if(!/^[A-Za-z0-9_-]{10,62}$/.test(k)){hsMesaj('fh-msg','Anahtar hatalı görünüyor. Boşluksuz, finnhub.io\'daki gibi girin.',false);return}
+ hsMesaj('fh-msg','Bot sohbetine yönlendiriliyorsunuz; bot anahtarı doğrulayıp mesajı siler ve onay gönderir.',true);
+ $('fh-key').value='';
+ tgAc('https://t.me/'+bot+'?start=f_'+k)}
+function fhSil(){const bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot';tgAc('https://t.me/'+bot+'?start=fh_sil')}
 let BL_BEKLE=null;
 function bildirimCiz(){
  if(!P||!$('bl-sw'))return;const ac=BL_BEKLE!=null?BL_BEKLE:!!P.alsat_bildirim;

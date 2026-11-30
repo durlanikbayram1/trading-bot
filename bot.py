@@ -266,6 +266,73 @@ def hesap_cikis():
     return "🚪 Panel hesabından çıkış yapıldı. Bot GitHub'daki varsayılan anahtarlarla çalışacak."
 
 
+# ---------------------------------------------------------------- Finnhub (sadece kayıt amaçlı anlık veri)
+# Anahtar panelden/Telegram'dan gelir, 'finnhub' dalına ŞİFRELİ yazılır. Akış alım/satıma karışmaz.
+FINNHUB_DAL = "finnhub"
+_FH = {}                    # "anahtar": str|None, "akis": FinnhubAkis
+FINNHUB_KAYIT = []          # tamamlanan 1 dk mumlar (kayit dalına yazılır)
+
+
+def finnhub_anahtar():
+    if "yuklendi" not in _FH:
+        _FH["yuklendi"] = True
+        _FH["anahtar"] = os.environ.get("FINNHUB_KEY") or None
+        try:
+            ham = _git_dal_oku(FINNHUB_DAL, "finnhub.enc")
+            if ham and ham.strip():
+                _FH["anahtar"] = _sifre().decrypt(ham.strip().encode()).decode()
+        except Exception as e:
+            kaydet(f"⚠️ Finnhub anahtarı okunamadı: {type(e).__name__}")
+    return _FH.get("anahtar")
+
+
+def finnhub_kaydet(anahtar):
+    from finnhub_akis import anahtar_dogrula
+    anahtar = (anahtar or "").strip()
+    if not (10 <= len(anahtar) <= 64) or not anahtar.replace("_", "").replace("-", "").isalnum():
+        return False, "Finnhub anahtarının biçimi hatalı. finnhub.io panelindeki API Key'i boşluksuz girin."
+    tamam, neden = anahtar_dogrula(anahtar, requests)
+    if not tamam:
+        return False, neden + ". Anahtarı kontrol edip tekrar deneyin."
+    _git_dal_yaz(FINNHUB_DAL, {"finnhub.enc": _sifre().encrypt(anahtar.encode()).decode(),
+                               "README.md": "Panelden girilen Finnhub anahtarı (şifreli). Sadece veri kaydı için.\n"})
+    _FH.update(yuklendi=True, anahtar=anahtar)
+    return True, ("✅ Finnhub anahtarı kaydedildi.\nBot seansta en hareketli 50 hisseyi Finnhub'dan anlık izleyip "
+                  "kayda alacak. Alım-satıma karışmaz; veri IEX'ten iyi mi, gün sonunda karşılaştırılacak.")
+
+
+def finnhub_sil():
+    _git_dal_yaz(FINNHUB_DAL, {"README.md": "Finnhub anahtarı yok.\n"})
+    _FH.update(yuklendi=True, anahtar=None)
+    return "🗑 Finnhub anahtarı silindi. Anlık veri kaydı durdu."
+
+
+def finnhub_akis_esitle(semboller=None):
+    """Akışı anahtara göre başlatır/durdurur; istenirse izlenen hisseleri günceller."""
+    anahtar, akis = finnhub_anahtar(), _FH.get("akis")
+    if akis and akis.anahtar != anahtar:
+        akis.durdur()
+        _FH.pop("akis", None)
+        akis = None
+    if anahtar and not akis:
+        try:
+            from finnhub_akis import FinnhubAkis
+            akis = _FH["akis"] = FinnhubAkis(anahtar)
+            kaydet("📡 Finnhub anlık veri akışı başlatıldı (sadece kayıt).")
+        except Exception as e:
+            kaydet(f"⚠️ Finnhub akışı başlatılamadı: {type(e).__name__}: {e}")
+            return None
+    if akis and semboller is not None:
+        akis.abone_ol(semboller)
+    return akis
+
+
+def finnhub_topla():
+    akis = _FH.get("akis")
+    if akis:
+        FINNHUB_KAYIT.extend(akis.biten_mumlar())
+
+
 # ---------------------------------------------------------------- Telegram komutları
 def _tg(metod, **veri):
     token = os.environ.get("TELEGRAM_TOKEN")
@@ -338,6 +405,8 @@ def telegram_dinle(durum):
                 istek = {"t": "hesap", "k": parca[1] if len(parca) > 1 else "", "s": parca[2] if len(parca) > 2 else ""}
             elif parca and parca[0].split("@")[0] in ("/cikis", "/hesap_sil"):
                 istek = {"t": "cikis"}
+            elif parca and parca[0].split("@")[0] == "/finnhub":
+                istek = {"t": "finnhub", "k": parca[1] if len(parca) > 1 else ""}
             elif parca and parca[0].split("@")[0] == "/start" and len(parca) > 1:
                 # panelin HESAP sekmesinden gelen bağlantı: /start h_<KEY>_<SECRET> veya /start cikis
                 p1 = parca[1]
@@ -360,6 +429,10 @@ def telegram_dinle(durum):
                         continue
                 elif p1 == "cikis":
                     istek = {"t": "cikis"}
+                elif p1.startswith("f_"):           # panelden Finnhub anahtarı
+                    istek = {"t": "finnhub", "k": p1[2:]}
+                elif p1 == "fh_sil":
+                    istek = {"t": "finnhub_sil"}
                 elif p1 in ("oto_ac", "oto_kapat"):
                     OTOMATIK_ISLEM = durum["otomatik"] = p1 == "oto_ac"
                     _tg("deleteMessage", chat_id=sohbet, message_id=m["message_id"])
@@ -393,6 +466,26 @@ def telegram_dinle(durum):
                     durum.pop(a, None)
             kaydet(("🔑 " if tamam else "❌ Hesap girişi: ") + mesaj.split(chr(10))[0])
             _tg("sendMessage", chat_id=sohbet, text=mesaj if tamam else "❌ " + mesaj)
+        elif istek.get("t") == "finnhub":
+            try:
+                _tg("deleteMessage", chat_id=sohbet, message_id=m["message_id"])   # anahtar sohbette kalmasın
+            except Exception:
+                pass
+            try:
+                tamam, mesaj = finnhub_kaydet(istek.get("k", ""))
+            except Exception as e:
+                tamam, mesaj = False, f"Finnhub anahtarı kaydedilemedi: {str(e)[:150]}"
+            degisti = degisti or tamam
+            kaydet(("📡 " if tamam else "❌ Finnhub: ") + mesaj.split(chr(10))[0])
+            _tg("sendMessage", chat_id=sohbet, text=mesaj if tamam else "❌ " + mesaj)
+        elif istek.get("t") == "finnhub_sil":
+            try:
+                mesaj = finnhub_sil()
+                degisti = True
+            except Exception as e:
+                mesaj = f"❌ Silinemedi: {str(e)[:150]}"
+            kaydet(mesaj)
+            _tg("sendMessage", chat_id=sohbet, text=mesaj)
         elif istek.get("t") == "cikis":
             try:
                 mesaj = hesap_cikis()
@@ -689,12 +782,13 @@ def satislari_bildir(trading, veri, durum, simdi):
             bildir(mesaj)
         try:
             k = durum.get("pozlar", {}).get(o.symbol, {})
-            b = durum.get("giris_bilgi", {}).pop(o.symbol, {})
+            b = durum.get("giris_bilgi", {}).get(o.symbol, {})
             g = giris or k.get("giris")
             tepe_k = max(k.get("tepe", 0) or 0, tepe or 0)
             ISLEM_KAYDI.append({
                 "tarih": pd.Timestamp(o.filled_at).tz_convert(NY).strftime("%Y-%m-%d"),
                 "hisse": o.symbol, "adet": float(o.filled_qty),
+                "islem_id": o.symbol + "-" + (pd.Timestamp(al_zaman).tz_convert(NY).strftime("%Y%m%d%H%M%S") if al_zaman else "?"),
                 "giris_zaman": pd.Timestamp(al_zaman).tz_convert(NY).strftime("%H:%M:%S") if al_zaman else "",
                 "giris": g, "cikis_zaman": pd.Timestamp(o.filled_at).tz_convert(NY).strftime("%H:%M:%S"), "cikis": fiyat,
                 "sonuc_yuzde": round((fiyat / g - 1) * 100, 3) if g else None,
@@ -986,6 +1080,14 @@ def mfe_ozet(durum):
             "Ort. en yüksek": f(sum(maxlar) / len(maxlar)) if maxlar else "-"}
 
 
+def finnhub_panel():
+    a = finnhub_anahtar()
+    if not a:
+        return {"var": False}
+    akis = _FH.get("akis")
+    return {"var": True, "key": a[:3] + "…" + a[-3:], **(akis.durum() if akis else {"bagli": False, "abone": 0, "islem": 0, "hata": None})}
+
+
 def panel_yaz(trading, durum):
     simdi = pd.Timestamp.now(tz=NY)
     hesap, saat = trading.get_account(), trading.get_clock()
@@ -1043,6 +1145,7 @@ def panel_yaz(trading, durum):
         "bot_kullanici": durum.get("bot_kullanici"),
         "kl": durum.get("kl", [])[-300:],
         "alsat_bildirim": bool(durum.get("alsat_bildirim", ALSAT_BILDIRIMI)),
+        "finnhub": finnhub_panel(),
         "hesap_bilgi": {"no": _maske(hesap_no), "durum": str(getattr(hesap.status, "value", hesap.status)),
                         "para": "USD", **hesap_kaynak()},
         "pozisyonlar": pozisyonlar, "acik_emirler": acik_emirler, "islemler": islemler,
@@ -1191,6 +1294,11 @@ def _sinyal_isle(trading, veri, durum, simdi, hesap, deger, kalan_dk, pozisyonla
         if s["Hisse"] in eldekiler or s["Hisse"] in bekleyen:
             karar[s["Hisse"]] = "zaten elde / emri var"
             continue
+        if durum.get("alinan_mum", {}).get(s["Hisse"]) == s["Zaman"]:
+            # Hata düzeltmesi: 5 dk'lık mum tamamlanmadan tarama 2 dk'da bir yapılıyor; aynı (eski) mumun
+            # sinyaliyle stop sonrası tekrar tekrar alım yapılıyordu (30 Kasım: 42 tekrar, -2.718 $).
+            karar[s["Hisse"]] = "bu mumun sinyaliyle zaten alındı"
+            continue
         fiyat = s["Fiyat"]
         butce = min(pozisyon_butcesi(deger), nakit * 0.98)
         adet = int(butce / fiyat)
@@ -1217,7 +1325,13 @@ def _sinyal_isle(trading, veri, durum, simdi, hesap, deger, kalan_dk, pozisyonla
             if ALSAT_BILDIRIMI:
                 bildir(msg)
             karar[s["Hisse"]] = f"ALINDI {adet} adet @ {yuvarla(g)}"
-            durum.setdefault("giris_bilgi", {})[s["Hisse"]] = {
+            am = durum.setdefault("alinan_mum", {})
+            am[s["Hisse"]] = s["Zaman"]
+            durum["alinan_mum"] = dict(list(am.items())[-200:])
+            gb = durum.setdefault("giris_bilgi", {})
+            gb.pop(s["Hisse"], None)
+            durum["giris_bilgi"] = gb = dict(list(gb.items())[-100:])
+            gb[s["Hisse"]] = {
                 "fiyat": fiyat, "puan": int(s["Puan"]), "hacimx": s["HacimX"], "15dk": s["15dk%"],
                 "gun": s["Gun%"], "gerekce": s["Gerekce"], "zaman": pd.Timestamp(simdi).isoformat()}
             bos -= 1
@@ -1278,8 +1392,12 @@ def _csv_ekle(yol, satirlar):
         return
     df = pd.DataFrame(satirlar)
     yeni = not os.path.exists(yol)
-    if not yeni:                                # sütunlar değiştiyse eski başlığa uydur
+    if not yeni:
         eski = pd.read_csv(yol, nrows=0).columns.tolist()
+        ek = [c for c in df.columns if c not in eski]
+        if ek:                                  # yeni sütun eklendi: dosyayı genişletilmiş başlıkla yeniden yaz
+            pd.concat([pd.read_csv(yol), df], ignore_index=True).reindex(columns=eski + ek).to_csv(yol, index=False)
+            return
         df = df.reindex(columns=eski)
     df.to_csv(yol, mode="a", header=yeni, index=False)
 
@@ -1287,7 +1405,7 @@ def _csv_ekle(yol, satirlar):
 def kayit_yayinla():
     """Tüm verileri (işlemler, sinyaller, olaylar, gün özeti) GitHub'daki 'kayit' dalına GEÇMİŞİYLE yazar.
     Claude buradan inceleme yapar."""
-    global OLAYLAR, SINYAL_KAYDI, ISLEM_KAYDI
+    global OLAYLAR, SINYAL_KAYDI, ISLEM_KAYDI, FINNHUB_KAYIT
     ws, depo = os.environ.get("GITHUB_WORKSPACE"), os.environ.get("GITHUB_REPOSITORY")
     if not ws or not depo:
         return
@@ -1307,8 +1425,11 @@ def kayit_yayinla():
                     f.write("# Bot kayıtları\n\nHer seans günü için klasör: islemler.csv (kapanan işlemler), "
                             "sinyaller.csv (her AL sinyali ve botun kararı), olaylar.log (tüm olaylar), ozet.json.\n"
                             "Kök dizinde: tum_islemler.csv (tüm işlemler), hatalar.log (tüm hata/red mesajları).\n")
-        olaylar, sinyaller, islemler = OLAYLAR, SINYAL_KAYDI, ISLEM_KAYDI
-        OLAYLAR, SINYAL_KAYDI, ISLEM_KAYDI = [], [], []
+        olaylar, sinyaller, islemler, fmum = OLAYLAR, SINYAL_KAYDI, ISLEM_KAYDI, FINNHUB_KAYIT
+        OLAYLAR, SINYAL_KAYDI, ISLEM_KAYDI, FINNHUB_KAYIT = [], [], [], []
+        for gun in {x["zaman"][:10] for x in fmum}:
+            os.makedirs(os.path.join(KAYIT_DIZIN, gun), exist_ok=True)
+            _csv_ekle(os.path.join(KAYIT_DIZIN, gun, "finnhub_mumlar.csv"), [x for x in fmum if x["zaman"][:10] == gun])
         gun_olay = {}
         for o in olaylar:
             gun_olay.setdefault(o[:10], []).append(o)
@@ -1351,6 +1472,7 @@ def dongu():
     son_tarama = son_yayin = -1e9
     son_kayit = time.time()
     kapali_tur = False
+    finnhub_akis_esitle()
     while time.time() - bas < DONGU_DK * 60:
         tur = time.time()
         tam = tur - son_tarama >= TARAMA_SN
@@ -1365,6 +1487,17 @@ def dongu():
             _calistir(False, durum, tam)
             if tam:
                 son_tarama = tur
+                try:                            # Finnhub: elde olanlar + taramanın en iyileri (en fazla 50)
+                    izle = [p.symbol for p in trading.get_all_positions()]
+                    if SON_TARAMA is not None and not SON_TARAMA.empty:
+                        izle += SON_TARAMA.sort_values("Puan", ascending=False)["Hisse"].tolist()
+                    akis = finnhub_akis_esitle(izle if saat.is_open else None)
+                    if akis and saat.is_open:
+                        fd = akis.durum()
+                        kaydet(f"📡 Finnhub: {'bağlı' if fd['bagli'] else 'bağlı değil'}, {fd['abone']} hisse, "
+                               f"{fd['islem']} işlem alındı" + (f", hata: {fd['hata']}" if fd["hata"] else ""))
+                except Exception as e:
+                    kaydet(f"⚠️ Finnhub hatası: {type(e).__name__}: {e}")
                 kapali_tur = kapali_tur or not saat.is_open
         except Exception as e:
             kaydet(f"⚠️ Döngü hatası: {type(e).__name__}: {e}")
@@ -1380,6 +1513,7 @@ def dongu():
             yayinla()
             son_yayin = time.time()
         if time.time() - son_kayit >= KAYIT_SN:
+            finnhub_topla()
             kayit_yayinla()
             son_kayit = time.time()
         if saat is not None and not saat.is_open:
@@ -1395,6 +1529,7 @@ def dongu():
         kaydet(f"Panel hatası: {e}")
     durum_yaz(durum)
     yayinla()
+    finnhub_topla()
     kayit_yayinla()
 
 
