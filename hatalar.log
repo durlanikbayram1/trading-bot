@@ -11,3 +11,6 @@ error: failed to push some refs to 'https://github.c
 2026-11-30 12:59:10    kayıt yayın hatası: To https://github.com/durlanikbayram1/trading-bot.git
  ! [remote rejected] HEAD -> kayit (failed)
 error: failed to push some refs to 'https://github.c
+2026-11-30 13:09:55    kayıt yayın hatası: To https://github.com/durlanikbayram1/trading-bot.git
+ ! [remote rejected] HEAD -> kayit (missing necessary objects)
+error: failed to push some refs t
