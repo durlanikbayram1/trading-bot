@@ -8,8 +8,6 @@ Günün büyük yükselişlerini (0,50–10 $, gün içinde dipten en az %10 ko�
 Veri: kayit dalı (sinyaller.csv, islemler.csv) + Alpaca SIP 1 dk ve IEX 5 dk mumlar. Saatler New York.
 """
 import os, json
-from datetime import timedelta
-import numpy as np
 import pandas as pd
 import bot
 from alpaca.data.requests import StockBarsRequest
@@ -45,7 +43,7 @@ def ana():
     isl = pd.read_csv(f"kayit_veri/{TARIH}/islemler.csv")
     # adaylar: tüm piyasadan 0,50–10 $ arası, gün içi dipten zirveye >= %10 koşan hisseler
     sem = bot.tum_hisseler(trading)
-    gun = bars(sem, TimeFrame.Day, g0 - pd.Timedelta(days=6), g0 + pd.Timedelta(days=1), DataFeed.SIP)
+    gun = bars(sem, TimeFrame.Day, g0 - pd.Timedelta(days=6), son, DataFeed.SIP)
     gun = gun.reset_index()
     gun["d"] = pd.to_datetime(gun["timestamp"]).dt.tz_convert(NY).dt.strftime("%Y-%m-%d")
     bug = gun[gun["d"] == TARIH].set_index("symbol")
