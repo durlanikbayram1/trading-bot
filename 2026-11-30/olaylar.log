@@ -1851,3 +1851,109 @@ Hedef (gösterim) 4.01 (%+2) · Stop 3.87 (%-1.45) · takip eden stop
 2026-11-30 11:46:17 📂 CRWG: 2312 adet, giriş 3.93, şimdi 3.92, %-0.25
 2026-11-30 11:46:17 📂 LAES: 5055 adet, giriş 1.80, şimdi 1.79, %-0.56
 2026-11-30 11:46:17 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.90, %-0.34
+2026-11-30 11:46:37 🔒 CRWG: stop kâra geçti (3.93, girişe göre %+0.05)
+2026-11-30 11:46:37 🎯 CRWG: tepe 3.94 · stop 3.94 (girişe göre %+0.25)
+2026-11-30 11:46:38 📂 AEHG: 7280 adet, giriş 1.25, şimdi 1.25, %+0.00
+2026-11-30 11:46:38 📂 CRWG: 2312 adet, giriş 3.93, şimdi 3.94, %+0.38
+2026-11-30 11:46:38 📂 LAES: 5055 adet, giriş 1.80, şimdi 1.79, %-0.43
+2026-11-30 11:46:38 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.90, %-0.34
+2026-11-30 11:46:57 💰 SATILDI: CRWG 2312 adet @ 3.94 $ (%+0,25)
+Giriş: 3.93 $
+2026-11-30 11:46:57 📂 AEHG: 7280 adet, giriş 1.25, şimdi 1.25, %+0.00
+2026-11-30 11:46:57 📂 LAES: 5055 adet, giriş 1.80, şimdi 1.80, %+0.00
+2026-11-30 11:46:57 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.90, %-0.17
+2026-11-30 11:47:16 🤖 BOT ÇALIŞTI  2026-11-30 11:47 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:47:16 💼 Hesap: 90,850 $   Bugün: %-9.15   Gün içi işlem: sınırsız
+2026-11-30 11:47:17 📂 AEHG: 7280 adet, giriş 1.25, şimdi 1.25, %-0.40
+2026-11-30 11:47:17 📂 LAES: 5055 adet, giriş 1.80, şimdi 1.79, %-0.56
+2026-11-30 11:47:17 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.90, %-0.52
+2026-11-30 11:47:20 🌎 Tüm piyasa: 12688 hisse tarandı, 97 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:47:23 🔍 Tarama: 96 hisse, 3 AL sinyali, 24 izlemede.
+2026-11-30 11:47:26 ✅ ALINDI: CRWG 2311 adet ~3.94 $ (≈9105.34 $)
+Hacim 7,6x · VWAP üstü · EMA 9 > 21 · 15 dk %0.51
+Hedef (gösterim) 4.02 (%+2) · Stop 3.88 (%-1.45) · takip eden stop
+2026-11-30 11:47:26 🎯 CRWG: tepe 3.94 · stop 3.88 (girişe göre %-1.52)
+2026-11-30 11:47:37 📂 AEHG: 7280 adet, giriş 1.25, şimdi 1.25, %-0.40
+2026-11-30 11:47:37 📂 CRWG: 2311 adet, giriş 3.94, şimdi 3.93, %-0.25
+2026-11-30 11:47:37 📂 LAES: 5055 adet, giriş 1.80, şimdi 1.80, %-0.02
+2026-11-30 11:47:37 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.90, %-0.52
+2026-11-30 11:47:58 📂 AEHG: 7280 adet, giriş 1.25, şimdi 1.25, %+0.00
+2026-11-30 11:47:58 📂 CRWG: 2311 adet, giriş 3.94, şimdi 3.93, %-0.25
+2026-11-30 11:47:58 📂 LAES: 5055 adet, giriş 1.80, şimdi 1.80, %+0.00
+2026-11-30 11:47:58 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:48:17 🔒 CRWG: stop kâra geçti (3.94, girişe göre %+0.05)
+2026-11-30 11:48:17 🎯 CRWG: tepe 3.94 · stop 3.95 (girişe göre %+0.25)
+2026-11-30 11:48:18 📂 AEHG: 7280 adet, giriş 1.25, şimdi 1.25, %+0.00
+2026-11-30 11:48:18 📂 CRWG: 2311 adet, giriş 3.94, şimdi 3.94, %+0.13
+2026-11-30 11:48:18 📂 LAES: 5055 adet, giriş 1.80, şimdi 1.80, %+0.00
+2026-11-30 11:48:18 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:48:37 💰 SATILDI: CRWG 2311 adet @ 3.95 $ (%+0,25)
+Giriş: 3.94 $
+2026-11-30 11:48:37 💰 SATILDI: LAES 5055 adet @ 1.81 $ (%+0,56)
+Giriş: 1.80 $
+📈 Alımdan bu yana en yüksek: 1.80 $ (%+0,28)
+2026-11-30 11:48:37 🔒 AEHG: stop kâra geçti (1.25, girişe göre %+0.05)
+2026-11-30 11:48:37 🎯 AEHG: tepe 1.25 · stop 1.26 (girişe göre %+0.80)
+2026-11-30 11:48:38 📂 AEHG: 7280 adet, giriş 1.25, şimdi 1.25, %+0.40
+2026-11-30 11:48:38 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.90, %-0.35
+2026-11-30 11:48:57 🔻 AEHG: fiyat stopun altında (1.25 ≤ 1.26) — piyasadan satıldı.
+2026-11-30 11:48:57 📂 AEHG: 7280 adet, giriş 1.25, şimdi 1.25, %+0.40
+2026-11-30 11:48:57 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:49:16 🤖 BOT ÇALIŞTI  2026-11-30 11:49 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:49:16 💼 Hesap: 91,020 $   Bugün: %-8.98   Gün içi işlem: sınırsız
+2026-11-30 11:49:17 🔻 SATILDI: AEHG 7280 adet @ 1.25 $ (%+0,00)
+Giriş: 1.25 $
+2026-11-30 11:49:17 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.68
+2026-11-30 11:49:20 🌎 Tüm piyasa: 12688 hisse tarandı, 97 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:49:23 🔍 Tarama: 96 hisse, 3 AL sinyali, 24 izlemede.
+2026-11-30 11:49:27 ✅ ALINDI: CRWG 2316 adet ~3.95 $ (≈9148.20 $)
+Hacim 7,6x · VWAP üstü · EMA 9 > 21 · 15 dk %0.51
+Hedef (gösterim) 4.03 (%+2) · Stop 3.89 (%-1.45) · takip eden stop
+2026-11-30 11:49:29 ✅ ALINDI: AEHG 7281 adet ~1.25 $ (≈9101.25 $)
+Hacim 11,8x · EMA 9 > 21 · 15 dk %0.81
+Hedef (gösterim) 1.27 (%+2) · Stop 1.23 (%-1.45) · takip eden stop
+2026-11-30 11:49:32 ✅ ALINDI: LAES 5113 adet ~1.84 $ (≈9407.92 $)
+Hacim 8,4x · EMA 9 > 21 · 15 dk %0.56
+Hedef (gösterim) 1.88 (%+2) · Stop 1.81 (%-1.45) · takip eden stop
+2026-11-30 11:49:32 🔒 AEHG: stop kâra geçti (1.25, girişe göre %+0.05)
+2026-11-30 11:49:32 🎯 AEHG: tepe 1.25 · stop 1.26 (girişe göre %+0.80)
+2026-11-30 11:49:32 🎯 CRWG: tepe 3.95 · stop 3.89 (girişe göre %-1.52)
+2026-11-30 11:49:32 🎯 LAES: tepe 1.84 · stop 1.81 (girişe göre %-1.63)
+2026-11-30 11:49:37 🔻 AEHG: fiyat stopun altında (1.25 ≤ 1.26) — piyasadan satıldı.
+2026-11-30 11:49:38 📂 AEHG: 7281 adet, giriş 1.25, şimdi 1.25, %+0.40
+2026-11-30 11:49:38 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.94, %-0.25
+2026-11-30 11:49:38 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.84, %+0.00
+2026-11-30 11:49:38 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:49:57 🔻 SATILDI: AEHG 7281 adet @ 1.24 $ (%-0,80)
+Giriş: 1.25 $
+2026-11-30 11:49:57 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.94, %-0.38
+2026-11-30 11:49:57 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.83, %-0.70
+2026-11-30 11:49:57 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.88, %-0.86
+2026-11-30 11:50:17 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.94, %-0.38
+2026-11-30 11:50:17 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.82, %-0.81
+2026-11-30 11:50:17 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.88, %-0.86
+2026-11-30 11:50:37 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.93, %-0.51
+2026-11-30 11:50:37 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.83, %-0.55
+2026-11-30 11:50:37 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.88, %-0.86
+2026-11-30 11:50:57 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.92, %-0.63
+2026-11-30 11:50:57 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.82, %-0.81
+2026-11-30 11:50:57 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.88, %-0.86
+2026-11-30 11:51:16 🤖 BOT ÇALIŞTI  2026-11-30 11:51 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:51:16 💼 Hesap: 90,834 $   Bugün: %-9.17   Gün içi işlem: sınırsız
+2026-11-30 11:51:17 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.93, %-0.51
+2026-11-30 11:51:17 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.83, %-0.54
+2026-11-30 11:51:17 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.88, %-0.86
+2026-11-30 11:51:20 🌎 Tüm piyasa: 12688 hisse tarandı, 96 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:51:23 🔍 Tarama: 95 hisse, 4 AL sinyali, 24 izlemede.
+2026-11-30 11:51:25 ✅ ALINDI: ASPI 5343 adet ~1.71 $ (≈9136.53 $)
+Hacim 4,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.66
+Hedef (gösterim) 1.74 (%+2) · Stop 1.69 (%-1.45) · takip eden stop
+2026-11-30 11:51:32 ✅ ALINDI: RCAT 4110 adet ~2.24 $ (≈9206.40 $)
+Hacim 4,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.76
+Hedef (gösterim) 2.28 (%+2) · Stop 2.21 (%-1.45) · takip eden stop
+2026-11-30 11:51:40 ✅ ALINDI: OKLL 3414 adet ~2.67 $ (≈9115.38 $)
+Hacim 6,5x · VWAP üstü · EMA 9 > 21 · 15 dk %0.57
+Hedef (gösterim) 2.72 (%+2) · Stop 2.63 (%-1.45) · takip eden stop
+2026-11-30 11:51:40 🎯 ASPI: tepe 1.71 · stop 1.69 (girişe göre %-1.17)
+2026-11-30 11:51:41 🎯 OKLL: tepe 2.67 · stop 2.63 (girişe göre %-1.50)
+2026-11-30 11:51:41 🎯 RCAT: tepe 2.24 · stop 2.21 (girişe göre %-1.34)
