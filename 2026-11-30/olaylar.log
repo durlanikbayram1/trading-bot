@@ -1957,3 +1957,148 @@ Hedef (gösterim) 2.72 (%+2) · Stop 2.63 (%-1.45) · takip eden stop
 2026-11-30 11:51:40 🎯 ASPI: tepe 1.71 · stop 1.69 (girişe göre %-1.17)
 2026-11-30 11:51:41 🎯 OKLL: tepe 2.67 · stop 2.63 (girişe göre %-1.50)
 2026-11-30 11:51:41 🎯 RCAT: tepe 2.24 · stop 2.21 (girişe göre %-1.34)
+2026-11-30 11:51:48 📂 ASPI: 5343 adet, giriş 1.71, şimdi 1.71, %+0.00
+2026-11-30 11:51:48 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.93, %-0.51
+2026-11-30 11:51:48 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.83, %-0.27
+2026-11-30 11:51:48 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.88, %-0.86
+2026-11-30 11:51:48 📂 OKLL: 3414 adet, giriş 2.67, şimdi 2.66, %-0.20
+2026-11-30 11:51:48 📂 RCAT: 4110 adet, giriş 2.24, şimdi 2.23, %-0.45
+2026-11-30 11:52:08 📂 ASPI: 5343 adet, giriş 1.71, şimdi 1.71, %+0.00
+2026-11-30 11:52:08 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.94, %-0.13
+2026-11-30 11:52:08 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.83, %-0.27
+2026-11-30 11:52:08 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.88, %-0.86
+2026-11-30 11:52:08 📂 OKLL: 3414 adet, giriş 2.67, şimdi 2.67, %+0.01
+2026-11-30 11:52:08 📂 RCAT: 4110 adet, giriş 2.24, şimdi 2.23, %-0.22
+2026-11-30 11:52:28 📂 ASPI: 5343 adet, giriş 1.71, şimdi 1.71, %-0.29
+2026-11-30 11:52:28 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.93, %-0.51
+2026-11-30 11:52:28 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.84, %+0.00
+2026-11-30 11:52:28 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.88, %-0.86
+2026-11-30 11:52:28 📂 OKLL: 3414 adet, giriş 2.67, şimdi 2.67, %-0.19
+2026-11-30 11:52:28 📂 RCAT: 4110 adet, giriş 2.24, şimdi 2.23, %-0.22
+2026-11-30 11:52:47 🔒 ASPI: stop kâra geçti (1.71, girişe göre %+0.05)
+2026-11-30 11:52:47 🎯 ASPI: tepe 1.71 · stop 1.72 (girişe göre %+0.58)
+2026-11-30 11:52:48 📂 ASPI: 5343 adet, giriş 1.71, şimdi 1.71, %+0.07
+2026-11-30 11:52:48 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.92, %-0.63
+2026-11-30 11:52:48 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.84, %+0.00
+2026-11-30 11:52:48 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:52:48 📂 OKLL: 3414 adet, giriş 2.67, şimdi 2.67, %+0.00
+2026-11-30 11:52:48 📂 RCAT: 4110 adet, giriş 2.24, şimdi 2.23, %-0.22
+2026-11-30 11:53:07 🔻 ASPI: fiyat stopun altında (1.72 ≤ 1.72) — piyasadan satıldı.
+2026-11-30 11:53:08 📂 ASPI: 2898 adet, giriş 1.71, şimdi 1.72, %+0.29
+2026-11-30 11:53:08 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.92, %-0.76
+2026-11-30 11:53:08 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.85, %+0.33
+2026-11-30 11:53:08 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.71
+2026-11-30 11:53:08 📂 OKLL: 3414 adet, giriş 2.67, şimdi 2.67, %-0.19
+2026-11-30 11:53:08 📂 RCAT: 4110 adet, giriş 2.24, şimdi 2.23, %-0.22
+2026-11-30 11:53:26 🤖 BOT ÇALIŞTI  2026-11-30 11:53 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:53:26 💼 Hesap: 90,896 $   Bugün: %-9.10   Gün içi işlem: sınırsız
+2026-11-30 11:53:27 🔻 SATILDI: ASPI 5343 adet @ 1.71 $ (%+0,00)
+Giriş: 1.71 $
+📈 Alımdan bu yana en yüksek: 1.71 $ (%+0,00)
+2026-11-30 11:53:27 🔒 LAES: stop kâra geçti (1.84, girişe göre %+0.05)
+2026-11-30 11:53:27 🎯 LAES: tepe 1.85 · stop 1.85 (girişe göre %+0.54)
+2026-11-30 11:53:28 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.93, %-0.51
+2026-11-30 11:53:28 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.85, %+0.53
+2026-11-30 11:53:28 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:53:28 📂 OKLL: 3414 adet, giriş 2.67, şimdi 2.67, %-0.19
+2026-11-30 11:53:28 📂 RCAT: 4110 adet, giriş 2.24, şimdi 2.23, %-0.22
+2026-11-30 11:53:30 🌎 Tüm piyasa: 12688 hisse tarandı, 97 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:53:33 🔍 Tarama: 96 hisse, 4 AL sinyali, 24 izlemede.
+2026-11-30 11:53:36 ✅ ALINDI: ASPI 5346 adet ~1.72 $ (≈9195.12 $)
+Hacim 4,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.66
+Hedef (gösterim) 1.75 (%+2) · Stop 1.7 (%-1.45) · takip eden stop
+2026-11-30 11:53:36 🎯 ASPI: tepe 1.72 · stop 1.7 (girişe göre %-1.16)
+2026-11-30 11:53:36 ⏳ LAES: maliyetin altına düştü (1.84), maliyet fiyatına (1.85) limit satış bekliyor
+2026-11-30 11:53:47 🔻 LAES: fiyat stopun altında (1.84 ≤ 1.85) — piyasadan satıldı.
+2026-11-30 11:53:48 📂 ASPI: 5346 adet, giriş 1.72, şimdi 1.71, %-0.87
+2026-11-30 11:53:48 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.93, %-0.51
+2026-11-30 11:53:48 📂 LAES: 5113 adet, giriş 1.84, şimdi 1.84, %+0.27
+2026-11-30 11:53:48 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.70
+2026-11-30 11:53:48 📂 OKLL: 3414 adet, giriş 2.67, şimdi 2.67, %+0.00
+2026-11-30 11:53:48 📂 RCAT: 4110 adet, giriş 2.24, şimdi 2.23, %-0.41
+2026-11-30 11:54:07 🔻 SATILDI: LAES 5113 adet @ 1.84 $ (%+0,00)
+Giriş: 1.84 $
+📈 Alımdan bu yana en yüksek: 1.85 $ (%+0,54)
+2026-11-30 11:54:07 🔒 OKLL: stop kâra geçti (2.67, girişe göre %+0.05)
+2026-11-30 11:54:08 🎯 OKLL: tepe 2.67 · stop 2.68 (girişe göre %+0.37)
+2026-11-30 11:54:08 🔒 RCAT: stop kâra geçti (2.24, girişe göre %+0.05)
+2026-11-30 11:54:08 🎯 RCAT: tepe 2.25 · stop 2.25 (girişe göre %+0.45)
+2026-11-30 11:54:08 📂 ASPI: 5346 adet, giriş 1.72, şimdi 1.71, %-0.87
+2026-11-30 11:54:08 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.95, %-0.08
+2026-11-30 11:54:08 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.88, %-0.86
+2026-11-30 11:54:08 📂 OKLL: 3414 adet, giriş 2.67, şimdi 2.67, %+0.19
+2026-11-30 11:54:08 📂 RCAT: 4110 adet, giriş 2.24, şimdi 2.25, %+0.22
+2026-11-30 11:54:27 🔻 OKLL: fiyat stopun altında (2.67 ≤ 2.68) — piyasadan satıldı.
+2026-11-30 11:54:28 🔻 RCAT: fiyat stopun altında (2.25 ≤ 2.25) — piyasadan satıldı.
+2026-11-30 11:54:28 📂 ASPI: 5346 adet, giriş 1.72, şimdi 1.72, %-0.29
+2026-11-30 11:54:28 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.95, %-0.09
+2026-11-30 11:54:28 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.82
+2026-11-30 11:54:28 📂 OKLL: 3414 adet, giriş 2.67, şimdi 2.67, %+0.19
+2026-11-30 11:54:28 📂 RCAT: 4110 adet, giriş 2.24, şimdi 2.25, %+0.45
+2026-11-30 11:54:47 🔻 SATILDI: RCAT 4110 adet @ 2.24 $ (%+0,00)
+Giriş: 2.24 $
+📈 Alımdan bu yana en yüksek: 2.25 $ (%+0,22)
+2026-11-30 11:54:47 🔻 SATILDI: OKLL 3414 adet @ 2.67 $ (%+0,00)
+Giriş: 2.67 $
+📈 Alımdan bu yana en yüksek: 2.67 $ (%+0,00)
+2026-11-30 11:54:47 📂 ASPI: 5346 adet, giriş 1.72, şimdi 1.72, %-0.29
+2026-11-30 11:54:47 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.95, %-0.01
+2026-11-30 11:54:47 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:55:07 🔒 ASPI: stop kâra geçti (1.72, girişe göre %+0.05)
+2026-11-30 11:55:07 🎯 ASPI: tepe 1.73 · stop 1.73 (girişe göre %+0.58)
+2026-11-30 11:55:07 📂 ASPI: 5346 adet, giriş 1.72, şimdi 1.73, %+0.29
+2026-11-30 11:55:07 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.94, %-0.25
+2026-11-30 11:55:07 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:55:26 🤖 BOT ÇALIŞTI  2026-11-30 11:55 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:55:26 💼 Hesap: 91,011 $   Bugün: %-8.99   Gün içi işlem: sınırsız
+2026-11-30 11:55:27 🔻 ASPI: fiyat stopun altında (1.73 ≤ 1.73) — piyasadan satıldı.
+2026-11-30 11:55:27 🔒 CRWG: stop kâra geçti (3.95, girişe göre %+0.05)
+2026-11-30 11:55:27 🎯 CRWG: tepe 3.95 · stop 3.96 (girişe göre %+0.25)
+2026-11-30 11:55:28 📂 ASPI: 5346 adet, giriş 1.72, şimdi 1.73, %+0.58
+2026-11-30 11:55:28 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.95, %+0.11
+2026-11-30 11:55:28 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.58
+2026-11-30 11:55:30 🌎 Tüm piyasa: 12688 hisse tarandı, 97 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:55:34 🔍 Tarama: 96 hisse, 3 AL sinyali, 35 izlemede.
+2026-11-30 11:55:38 ✅ ALINDI: RCAT 4044 adet ~2.25 $ (≈9099.00 $)
+Hacim 7,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %5.13
+Hedef (gösterim) 2.29 (%+2) · Stop 2.22 (%-1.45) · takip eden stop
+2026-11-30 11:55:40 ✅ ALINDI: WYFI 1166 adet ~7.83 $ (≈9129.78 $)
+Hacim 6,6x · VWAP üstü · EMA 9 > 21 · 15 dk %1.56
+Hedef (gösterim) 7.99 (%+2) · Stop 7.72 (%-1.45) · takip eden stop
+2026-11-30 11:55:47 ✅ ALINDI: MPT 4417 adet ~2.06 $ (≈9099.02 $)
+Hacim 4,3x · VWAP üstü · EMA 9 > 21 · 15 dk %1.23
+Hedef (gösterim) 2.1 (%+2) · Stop 2.03 (%-1.45) · takip eden stop
+2026-11-30 11:55:47 ⏳ CRWG: maliyetin altına düştü (3.95), maliyet fiyatına (3.96) limit satış bekliyor
+2026-11-30 11:55:47 🎯 MPT: tepe 2.06 · stop 2.03 (girişe göre %-1.46)
+2026-11-30 11:55:47 🎯 RCAT: tepe 2.25 · stop 2.22 (girişe göre %-1.33)
+2026-11-30 11:55:48 🎯 WYFI: tepe 7.83 · stop 7.72 (girişe göre %-1.40)
+2026-11-30 11:55:52 🔻 SATILDI: ASPI 5346 adet @ 1.72 $ (%+0,00)
+Giriş: 1.72 $
+📈 Alımdan bu yana en yüksek: 1.71 $ (%-0,58)
+2026-11-30 11:55:53 🔒 WYFI: stop kâra geçti (7.83, girişe göre %+0.05)
+2026-11-30 11:55:53 🎯 WYFI: tepe 7.84 · stop 7.84 (girişe göre %+0.13)
+2026-11-30 11:55:53 📂 CRWG: 2316 adet, giriş 3.95, şimdi 3.95, %+0.00
+2026-11-30 11:55:53 📂 MPT: 4417 adet, giriş 2.06, şimdi 2.06, %+0.00
+2026-11-30 11:55:53 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:55:53 📂 RCAT: 4044 adet, giriş 2.25, şimdi 2.25, %-0.22
+2026-11-30 11:55:53 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.84, %+0.13
+2026-11-30 11:56:12 🔻 CRWG: fiyat stopun altında (3.96 ≤ 3.96) — piyasadan satıldı.
+2026-11-30 11:56:13 ⏳ WYFI: maliyetin altına düştü (7.83), maliyet fiyatına (7.84) limit satış bekliyor
+2026-11-30 11:56:13 📂 MPT: 4417 adet, giriş 2.06, şimdi 2.06, %+0.00
+2026-11-30 11:56:13 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.75
+2026-11-30 11:56:13 📂 RCAT: 4044 adet, giriş 2.25, şimdi 2.25, %-0.22
+2026-11-30 11:56:13 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.83, %-0.06
+2026-11-30 11:56:33 🔻 SATILDI: CRWG 2316 adet @ 3.95 $ (%+0,00)
+Giriş: 3.95 $
+📈 Alımdan bu yana en yüksek: 3.95 $ (%+0,00)
+2026-11-30 11:56:33 🔒 RCAT: stop kâra geçti (2.25, girişe göre %+0.05)
+2026-11-30 11:56:34 🎯 RCAT: tepe 2.25 · stop 2.26 (girişe göre %+0.44)
+2026-11-30 11:56:34 📂 MPT: 4417 adet, giriş 2.06, şimdi 2.06, %+0.00
+2026-11-30 11:56:34 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.69
+2026-11-30 11:56:34 📂 RCAT: 4044 adet, giriş 2.25, şimdi 2.25, %+0.22
+2026-11-30 11:56:34 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.83, %+0.00
+2026-11-30 11:56:53 🔻 RCAT: fiyat stopun altında (2.26 ≤ 2.26) — piyasadan satıldı.
+2026-11-30 11:56:53 📂 MPT: 4417 adet, giriş 2.06, şimdi 2.05, %-0.39
+2026-11-30 11:56:53 📂 NIO: 3179 adet, giriş 2.91, şimdi 2.89, %-0.75
+2026-11-30 11:56:53 📂 RCAT: 4044 adet, giriş 2.25, şimdi 2.26, %+0.44
+2026-11-30 11:56:53 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.83, %+0.00
