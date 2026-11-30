@@ -282,6 +282,9 @@ def panel_url():
 
 
 def telegram_dinle(durum):
+    global ALSAT_BILDIRIMI
+    if "alsat_bildirim" in durum:               # panelden açılıp kapatılan ayar
+        ALSAT_BILDIRIMI = bool(durum["alsat_bildirim"])
     """Bota gelen mesajları okur: panelden hesap girişi/çıkışı, /hesap, /cikis, /panel komutları.
     Sadece TELEGRAM_CHAT_ID sohbetinden gelenler işlenir; anahtar içeren mesajlar okunur okunmaz silinir."""
     sohbet = str(os.environ.get("TELEGRAM_CHAT_ID", ""))
@@ -355,6 +358,14 @@ def telegram_dinle(durum):
                         continue
                 elif p1 == "cikis":
                     istek = {"t": "cikis"}
+                elif p1 in ("bildirim_ac", "bildirim_kapat"):
+                    ALSAT_BILDIRIMI = durum["alsat_bildirim"] = p1 == "bildirim_ac"
+                    _tg("deleteMessage", chat_id=sohbet, message_id=m["message_id"])
+                    _tg("sendMessage", chat_id=sohbet, text="🔔 Alış/satış mesajları AÇILDI." if ALSAT_BILDIRIMI
+                        else "🔕 Alış/satış mesajları KAPATILDI. İşlemleri panelden takip edebilirsiniz.")
+                    kaydet(f"Alış/satış bildirimleri: {'açık' if ALSAT_BILDIRIMI else 'kapalı'}")
+                    degisti = True
+                    continue
         if not istek:
             continue
         if istek.get("t") == "hesap":
@@ -985,6 +996,7 @@ def panel_yaz(trading, durum):
         "otomatik": OTOMATIK_ISLEM,
         "bot_kullanici": durum.get("bot_kullanici"),
         "kl": durum.get("kl", [])[-300:],
+        "alsat_bildirim": bool(durum.get("alsat_bildirim", ALSAT_BILDIRIMI)),
         "hesap_bilgi": {"no": _maske(hesap_no), "durum": str(getattr(hesap.status, "value", hesap.status)),
                         "para": "USD", **hesap_kaynak()},
         "pozisyonlar": pozisyonlar, "acik_emirler": acik_emirler, "islemler": islemler,

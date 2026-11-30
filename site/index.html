@@ -267,6 +267,11 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 </section>
 
 <section class="tab" id="hesap">
+ <div class="card">
+  <div class="h"><h2>Bildirimler</h2><small id="bl-tag">—</small></div>
+  <div class="toggle"><div><b style="font-size:13px">Alış / satış mesajları</b><div class="lbl" id="bl-alt" style="margin-top:2px">—</div></div><div class="sw" id="bl-sw" onclick="bildirimDegis()"></div></div>
+  <div class="msg" id="bl-msg"></div>
+ </div>
  <div id="hs-giris">
   <div class="card">
    <div class="h"><h2>Alpaca hesabına bağlan</h2><small>PAPER</small></div>
@@ -313,7 +318,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 </nav>
 
 <script>
-const SURUM='2026-11-30q';
+const SURUM='2026-11-30r';
 fetch('surum.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
  if(v&&v!==SURUM&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+encodeURIComponent(v)+location.hash)}).catch(()=>{});
 const tg=window.Telegram&&Telegram.WebApp;
@@ -380,7 +385,7 @@ function qIslemler(){ // bugünkü al/sat'ları eşleştir → kapanan işlemler
  const g={},out=[];(P.islemler||[]).forEach(x=>{if(x.yon==='AL')g[x.hisse]=x;else if(g[x.hisse]){const a=g[x.hisse];
   out.push({h:x.hisse,usd:(x.fiyat-a.fiyat)*x.adet,pct:(x.fiyat/a.fiyat-1)*100,t:x.zaman});delete g[x.hisse]}});return out}
 function ozetCiz(){
- $('h-deger').textContent=usd(P.hesap);botDurum();
+ $('h-deger').textContent=usd(P.hesap);botDurum();bildirimCiz();
  const dk=Math.round((Date.now()-new Date(P.guncelleme))/60000), acik=P.piyasa_acik;
  const t=P.tarama||[], pz=P.pozisyonlar||[];
  $('q-sub').textContent='PAPER · '+(t.length?t.length+' ADAY · ':'')+'0,50–10 $ · TÜM ABD';
@@ -670,6 +675,18 @@ function adim(n){
  const par=(n===1?'k_'+HK.k:'s_'+HK.s);
  if(par.length>64){hsMesaj('hs-msg2','Anahtar beklenenden uzun. Bota şunu yazın: /hesap <api key> <secret key>',false);return}
  tgAc('https://t.me/'+bot+'?start='+par)}
+let BL_BEKLE=null;
+function bildirimCiz(){
+ if(!P||!$('bl-sw'))return;const ac=BL_BEKLE!=null?BL_BEKLE:!!P.alsat_bildirim;
+ $('bl-sw').className='sw'+(ac?' on':'');
+ $('bl-tag').textContent=BL_BEKLE!=null?'GÖNDERİLDİ · BEKLENİYOR':(ac?'AÇIK':'KAPALI');
+ $('bl-alt').textContent=ac?'Her alım ve satışta Telegram mesajı gelir':'Mesaj gelmez · işlemler panelde ve kayıtlarda görünür';
+ if(BL_BEKLE!=null&&BL_BEKLE===!!P.alsat_bildirim)BL_BEKLE=null}
+function bildirimDegis(){
+ const yeni=!(BL_BEKLE!=null?BL_BEKLE:!!P.alsat_bildirim),bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot';
+ BL_BEKLE=yeni;bildirimCiz();
+ hsMesaj('bl-msg','Bot sohbetine yönlendiriliyorsunuz. Bot ayarı alınca onay mesajı gönderir (seans dışında birkaç dakika sürebilir).',true);
+ tgAc('https://t.me/'+bot+'?start='+(yeni?'bildirim_ac':'bildirim_kapat'))}
 function hesapCikis(){
  const bitir=(botda)=>{depo.sil();HK=null;hesapYukle();
   if(botda){const bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot';tgAc('https://t.me/'+bot+'?start=cikis')}};
