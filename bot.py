@@ -75,6 +75,7 @@ YENI_ISLEM_BITIS_DK = 45
 HEPSINI_KAPAT_DK = 20
 KONTROL_MUM = 6            # sinyal doğruluğu: 6 mum (30 dk) sonra kontrol
 TEST_GUN = 365             # doğruluk testi kaç günlük veriyle yapılır
+ALSAT_BILDIRIMI = False     # alış/satış mesajları Telegram'a gönderilmesin (kullanıcı isteği); kayıtlara yine yazılır
 # ---- Sürekli çalışma (GitHub Actions içinde seans boyunca döngü) ----
 DONGU = os.environ.get("DONGU") == "1"
 DONGU_DK = int(os.environ.get("DONGU_DK", "330"))   # bir çalışmanın en uzun süresi (GitHub sınırı 360 dk)
@@ -663,7 +664,8 @@ def satislari_bildir(trading, veri, durum, simdi):
             except Exception as e:
                 kaydet(f"   zirve okunamadı: {e}")
         kaydet(mesaj)
-        bildir(mesaj)
+        if ALSAT_BILDIRIMI:
+            bildir(mesaj)
         try:
             k = durum.get("pozlar", {}).get(o.symbol, {})
             b = durum.get("giris_bilgi", {}).pop(o.symbol, {})
@@ -1075,7 +1077,8 @@ def _calistir(test_modu, durum, tam=True):
         if pozisyonlar:
             trading.close_all_positions(cancel_orders=True)
             kaydet("🔔 Kapanışa az kaldı: tüm pozisyonlar kapatıldı.")
-            bildir("🔔 Kapanışa az kaldı: tüm pozisyonlar kapatıldı.")
+            if ALSAT_BILDIRIMI:
+                bildir("🔔 Kapanışa az kaldı: tüm pozisyonlar kapatıldı.")
         if tam:
             tara_()
         return saat
@@ -1153,7 +1156,8 @@ def _sinyal_isle(trading, veri, durum, simdi, hesap, deger, kalan_dk, pozisyonla
                    f"Hedef (gösterim) {yuvarla(g * (1 + GOSTERIM_HEDEF / 100))} (%+{GOSTERIM_HEDEF:g}) · "
                    f"Stop {yuvarla(st)} (%{(st / g - 1) * 100:+.2f}) · takip eden stop")
             kaydet(msg)
-            bildir(msg)
+            if ALSAT_BILDIRIMI:
+                bildir(msg)
             karar[s["Hisse"]] = f"ALINDI {adet} adet @ {yuvarla(g)}"
             durum.setdefault("giris_bilgi", {})[s["Hisse"]] = {
                 "fiyat": fiyat, "puan": int(s["Puan"]), "hacimx": s["HacimX"], "15dk": s["15dk%"],
