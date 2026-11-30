@@ -356,3 +356,16 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-11-30 11:12:54,SNDG,1.27,6.3,1.6,9.48,75,"Hacim 6,3x · EMA 9 > 21",zaten elde / emri var
 2026-11-30 11:12:54,CONL,1.65,5.3,1.23,-2.37,75,"Hacim 5,3x · VWAP üstü",ALINDI 5598 adet @ 1.65
 2026-11-30 11:12:54,BTQ,1.62,5.6,1.25,19.49,75,"Hacim 5,6x · EMA 9 > 21",ALINDI 5701 adet @ 1.63
+2026-11-30 11:14:54,ZIP,6.91,24.9,1.84,8.48,90,"Hacim 24,9x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-11-30 11:14:54,BTBT,0.5527,3.6,0.89,16.48,80,"Hacim 3,6x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-11-30 11:14:54,BTQ,1.62,5.6,1.25,19.49,75,"Hacim 5,6x · EMA 9 > 21",zaten elde / emri var
+2026-11-30 11:14:54,CONL,1.65,5.3,1.23,-2.37,75,"Hacim 5,3x · VWAP üstü",zaten elde / emri var
+2026-11-30 11:14:54,SNDG,1.27,6.3,1.6,9.48,75,"Hacim 6,3x · EMA 9 > 21",ALINDI 7262 adet @ 1.29
+2026-11-30 11:16:54,AGLT,8.04,4.0,1.32,20.25,96,"Hacim 4,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1143 adet @ 8.07
+2026-11-30 11:16:54,CGTX,1.05,3.1,6.18,29.04,89,"Hacim 3,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 8759 adet @ 1.04
+2026-11-30 11:16:54,QS,3.04,8.0,1.0,1.34,89,"Hacim 8,0x · VWAP üstü · EMA 9 > 21",ALINDI 3025 adet @ 3.06
+2026-11-30 11:16:54,WYFI,7.66,6.2,0.86,16.59,86,"Hacim 6,2x · VWAP üstü · EMA 9 > 21",ALINDI 1200 adet @ 7.66
+2026-11-30 11:19:02,AGLT,8.04,4.0,1.32,20.25,96,"Hacim 4,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-11-30 11:19:02,CGTX,1.05,3.1,6.18,29.04,89,"Hacim 3,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-11-30 11:19:02,QS,3.04,8.0,1.0,1.34,89,"Hacim 8,0x · VWAP üstü · EMA 9 > 21",ALINDI 3034 adet @ 3.07
+2026-11-30 11:19:02,WYFI,7.66,6.2,0.86,16.59,86,"Hacim 6,2x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
