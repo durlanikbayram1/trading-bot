@@ -802,3 +802,161 @@ Hedef (gösterim) 0.5656 (%+2) · Stop 0.5465 (%-1.45) · takip eden stop
 2026-11-30 11:03:30 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.74
 2026-11-30 11:03:30 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-0.90
 2026-11-30 11:03:30 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.67, %+0.13
+2026-11-30 11:03:50 ⏳ WYFI: maliyetin altına düştü (7.66), maliyet fiyatına (7.67) limit satış bekliyor
+2026-11-30 11:03:50 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.19, %-0.24
+2026-11-30 11:03:50 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.78
+2026-11-30 11:03:50 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-0.90
+2026-11-30 11:03:50 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.66, %+0.00
+2026-11-30 11:04:10 🔻 WYFI: fiyat stopun altında (7.67 ≤ 7.67) — piyasadan satıldı.
+2026-11-30 11:04:10 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 11:04:10 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.40
+2026-11-30 11:04:10 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.82, %-1.29
+2026-11-30 11:04:10 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.67, %+0.13
+2026-11-30 11:04:29 🤖 BOT ÇALIŞTI  2026-11-30 11:04 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:04:29 💼 Hesap: 92,540 $   Bugün: %-7.46   Gün içi işlem: sınırsız
+2026-11-30 11:04:29 🔻 SATILDI: WYFI 105 adet @ 7.64 $ (%-0,29)
+Giriş: 7.66 $
+📈 Alımdan bu yana en yüksek: 7.67 $ (%+0,13)
+2026-11-30 11:04:30 🛑 CRWG: son çare stop (3.81) — piyasadan satıldı.
+2026-11-30 11:04:30 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 11:04:30 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.34
+2026-11-30 11:04:30 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.81, %-1.67
+2026-11-30 11:04:33 🌎 Tüm piyasa: 12688 hisse tarandı, 95 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:04:37 🔍 Tarama: 94 hisse, 10 AL sinyali, 36 izlemede.
+2026-11-30 11:04:39 ✅ ALINDI: BRUN 185 adet ~4.21 $ (≈778.85 $)
+Hacim 3,3x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.78
+Hedef (gösterim) 4.29 (%+2) · Stop 4.15 (%-1.45) · takip eden stop
+2026-11-30 11:04:41 ✅ ALINDI: CWVX 7 adet ~3.23 $ (≈22.61 $)
+Hacim 4,5x · VWAP üstü · EMA 9 > 21 · 15 dk %2.66
+Hedef (gösterim) 3.29 (%+2) · Stop 3.18 (%-1.45) · takip eden stop
+2026-11-30 11:04:41    BTQ: 1.65 $, bütçe 0.82 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:04:41    HIVE: 1.47 $, bütçe 0.82 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:04:41    AGLT: 7.94 $, bütçe 0.82 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:04:41    SERV: 2.63 $, bütçe 0.82 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:04:41    SNDG: 1.27 $, bütçe 0.82 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:04:41    LAES: 1.83 $, bütçe 0.82 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:04:41    SNXX: 2.1 $, bütçe 0.82 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:04:41 🎯 BRUN: tepe 4.21 · stop 4.15 (girişe göre %-1.43)
+2026-11-30 11:04:42 🎯 CWVX: tepe 3.23 · stop 3.18 (girişe göre %-1.55)
+2026-11-30 11:04:49 🔻 SATILDI: CRWG 11838 adet @ 3.80 $ (%-1,81)
+Giriş: 3.87 $
+📈 Alımdan bu yana en yüksek: 3.88 $ (%+0,26)
+2026-11-30 11:04:50 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 11:04:50 📂 BRUN: 185 adet, giriş 4.21, şimdi 4.20, %-0.24
+2026-11-30 11:04:50 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.43
+2026-11-30 11:04:50 📂 CWVX: 7 adet, giriş 3.23, şimdi 3.22, %-0.31
+2026-11-30 11:05:10 🔒 BRUN: stop kâra geçti (4.21, girişe göre %+0.05)
+2026-11-30 11:05:10 🎯 BRUN: tepe 4.21 · stop 4.22 (girişe göre %+0.24)
+2026-11-30 11:05:10 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 11:05:10 📂 BRUN: 185 adet, giriş 4.21, şimdi 4.21, %+0.12
+2026-11-30 11:05:10 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.76
+2026-11-30 11:05:10 📂 CWVX: 7 adet, giriş 3.23, şimdi 3.22, %-0.31
+2026-11-30 11:05:29 💰 SATILDI: BRUN 185 adet @ 4.22 $ (%+0,24)
+Giriş: 4.21 $
+2026-11-30 11:05:30 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.16, %-0.55
+2026-11-30 11:05:30 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.88
+2026-11-30 11:05:30 📂 CWVX: 7 adet, giriş 3.23, şimdi 3.23, %+0.00
+2026-11-30 11:05:50 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.17, %-0.49
+2026-11-30 11:05:50 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.79
+2026-11-30 11:05:50 📂 CWVX: 7 adet, giriş 3.23, şimdi 3.21, %-0.46
+2026-11-30 11:06:10 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 11:06:10 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.74
+2026-11-30 11:06:10 📂 CWVX: 7 adet, giriş 3.23, şimdi 3.21, %-0.46
+2026-11-30 11:06:29 🤖 BOT ÇALIŞTI  2026-11-30 11:06 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:06:29 💼 Hesap: 92,476 $   Bugün: %-7.52   Gün içi işlem: sınırsız
+2026-11-30 11:06:30 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 11:06:30 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.23
+2026-11-30 11:06:30 📂 CWVX: 7 adet, giriş 3.23, şimdi 3.21, %-0.62
+2026-11-30 11:06:33 🌎 Tüm piyasa: 12688 hisse tarandı, 95 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:06:37 🔍 Tarama: 94 hisse, 6 AL sinyali, 32 izlemede.
+2026-11-30 11:06:39 ✅ ALINDI: URG 17080 adet ~0.5397 $ (≈9218.08 $)
+Hacim 3,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.64
+Hedef (gösterim) 0.5505 (%+2) · Stop 0.5319 (%-1.45) · takip eden stop
+2026-11-30 11:06:43 ✅ ALINDI: BTQ 5604 adet ~1.64 $ (≈9190.56 $)
+Hacim 5,6x · VWAP üstü · EMA 9 > 21 · 15 dk %1.23
+Hedef (gösterim) 1.67 (%+2) · Stop 1.62 (%-1.45) · takip eden stop
+2026-11-30 11:06:45 ✅ ALINDI: ZIP 1336 adet ~6.92 $ (≈9245.12 $)
+Hacim 3,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.9
+Hedef (gösterim) 7.06 (%+2) · Stop 6.82 (%-1.45) · takip eden stop
+2026-11-30 11:06:48 ✅ ALINDI: DGXX 4362 adet ~2.13 $ (≈9291.06 $)
+Hacim 5,3x · VWAP üstü · EMA 9 > 21 · 15 dk %0.95
+Hedef (gösterim) 2.17 (%+2) · Stop 2.1 (%-1.45) · takip eden stop
+2026-11-30 11:06:50 ✅ ALINDI: SHMD 4058 adet ~2.13 $ (≈8643.54 $)
+Hacim 8,2x · VWAP üstü · EMA 9 > 21 · 15 dk %0.71
+Hedef (gösterim) 2.17 (%+2) · Stop 2.1 (%-1.45) · takip eden stop
+2026-11-30 11:06:52 ✅ ALINDI: NBIL 57 adet ~3.04 $ (≈173.28 $)
+Hacim 5,4x · EMA 9 > 21 · 15 dk %1.85
+Hedef (gösterim) 3.1 (%+2) · Stop 3.0 (%-1.45) · takip eden stop
+2026-11-30 11:06:53 🎯 BTQ: tepe 1.64 · stop 1.62 (girişe göre %-1.22)
+2026-11-30 11:06:53 🔒 CWVX: stop kâra geçti (3.23, girişe göre %+0.05)
+2026-11-30 11:06:53 🎯 CWVX: tepe 3.24 · stop 3.24 (girişe göre %+0.31)
+2026-11-30 11:06:53 🎯 DGXX: tepe 2.13 · stop 2.1 (girişe göre %-1.41)
+2026-11-30 11:06:53 🎯 NBIL: tepe 3.04 · stop 3.0 (girişe göre %-1.32)
+2026-11-30 11:06:53 🎯 SHMD: tepe 2.13 · stop 2.1 (girişe göre %-1.41)
+2026-11-30 11:06:54 🎯 URG: tepe 0.5397 · stop 0.5319 (girişe göre %-1.45)
+2026-11-30 11:06:54 🔒 ZIP: stop kâra geçti (6.92, girişe göre %+0.05)
+2026-11-30 11:06:54 🎯 ZIP: tepe 6.93 · stop 6.93 (girişe göre %+0.14)
+2026-11-30 11:06:58 💰 SATILDI: CWVX 7 adet @ 3.24 $ (%+0,31)
+Giriş: 3.23 $
+2026-11-30 11:06:58 💰 SATILDI: BTBT 23 adet @ 0.56 $ (%+0,25)
+Giriş: 0.55 $
+📈 Alımdan bu yana en yüksek: 0.56 $ (%+0,92)
+2026-11-30 11:07:00 🔻 ZIP: fiyat stopun altında (6.93 ≤ 6.93) — piyasadan satıldı.
+2026-11-30 11:07:00 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.20, %-0.12
+2026-11-30 11:07:00 📂 BTQ: 5604 adet, giriş 1.64, şimdi 1.64, %-0.30
+2026-11-30 11:07:00 📂 DGXX: 4362 adet, giriş 2.13, şimdi 2.12, %-0.47
+2026-11-30 11:07:00 📂 NBIL: 57 adet, giriş 3.04, şimdi 3.04, %+0.00
+2026-11-30 11:07:00 📂 SHMD: 4058 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-11-30 11:07:00 📂 URG: 17080 adet, giriş 0.54, şimdi 0.54, %-0.80
+2026-11-30 11:07:00 📂 ZIP: 1336 adet, giriş 6.92, şimdi 6.93, %+0.14
+2026-11-30 11:07:18 🔻 SATILDI: ZIP 1336 adet @ 6.92 $ (%-0,00)
+Giriş: 6.92 $
+2026-11-30 11:07:19 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.20, %-0.12
+2026-11-30 11:07:19 📂 BTQ: 5604 adet, giriş 1.64, şimdi 1.62, %-0.92
+2026-11-30 11:07:19 📂 DGXX: 4362 adet, giriş 2.13, şimdi 2.12, %-0.47
+2026-11-30 11:07:19 📂 NBIL: 57 adet, giriş 3.04, şimdi 3.03, %-0.33
+2026-11-30 11:07:19 📂 SHMD: 4058 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-11-30 11:07:19 📂 URG: 17080 adet, giriş 0.54, şimdi 0.54, %-0.87
+2026-11-30 11:07:38 🔒 AADX: stop kâra geçti (8.21, girişe göre %+0.05)
+2026-11-30 11:07:39 🎯 AADX: tepe 8.24 · stop 8.22 (girişe göre %+0.12)
+2026-11-30 11:07:39 🔒 NBIL: stop kâra geçti (3.04, girişe göre %+0.05)
+2026-11-30 11:07:39 🎯 NBIL: tepe 3.05 · stop 3.05 (girişe göre %+0.33)
+2026-11-30 11:07:39 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.24, %+0.36
+2026-11-30 11:07:39 📂 BTQ: 5604 adet, giriş 1.64, şimdi 1.62, %-0.92
+2026-11-30 11:07:39 📂 DGXX: 4362 adet, giriş 2.13, şimdi 2.12, %-0.47
+2026-11-30 11:07:39 📂 NBIL: 57 adet, giriş 3.04, şimdi 3.05, %+0.33
+2026-11-30 11:07:39 📂 SHMD: 4058 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-11-30 11:07:39 📂 URG: 17080 adet, giriş 0.54, şimdi 0.54, %-0.45
+2026-11-30 11:07:58 💰 SATILDI: NBIL 57 adet @ 3.05 $ (%+0,33)
+Giriş: 3.04 $
+2026-11-30 11:07:59 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.24, %+0.36
+2026-11-30 11:07:59 📂 BTQ: 5604 adet, giriş 1.64, şimdi 1.62, %-0.92
+2026-11-30 11:07:59 📂 DGXX: 4362 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-11-30 11:07:59 📂 SHMD: 4058 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-11-30 11:07:59 📂 URG: 17080 adet, giriş 0.54, şimdi 0.54, %-0.45
+2026-11-30 11:08:19 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.24, %+0.36
+2026-11-30 11:08:19 📂 BTQ: 5604 adet, giriş 1.64, şimdi 1.62, %-0.92
+2026-11-30 11:08:19 📂 DGXX: 4362 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-11-30 11:08:19 📂 SHMD: 4058 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-11-30 11:08:19 📂 URG: 17080 adet, giriş 0.54, şimdi 0.54, %-0.45
+2026-11-30 11:08:38 🤖 BOT ÇALIŞTI  2026-11-30 11:08 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:08:38 💼 Hesap: 92,694 $   Bugün: %-7.31   Gün içi işlem: sınırsız
+2026-11-30 11:08:39 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.24, %+0.36
+2026-11-30 11:08:39 📂 BTQ: 5604 adet, giriş 1.64, şimdi 1.62, %-0.92
+2026-11-30 11:08:39 📂 DGXX: 4362 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-11-30 11:08:39 📂 SHMD: 4058 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-11-30 11:08:39 📂 URG: 17080 adet, giriş 0.54, şimdi 0.54, %-0.45
+2026-11-30 11:08:42 🌎 Tüm piyasa: 12688 hisse tarandı, 95 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:08:46 🔍 Tarama: 94 hisse, 6 AL sinyali, 32 izlemede.
+2026-11-30 11:08:48 ✅ ALINDI: ZIP 1339 adet ~6.92 $ (≈9265.88 $)
+Hacim 3,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.9
+Hedef (gösterim) 7.06 (%+2) · Stop 6.82 (%-1.45) · takip eden stop
+2026-11-30 11:08:52 ✅ ALINDI: NBIL 62 adet ~3.05 $ (≈189.10 $)
+Hacim 5,4x · EMA 9 > 21 · 15 dk %1.85
+Hedef (gösterim) 3.11 (%+2) · Stop 3.01 (%-1.45) · takip eden stop
+2026-11-30 11:08:53 🔒 DGXX: stop kâra geçti (2.13, girişe göre %+0.05)
+2026-11-30 11:08:53 🎯 DGXX: tepe 2.13 · stop 2.14 (girişe göre %+0.47)
+2026-11-30 11:08:53 🎯 NBIL: tepe 3.05 · stop 3.01 (girişe göre %-1.31)
+2026-11-30 11:08:53 🔒 SHMD: stop kâra geçti (2.13, girişe göre %+0.05)
+2026-11-30 11:08:53 🎯 SHMD: tepe 2.14 · stop 2.14 (girişe göre %+0.47)
+2026-11-30 11:08:54 🎯 ZIP: tepe 6.92 · stop 6.82 (girişe göre %-1.45)
