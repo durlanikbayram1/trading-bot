@@ -171,7 +171,8 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
   <div><b>ABD MOMENTUM <i>×</i> QUANT</b><small id="q-sub">PAPER · ALPACA</small></div>
   <div class="qclk"><span class="qtg d" id="q-live">● —</span><b id="q-saat">--:--:--</b></div>
  </div>
- <button class="qbild" id="q-bild" onclick="bildirimDegis()"><span id="q-bildT">🔕 AL-SAT MESAJLARI: KAPALI</span><i class="sw" id="q-bildSw"></i></button>
+ <button class="qbild" id="q-oto" onclick="otoDegis()"><span id="q-otoT">🤖 OTOMATİK AL-SAT</span><i class="sw" id="q-otoSw"></i></button>
+ <div class="msg" id="q-otoMsg" style="margin:-4px 0 8px"></div>
  <div class="qtape"><div id="q-tape"></div></div>
  <div class="qpn">
   <div class="qph"><b>Hesap <em>· demo</em></b><span class="qtg a">TOPLAM DEĞER · USD</span></div>
@@ -263,7 +264,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
  <div class="card"><div class="h"><h2>Açık emirler</h2><small id="emir-say">—</small></div><div id="emirler"></div></div>
  <div class="card">
   <div class="h"><h2>Bot kuralları</h2></div>
-  <div class="toggle"><div><b>Otomatik al-sat</b><div class="lbl" id="oto-alt">—</div></div><div class="sw" id="oto-sw" role="img" aria-label="Otomatik al-sat durumu"></div></div>
+
   <div class="risk num" id="risk"></div>
   <div class="warn" style="margin-top:10px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Çıkış takip eden stopla yapılır: hisse yükseldikçe stop da yükselir, asla inmez. Maliyet geçilince pozisyon zararla kapanmaz. Kapanışa 20 dakika kala tüm pozisyonlar satılır.</div></div>
  </div>
@@ -322,7 +323,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 </nav>
 
 <script>
-const SURUM='2026-11-30s';
+const SURUM='2026-11-30t';
 fetch('surum.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
  if(v&&v!==SURUM&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+encodeURIComponent(v)+location.hash)}).catch(()=>{});
 const tg=window.Telegram&&Telegram.WebApp;
@@ -389,7 +390,7 @@ function qIslemler(){ // bugünkü al/sat'ları eşleştir → kapanan işlemler
  const g={},out=[];(P.islemler||[]).forEach(x=>{if(x.yon==='AL')g[x.hisse]=x;else if(g[x.hisse]){const a=g[x.hisse];
   out.push({h:x.hisse,usd:(x.fiyat-a.fiyat)*x.adet,pct:(x.fiyat/a.fiyat-1)*100,t:x.zaman});delete g[x.hisse]}});return out}
 function ozetCiz(){
- $('h-deger').textContent=usd(P.hesap);botDurum();bildirimCiz();
+ $('h-deger').textContent=usd(P.hesap);botDurum();bildirimCiz();otoCiz();
  const dk=Math.round((Date.now()-new Date(P.guncelleme))/60000), acik=P.piyasa_acik;
  const t=P.tarama||[], pz=P.pozisyonlar||[];
  $('q-sub').textContent='PAPER · '+(t.length?t.length+' ADAY · ':'')+'0,50–10 $ · TÜM ABD';
@@ -517,8 +518,7 @@ function qMc(T){
 
 /* ------------------------------------------------ İŞLEMLER */
 function islemCiz(){
- $('oto-sw').className='sw'+(P.otomatik?' on':'');
- $('oto-alt').textContent=P.otomatik?'Açık · bot sinyallerde kendisi alım yapıyor':'Kapalı · sinyaller sadece bildiriliyor';
+
  $('risk').innerHTML=Object.entries(P.risk||{}).map(([k,v])=>`<div>${esc(k)}<b>${esc(v)}</b></div>`).join('');
  const em=P.acik_emirler||[];$('emir-say').textContent=em.length;
  $('emirler').innerHTML=em.length?em.map(x=>`<div class="row"><div><span class="tag ${x.yon==='AL'?'up':'dn'}">${x.yon}</span> <b>${esc(x.hisse)}</b><div class="lbl">${x.tur==='limit'?'Limit':x.tur==='stop'?'Stop':esc(x.tur)}</div></div>
@@ -679,11 +679,20 @@ function adim(n){
  const par=(n===1?'k_'+HK.k:'s_'+HK.s);
  if(par.length>64){hsMesaj('hs-msg2','Anahtar beklenenden uzun. Bota şunu yazın: /hesap <api key> <secret key>',false);return}
  tgAc('https://t.me/'+bot+'?start='+par)}
+let OTO_BEKLE=null;
+function otoCiz(){
+ if(!P||!$('q-otoSw'))return;const ac=OTO_BEKLE!=null?OTO_BEKLE:!!P.otomatik;
+ if(OTO_BEKLE!=null&&OTO_BEKLE===!!P.otomatik)OTO_BEKLE=null;
+ $('q-otoSw').className='sw'+(ac?' on':'');
+ $('q-otoT').textContent=(ac?'🤖 OTOMATİK AL-SAT: AÇIK':'⏸ OTOMATİK AL-SAT: KAPALI')+(OTO_BEKLE!=null?' · GÖNDERİLDİ':'')}
+function otoDegis(){
+ const yeni=!(OTO_BEKLE!=null?OTO_BEKLE:!!P.otomatik),bot=(P&&P.bot_kullanici)||'ABD_Momentum_2026_bot';
+ OTO_BEKLE=yeni;otoCiz();
+ hsMesaj('q-otoMsg',(yeni?'Açılıyor':'Kapatılıyor')+': bot sohbetine yönlendiriliyorsunuz, bot onay mesajı gönderecek.'+(yeni?'':' Açık pozisyonların stopları çalışmaya devam eder.'),true);
+ tgAc('https://t.me/'+bot+'?start='+(yeni?'oto_ac':'oto_kapat'))}
 let BL_BEKLE=null;
 function bildirimCiz(){
  if(!P||!$('bl-sw'))return;const ac=BL_BEKLE!=null?BL_BEKLE:!!P.alsat_bildirim;
- $('q-bildSw').className='sw'+(ac?' on':'');
- $('q-bildT').textContent=(ac?'🔔 AL-SAT MESAJLARI: AÇIK':'🔕 AL-SAT MESAJLARI: KAPALI')+(BL_BEKLE!=null?' · GÖNDERİLDİ':'');
  $('bl-sw').className='sw'+(ac?' on':'');
  $('bl-tag').textContent=BL_BEKLE!=null?'GÖNDERİLDİ · BEKLENİYOR':(ac?'AÇIK':'KAPALI');
  $('bl-alt').textContent=ac?'Her alım ve satışta Telegram mesajı gelir':'Mesaj gelmez · işlemler panelde ve kayıtlarda görünür';

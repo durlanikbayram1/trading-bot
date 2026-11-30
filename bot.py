@@ -282,7 +282,9 @@ def panel_url():
 
 
 def telegram_dinle(durum):
-    global ALSAT_BILDIRIMI
+    global ALSAT_BILDIRIMI, OTOMATIK_ISLEM
+    if "otomatik" in durum:                     # panelden açılıp kapatılan otomatik al-sat
+        OTOMATIK_ISLEM = bool(durum["otomatik"])
     if "alsat_bildirim" in durum:               # panelden açılıp kapatılan ayar
         ALSAT_BILDIRIMI = bool(durum["alsat_bildirim"])
     """Bota gelen mesajları okur: panelden hesap girişi/çıkışı, /hesap, /cikis, /panel komutları.
@@ -358,6 +360,14 @@ def telegram_dinle(durum):
                         continue
                 elif p1 == "cikis":
                     istek = {"t": "cikis"}
+                elif p1 in ("oto_ac", "oto_kapat"):
+                    OTOMATIK_ISLEM = durum["otomatik"] = p1 == "oto_ac"
+                    _tg("deleteMessage", chat_id=sohbet, message_id=m["message_id"])
+                    _tg("sendMessage", chat_id=sohbet, text="🤖 Otomatik al-sat AÇILDI: bot sinyallerde kendisi alım yapacak." if OTOMATIK_ISLEM
+                        else "⏸ Otomatik al-sat KAPATILDI: yeni alım yapılmaz. Açık pozisyonların stopları yönetilmeye devam eder.")
+                    kaydet(f"Otomatik al-sat: {'açık' if OTOMATIK_ISLEM else 'kapalı'}")
+                    degisti = True
+                    continue
                 elif p1 in ("bildirim_ac", "bildirim_kapat"):
                     ALSAT_BILDIRIMI = durum["alsat_bildirim"] = p1 == "bildirim_ac"
                     _tg("deleteMessage", chat_id=sohbet, message_id=m["message_id"])
