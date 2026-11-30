@@ -213,3 +213,61 @@ Giriş: 1.91 $
 2026-11-30 10:03:29 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.03, %-0.98
 2026-11-30 10:03:49 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.03, %-0.98
 2026-11-30 10:04:09 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.08, %-0.09
+2026-11-30 10:04:29 🤖 BOT ÇALIŞTI  2026-11-30 10:04 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 10:04:29 💼 Hesap: 95,472 $   Bugün: %-4.53   Gün içi işlem: sınırsız
+2026-11-30 10:04:29 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.04, %-0.69
+2026-11-30 10:04:32 🌎 Tüm piyasa: 12694 hisse tarandı, 90 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 10:04:37 🔍 Tarama: 89 hisse, 7 AL sinyali, 35 izlemede.
+2026-11-30 10:04:41 ✅ ALINDI: LAES 21351 adet ~1.92 $ (≈40993.92 $)
+Hacim 89,4x · VWAP üstü · EMA 9 > 21 · 15 dk %7.01
+Hedef (gösterim) 1.96 (%+2) · Stop 1.89 (%-1.45) · takip eden stop
+2026-11-30 10:04:42 🎯 LAES: tepe 1.92 · stop 1.89 (girişe göre %-1.56)
+2026-11-30 10:04:49 📂 LAES: 21351 adet, giriş 1.92, şimdi 1.92, %-0.01
+2026-11-30 10:04:49 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.04, %-0.69
+2026-11-30 10:05:17 ⚠️ LAES stop hatası: {"available":"1059","code":40310000,"existing_qty":"1059","held_for_orders":"0","message":"insufficient qty available for order (requested: 10247, available: 1059)","symbol":"LAES"}
+2026-11-30 10:05:18 📂 LAES: 1059 adet, giriş 1.92, şimdi 1.89, %-1.56
+2026-11-30 10:05:18 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.04, %-0.69
+2026-11-30 10:05:29 🔻 SATILDI: LAES 20292 adet @ 1.89 $ (%-1,56)
+Giriş: 1.92 $
+2026-11-30 10:05:33 🎯 LAES: tepe 1.92 · stop 1.89 (girişe göre %-1.56)
+2026-11-30 10:05:33 📂 LAES: 1059 adet, giriş 1.92, şimdi 1.90, %-1.04
+2026-11-30 10:05:33 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.04, %-0.69
+2026-11-30 10:05:49 📂 LAES: 1059 adet, giriş 1.92, şimdi 1.91, %-0.42
+2026-11-30 10:05:49 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.05, %-0.69
+2026-11-30 10:06:09 🔻 SATILDI: LAES 1059 adet @ 1.89 $ (%-1,60)
+Giriş: 1.92 $
+📈 Alımdan bu yana en yüksek: 1.92 $ (%+0,00)
+2026-11-30 10:06:10 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.03, %-0.98
+2026-11-30 10:06:29 🤖 BOT ÇALIŞTI  2026-11-30 10:06 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 10:06:29 💼 Hesap: 94,366 $   Bugün: %-5.63   Gün içi işlem: sınırsız
+2026-11-30 10:06:29 🛑 TSSI: son çare stop (5.01) — piyasadan satıldı.
+2026-11-30 10:06:29 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.00, %-1.57
+2026-11-30 10:06:32 🌎 Tüm piyasa: 12694 hisse tarandı, 90 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 10:06:37 🔍 Tarama: 89 hisse, 5 AL sinyali, 34 izlemede.
+2026-11-30 10:06:43 ✅ ALINDI: AMPX 6391 adet ~6.55 $ (≈41869.01 $)
+Hacim 5,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.16
+Hedef (gösterim) 6.68 (%+2) · Stop 6.46 (%-1.45) · takip eden stop
+2026-11-30 10:06:44 🎯 AMPX: tepe 6.55 · stop 6.56 (girişe göre %+0.13)
+2026-11-30 10:06:49 🔻 SATILDI: TSSI 10330 adet @ 4.98 $ (%-1,97)
+Giriş: 5.08 $
+📈 Alımdan bu yana en yüksek: 5.07 $ (%-0,20)
+2026-11-30 10:06:50 🔻 AMPX: fiyat stopun altında (6.56 ≤ 6.56) — piyasadan satıldı.
+2026-11-30 10:06:50 📂 AMPX: 6391 adet, giriş 6.55, şimdi 6.56, %+0.08
+2026-11-30 10:07:09 💰 SATILDI: AMPX 6391 adet @ 6.56 $ (%+0,13)
+Giriş: 6.55 $
+2026-11-30 10:08:29 🤖 BOT ÇALIŞTI  2026-11-30 10:08 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 10:08:29 💼 Hesap: 94,215 $   Bugün: %-5.78   Gün içi işlem: sınırsız
+2026-11-30 10:08:32 🌎 Tüm piyasa: 12694 hisse tarandı, 90 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 10:08:36 🔍 Tarama: 89 hisse, 5 AL sinyali, 32 izlemede.
+2026-11-30 10:08:43 ✅ ALINDI: AMPX 7192 adet ~6.59 $ (≈47395.28 $)
+Hacim 5,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.16
+Hedef (gösterim) 6.72 (%+2) · Stop 6.49 (%-1.45) · takip eden stop
+2026-11-30 10:08:45 ✅ ALINDI: TRIP 5897 adet ~7.77 $ (≈45819.69 $)
+Hacim 5,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.03
+Hedef (gösterim) 7.93 (%+2) · Stop 7.66 (%-1.45) · takip eden stop
+2026-11-30 10:08:46 🎯 AMPX: tepe 6.59 · stop 6.49 (girişe göre %-1.52)
+2026-11-30 10:08:47 🎯 TRIP: tepe 7.79 · stop 7.78 (girişe göre %+0.13)
+2026-11-30 10:08:52 📂 AMPX: 7192 adet, giriş 6.59, şimdi 6.58, %-0.15
+2026-11-30 10:08:52 📂 TRIP: 5897 adet, giriş 7.77, şimdi 7.79, %+0.19
+2026-11-30 10:09:11 📂 AMPX: 7192 adet, giriş 6.59, şimdi 6.59, %+0.00
+2026-11-30 10:09:11 📂 TRIP: 5897 adet, giriş 7.77, şimdi 7.79, %+0.19
