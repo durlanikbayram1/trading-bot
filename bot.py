@@ -800,6 +800,17 @@ def emir_gonder(trading, istek):
             hata = e
             if "42210000" in str(e) or "less than current price" in str(e):
                 break                       # fiyat kuralı reddi: tekrar denemek boşuna
+            m = re.search(r'"available"\s*:\s*"?([0-9.]+)', str(e))
+            if "insufficient qty" in str(e) and m and getattr(istek, "qty", None):
+                mevcut = int(float(m.group(1)))   # kısmi dolum: pozisyon adedi değişmiş, kalan adetle tekrar dene
+                tutulan = re.search(r'"held_for_orders"\s*:\s*"?([0-9.]+)', str(e))
+                if mevcut <= 0:
+                    if tutulan and float(tutulan.group(1)) > 0:
+                        time.sleep(1.5)           # iptal edilen emrin adetleri henüz serbest kalmadı
+                        continue
+                    return None                   # pozisyon zaten kapanmış
+                istek.qty = mevcut
+                continue
             time.sleep(1.5)
     raise hata
 
@@ -912,9 +923,9 @@ def _stop_emri(trading, h, adet, giris, k, kilitli, emirler, hepsini_iptal):
             stop = max(stop, limit)
             uygun = [o for o in emirler if emir_tur(o) == "stop_limit"]
             if len(emirler) == 1 and uygun and abs(float(uygun[0].stop_price) - stop) < 1e-6 \
-                    and abs(float(uygun[0].limit_price) - limit) < 1e-6:
+                    and abs(float(uygun[0].limit_price) - limit) < 1e-6 and abs(float(uygun[0].qty) - adet) < 1e-9:
                 return
-            if len(emirler) == 1 and uygun:
+            if len(emirler) == 1 and uygun and abs(float(uygun[0].qty) - adet) < 1e-9:
                 trading.replace_order_by_id(uygun[0].id, ReplaceOrderRequest(stop_price=stop, limit_price=limit))
             else:
                 hepsini_iptal()
@@ -922,9 +933,9 @@ def _stop_emri(trading, h, adet, giris, k, kilitli, emirler, hepsini_iptal):
                                                            time_in_force=TimeInForce.DAY, stop_price=stop, limit_price=limit))
         else:
             uygun = [o for o in emirler if emir_tur(o) == "stop"]
-            if len(emirler) == 1 and uygun and abs(float(uygun[0].stop_price) - stop) < 1e-6:
+            if len(emirler) == 1 and uygun and abs(float(uygun[0].stop_price) - stop) < 1e-6 and abs(float(uygun[0].qty) - adet) < 1e-9:
                 return
-            if len(emirler) == 1 and uygun:
+            if len(emirler) == 1 and uygun and abs(float(uygun[0].qty) - adet) < 1e-9:
                 trading.replace_order_by_id(uygun[0].id, ReplaceOrderRequest(stop_price=stop))
             else:
                 hepsini_iptal()
