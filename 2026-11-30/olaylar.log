@@ -3537,3 +3537,77 @@ Giriş: 5.60 $
 2026-11-30 12:48:38 📂 PLUG: 8121 adet, giriş 1.10, şimdi 1.08, %-1.36
 2026-11-30 12:48:38 📂 RLX: 5335 adet, giriş 1.67, şimdi 1.66, %-0.90
 2026-11-30 12:48:38 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.74, %-1.21
+2026-11-30 12:48:58 🔻 PLUG: fiyat stopun altında (1.08 ≤ 1.08) — piyasadan satıldı.
+2026-11-30 12:48:58 📂 PLUG: 8121 adet, giriş 1.10, şimdi 1.08, %-1.36
+2026-11-30 12:48:58 📂 RLX: 5335 adet, giriş 1.67, şimdi 1.66, %-0.90
+2026-11-30 12:48:58 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.74, %-1.15
+2026-11-30 12:49:17 🔻 SATILDI: PLUG 8121 adet @ 1.08 $ (%-1,82)
+Giriş: 1.10 $
+📈 Alımdan bu yana en yüksek: 1.09 $ (%-0,45)
+2026-11-30 12:49:17 📂 RLX: 5335 adet, giriş 1.67, şimdi 1.66, %-0.90
+2026-11-30 12:49:17 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.74, %-1.15
+2026-11-30 12:49:36 🤖 BOT ÇALIŞTI  2026-11-30 12:49 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 12:49:36 💼 Hesap: 88,595 $   Bugün: %-11.41   Gün içi işlem: sınırsız
+2026-11-30 12:49:37 📂 RLX: 5335 adet, giriş 1.67, şimdi 1.66, %-0.90
+2026-11-30 12:49:37 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.74, %-1.21
+2026-11-30 12:49:40 🌎 Tüm piyasa: 12688 hisse tarandı, 98 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 12:49:44 🔍 Tarama: 98 hisse, 1 AL sinyali, 26 izlemede.
+2026-11-30 12:49:57 📂 RLX: 5335 adet, giriş 1.67, şimdi 1.66, %-0.90
+2026-11-30 12:49:57 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.74, %-1.21
+2026-11-30 12:50:18 📂 RLX: 5335 adet, giriş 1.67, şimdi 1.66, %-0.90
+2026-11-30 12:50:18 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.74, %-1.15
+2026-11-30 12:50:37 📂 RLX: 5335 adet, giriş 1.67, şimdi 1.66, %-0.90
+2026-11-30 12:50:37 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.74, %-1.15
+2026-11-30 12:50:57 📂 RLX: 5335 adet, giriş 1.67, şimdi 1.66, %-0.90
+2026-11-30 12:50:57 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.75, %-1.09
+2026-11-30 12:51:17 🔻 SATILDI: RLX 5335 adet @ 1.65 $ (%-1,20)
+Giriş: 1.67 $
+2026-11-30 12:51:18 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.75, %-1.02
+2026-11-30 12:51:37 🤖 BOT ÇALIŞTI  2026-11-30 12:51 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 12:51:37 💼 Hesap: 88,597 $   Bugün: %-11.40   Gün içi işlem: sınırsız
+2026-11-30 12:51:37 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.76, %-0.89
+2026-11-30 12:51:40 🌎 Tüm piyasa: 12688 hisse tarandı, 98 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 12:51:44 🔍 Tarama: 98 hisse, 3 AL sinyali, 17 izlemede.
+2026-11-30 12:51:48 ✅ ALINDI: RLX 5305 adet ~1.66 $ (≈8806.30 $)
+Hacim 6,4x · VWAP üstü · EMA 9 > 21 · 15 dk %1.52
+Hedef (gösterim) 1.69 (%+2) · Stop 1.64 (%-1.45) · takip eden stop
+2026-11-30 12:51:52 ✅ ALINDI: ATOM 3368 adet ~2.65 $ (≈8925.20 $)
+Hacim 4,0x · VWAP üstü · EMA 9 > 21 · 15 dk %1.15
+Hedef (gösterim) 2.7 (%+2) · Stop 2.61 (%-1.45) · takip eden stop
+2026-11-30 12:51:55 ✅ ALINDI: BTCZ 1593 adet ~5.56 $ (≈8857.08 $)
+Hacim 3,5x · VWAP üstü · EMA 9 > 21 · 15 dk %0.54
+Hedef (gösterim) 5.67 (%+2) · Stop 5.48 (%-1.45) · takip eden stop
+2026-11-30 12:51:55 🎯 ATOM: tepe 2.65 · stop 2.61 (girişe göre %-1.51)
+2026-11-30 12:51:55 🎯 BTCZ: tepe 5.56 · stop 5.48 (girişe göre %-1.44)
+2026-11-30 12:51:55 🎯 RLX: tepe 1.66 · stop 1.64 (girişe göre %-1.20)
+2026-11-30 12:52:01 📂 ATOM: 3368 adet, giriş 2.65, şimdi 2.65, %-0.19
+2026-11-30 12:52:01 📂 BTCZ: 1593 adet, giriş 5.56, şimdi 5.56, %-0.06
+2026-11-30 12:52:01 📂 RLX: 5305 adet, giriş 1.66, şimdi 1.65, %-0.60
+2026-11-30 12:52:01 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.77, %-0.77
+2026-11-30 12:52:21 📂 ATOM: 3368 adet, giriş 2.65, şimdi 2.64, %-0.38
+2026-11-30 12:52:21 📂 BTCZ: 1593 adet, giriş 5.56, şimdi 5.56, %+0.05
+2026-11-30 12:52:21 📂 RLX: 5305 adet, giriş 1.66, şimdi 1.65, %-0.60
+2026-11-30 12:52:21 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.77, %-0.77
+2026-11-30 12:52:41 📂 ATOM: 3368 adet, giriş 2.65, şimdi 2.64, %-0.38
+2026-11-30 12:52:41 📂 BTCZ: 1593 adet, giriş 5.56, şimdi 5.56, %+0.00
+2026-11-30 12:52:41 📂 RLX: 5305 adet, giriş 1.66, şimdi 1.65, %-0.60
+2026-11-30 12:52:41 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.75, %-1.02
+2026-11-30 12:53:01 🔒 BTCZ: stop kâra geçti (5.56, girişe göre %+0.05)
+2026-11-30 12:53:02 🎯 BTCZ: tepe 5.57 · stop 5.57 (girişe göre %+0.18)
+2026-11-30 12:53:03 📂 ATOM: 3368 adet, giriş 2.65, şimdi 2.64, %-0.38
+2026-11-30 12:53:03 📂 BTCZ: 1593 adet, giriş 5.56, şimdi 5.57, %+0.09
+2026-11-30 12:53:03 📂 RLX: 5305 adet, giriş 1.66, şimdi 1.65, %-0.60
+2026-11-30 12:53:03 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.75, %-1.06
+2026-11-30 12:53:21 ⏳ BTCZ: maliyetin altına düştü (5.56), maliyet fiyatına (5.57) limit satış bekliyor
+2026-11-30 12:53:21 📂 ATOM: 3368 adet, giriş 2.65, şimdi 2.64, %-0.38
+2026-11-30 12:53:21 📂 BTCZ: 1593 adet, giriş 5.56, şimdi 5.56, %+0.00
+2026-11-30 12:53:21 📂 RLX: 5305 adet, giriş 1.66, şimdi 1.65, %-0.60
+2026-11-30 12:53:21 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.75, %-1.06
+2026-11-30 12:53:40 🤖 BOT ÇALIŞTI  2026-11-30 12:53 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 12:53:40 💼 Hesap: 88,495 $   Bugün: %-11.50   Gün içi işlem: sınırsız
+2026-11-30 12:53:41 📂 ATOM: 3368 adet, giriş 2.65, şimdi 2.64, %-0.38
+2026-11-30 12:53:41 📂 BTCZ: 1593 adet, giriş 5.56, şimdi 5.56, %-0.00
+2026-11-30 12:53:41 📂 RLX: 5305 adet, giriş 1.66, şimdi 1.65, %-0.60
+2026-11-30 12:53:41 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.75, %-1.06
+2026-11-30 12:53:44 🌎 Tüm piyasa: 12688 hisse tarandı, 98 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 12:53:48 🔍 Tarama: 98 hisse, 3 AL sinyali, 17 izlemede.
