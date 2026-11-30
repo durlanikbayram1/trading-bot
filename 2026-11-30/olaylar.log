@@ -676,3 +676,129 @@ Giriş: 3.24 $
 Hacim 13,1x · VWAP üstü · EMA 9 > 21 · 15 dk %2.93
 Hedef (gösterim) 3.95 (%+2) · Stop 3.81 (%-1.45) · takip eden stop
 2026-11-30 10:56:53 🎯 CRWG: tepe 3.87 · stop 3.81 (girişe göre %-1.55)
+2026-11-30 10:58:29 🤖 BOT ÇALIŞTI  2026-11-30 10:58 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 10:58:29 💼 Hesap: 93,365 $   Bugün: %-6.64   Gün içi işlem: sınırsız
+2026-11-30 10:58:29 🔒 CRWG: stop kâra geçti (3.87, girişe göre %+0.05)
+2026-11-30 10:58:30 🎯 CRWG: tepe 3.88 · stop 3.88 (girişe göre %+0.26)
+2026-11-30 10:58:30 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 10:58:30 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.88, %+0.13
+2026-11-30 10:58:33 🌎 Tüm piyasa: 12688 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 10:58:37 🔍 Tarama: 93 hisse, 10 AL sinyali, 28 izlemede.
+2026-11-30 10:58:39 ✅ ALINDI: WYFI 105 adet ~7.66 $ (≈804.30 $)
+Hacim 5,3x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.23
+Hedef (gösterim) 7.81 (%+2) · Stop 7.55 (%-1.45) · takip eden stop
+2026-11-30 10:58:42 ✅ ALINDI: TARA 3 adet ~3.85 $ (≈11.55 $)
+Hacim 5,6x · VWAP üstü · EMA 9 > 21 · 15 dk %4.55
+Hedef (gösterim) 3.93 (%+2) · Stop 3.79 (%-1.45) · takip eden stop
+2026-11-30 10:58:42    RAM: 4.97 $, bütçe 1.51 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 10:58:42    CWVX: 3.27 $, bütçe 1.51 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 10:58:42    LAES: 1.84 $, bütçe 1.51 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 10:58:44 ✅ ALINDI: IREG 2 adet ~0.69 $ (≈1.38 $)
+Hacim 26,0x · EMA 9 > 21 · 15 dk %2.58
+Hedef (gösterim) 0.7038 (%+2) · Stop 0.68 (%-1.45) · takip eden stop
+2026-11-30 10:58:44    SNDU: 3.1 $, bütçe 0.16 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 10:58:44    SNXX: 2.08 $, bütçe 0.16 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 10:58:44 ⏳ CRWG: maliyetin altına düştü (3.86), maliyet fiyatına (3.88) limit satış bekliyor
+2026-11-30 10:58:45    IREG: Alpaca fiyatı 0.6721 stopun (0.68) altında — stop yerine hemen işlem yapılıyor.
+2026-11-30 10:58:45 🔻 IREG: fiyat stopun altında (0.6721 ≤ 0.68) — piyasadan satıldı.
+2026-11-30 10:58:45 🎯 TARA: tepe 3.85 · stop 3.79 (girişe göre %-1.56)
+2026-11-30 10:58:45 🎯 WYFI: tepe 7.66 · stop 7.55 (girişe göre %-1.44)
+2026-11-30 10:58:49 🔻 SATILDI: IREG 2 adet @ 0.67 $ (%-2,59)
+Giriş: 0.69 $
+2026-11-30 10:58:50 🎯 TARA: tepe 3.85 · stop 3.8 (girişe göre %-1.30)
+2026-11-30 10:58:50 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 10:58:50 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.86, %-0.26
+2026-11-30 10:58:50 📂 TARA: 3 adet, giriş 3.85, şimdi 3.85, %+0.04
+2026-11-30 10:58:50 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.63, %-0.39
+2026-11-30 10:59:10 🔒 TARA: stop kâra geçti (3.85, girişe göre %+0.05)
+2026-11-30 10:59:10 🎯 TARA: tepe 3.87 · stop 3.86 (girişe göre %+0.26)
+2026-11-30 10:59:10 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 10:59:10 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.86, %-0.26
+2026-11-30 10:59:10 📂 TARA: 3 adet, giriş 3.85, şimdi 3.86, %+0.26
+2026-11-30 10:59:10 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.64, %-0.31
+2026-11-30 10:59:30 🔻 TARA: fiyat stopun altında (3.86 ≤ 3.86) — piyasadan satıldı.
+2026-11-30 10:59:30 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.43
+2026-11-30 10:59:30 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.85, %-0.52
+2026-11-30 10:59:30 📂 TARA: 3 adet, giriş 3.85, şimdi 3.85, %+0.13
+2026-11-30 10:59:30 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.64, %-0.26
+2026-11-30 10:59:49 🔻 SATILDI: TARA 3 adet @ 3.85 $ (%+0,00)
+Giriş: 3.85 $
+2026-11-30 10:59:50 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.43
+2026-11-30 10:59:50 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.85, %-0.45
+2026-11-30 10:59:50 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.62, %-0.52
+2026-11-30 11:00:11 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.16, %-0.61
+2026-11-30 11:00:11 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.86, %-0.39
+2026-11-30 11:00:11 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.64, %-0.26
+2026-11-30 11:00:29 🤖 BOT ÇALIŞTI  2026-11-30 11:00 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:00:29 💼 Hesap: 92,918 $   Bugün: %-7.08   Gün içi işlem: sınırsız
+2026-11-30 11:00:30 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.15, %-0.73
+2026-11-30 11:00:30 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.85, %-0.65
+2026-11-30 11:00:30 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.64, %-0.20
+2026-11-30 11:00:33 🌎 Tüm piyasa: 12688 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:00:37 🔍 Tarama: 93 hisse, 9 AL sinyali, 37 izlemede.
+2026-11-30 11:00:44 ✅ ALINDI: BTBT 23 adet ~0.5545 $ (≈12.75 $)
+Hacim 4,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.96
+Hedef (gösterim) 0.5656 (%+2) · Stop 0.5465 (%-1.45) · takip eden stop
+2026-11-30 11:00:44    BRUN: 4.25 $, bütçe 0.29 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:00:44    BTQ: 1.65 $, bütçe 0.29 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:00:44    CWVX: 3.28 $, bütçe 0.29 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:00:44    HIVE: 1.47 $, bütçe 0.29 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:00:44    AGLT: 7.94 $, bütçe 0.29 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:00:44    SNDG: 1.27 $, bütçe 0.29 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:00:44    LAES: 1.83 $, bütçe 0.29 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:00:44    SNXX: 2.1 $, bütçe 0.29 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:00:44 🎯 BTBT: tepe 0.5545 · stop 0.5465 (girişe göre %-1.44)
+2026-11-30 11:00:50 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.15, %-0.73
+2026-11-30 11:00:50 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.55, %-0.18
+2026-11-30 11:00:50 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-1.03
+2026-11-30 11:00:50 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.64, %-0.20
+2026-11-30 11:01:10 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.13, %-0.92
+2026-11-30 11:01:10 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.55, %-0.38
+2026-11-30 11:01:10 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-1.03
+2026-11-30 11:01:10 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.63, %-0.40
+2026-11-30 11:01:30 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.13, %-0.97
+2026-11-30 11:01:30 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.55, %-0.65
+2026-11-30 11:01:30 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-1.16
+2026-11-30 11:01:30 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.63, %-0.33
+2026-11-30 11:01:50 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.13, %-0.97
+2026-11-30 11:01:50 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.55, %-0.65
+2026-11-30 11:01:50 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.82, %-1.29
+2026-11-30 11:01:50 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.60, %-0.78
+2026-11-30 11:02:10 🔒 WYFI: stop kâra geçti (7.66, girişe göre %+0.05)
+2026-11-30 11:02:10 ⏳ WYFI: maliyetin altına düştü (7.63), maliyet fiyatına (7.67) limit satış bekliyor
+2026-11-30 11:02:10 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.15, %-0.73
+2026-11-30 11:02:10 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.55, %-0.31
+2026-11-30 11:02:10 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-1.16
+2026-11-30 11:02:10 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.63, %-0.39
+2026-11-30 11:02:29 🤖 BOT ÇALIŞTI  2026-11-30 11:02 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 11:02:29 💼 Hesap: 92,741 $   Bugün: %-7.26   Gün içi işlem: sınırsız
+2026-11-30 11:02:30 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.16, %-0.55
+2026-11-30 11:02:30 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.55, %-0.11
+2026-11-30 11:02:30 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-1.03
+2026-11-30 11:02:30 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.61, %-0.67
+2026-11-30 11:02:33 🌎 Tüm piyasa: 12688 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 11:02:37 🔍 Tarama: 93 hisse, 10 AL sinyali, 36 izlemede.
+2026-11-30 11:02:37    BTQ: 1.65 $, bütçe 0.30 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:02:37    CWVX: 3.28 $, bütçe 0.30 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:02:37    BRUN: 4.25 $, bütçe 0.30 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:02:37    HIVE: 1.47 $, bütçe 0.30 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:02:37    AGLT: 7.94 $, bütçe 0.30 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:02:37    SNDG: 1.27 $, bütçe 0.30 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:02:37    SERV: 2.63 $, bütçe 0.30 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:02:37    LAES: 1.83 $, bütçe 0.30 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:02:37    SNXX: 2.1 $, bütçe 0.30 $ — 1 tam adet alınamıyor, atlandı.
+2026-11-30 11:02:50 🔒 BTBT: stop kâra geçti (0.5548, girişe göre %+0.05)
+2026-11-30 11:02:50 🎯 BTBT: tepe 0.557 · stop 0.5548 (girişe göre %+0.05)
+2026-11-30 11:02:50 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 11:02:50 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.45
+2026-11-30 11:02:50 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-0.90
+2026-11-30 11:02:50 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.61, %-0.67
+2026-11-30 11:03:10 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 11:03:10 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.60
+2026-11-30 11:03:10 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-1.03
+2026-11-30 11:03:10 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.66, %-0.07
+2026-11-30 11:03:30 🎯 WYFI: tepe 7.67 · stop 7.67 (girişe göre %+0.13)
+2026-11-30 11:03:30 📂 AADX: 5706 adet, giriş 8.21, şimdi 8.18, %-0.36
+2026-11-30 11:03:30 📂 BTBT: 23 adet, giriş 0.55, şimdi 0.56, %+0.74
+2026-11-30 11:03:30 📂 CRWG: 11838 adet, giriş 3.87, şimdi 3.83, %-0.90
+2026-11-30 11:03:30 📂 WYFI: 105 adet, giriş 7.66, şimdi 7.67, %+0.13
