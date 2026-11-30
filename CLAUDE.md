@@ -15,7 +15,7 @@ kod bilmez. Tüm mesajlar ve commit'ler Türkçe, kısa ve sade.
 
 ## Kullanıcının kuralları (değiştirme, gerekirse sadece öner)
 - Tüm ABD borsaları (OTC hariç), fiyat 0,50–10 $, sadece işlem bütçesiyle 1 tam adet alınabilen hisseler taranır.
-- İşlem büyüklüğü hesabın o anki bakiyesine göre: bakiyenin %50'si (aynı anda en fazla 2 pozisyon). 50 $ sınırı kullanıcı isteğiyle kaldırıldı.
+- İşlem büyüklüğü hesabın o anki bakiyesine göre: bakiyenin %10'u (aynı anda en fazla 10 pozisyon). 50 $ sınırı kullanıcı isteğiyle kaldırıldı.
 - Günlük zarar limiti yok. Gün içi işlem sınırı yok (PDT kuralı Haziran 2026'da kalktı).
 - Çıkış: kripto botundaki takip eden stop. Maliyete göre (kayma dahil); hisse yükseldikçe stop yükselir, asla inmez;
   +%1'den itibaren net kârın en az %70'i korunur; maliyet geçilince stop maliyete kilitlenir (zararla kapanmaz);

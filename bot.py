@@ -46,8 +46,8 @@ PANEL_SATIR = 40           # mini uygulamada gösterilecek en iyi aday sayısı
 OTOMATIK_ISLEM = os.environ.get("OTOMATIK", "acik").lower() != "kapali"   # GitHub değişkeni
 HACIM_ESIGI = 3.0          # hacim, önceki günlerin aynı saatindeki ortalamanın kaç katı
 FIYAT_ESIGI = 0.5          # son 15 dk'da en az % kaç yükseliş
-MAKS_POZISYON = 2          # küçük hesap: aynı anda en fazla 2 hisse
-POZISYON_ORANI = 0.50      # her pozisyon için bakiyenin en fazla %50'si (sadece TAM adet alınır)
+MAKS_POZISYON = 10         # aynı anda en fazla 10 hisse (kullanıcı isteği)
+POZISYON_ORANI = 0.10      # her pozisyon için bakiyenin %10u: 10 pozisyon aynı anda sığsın (sadece TAM adet)
 MAKS_ISLEM_USD = None      # işlem başına üst sınır ($); None = sınır yok, bakiyeye göre (POZISYON_ORANI)
 
 
