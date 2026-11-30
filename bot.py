@@ -11,6 +11,7 @@ GitHub Actions'ta hafta içi her 5 dakikada bir çalışır:
 import os
 import json
 import subprocess
+import re
 import shutil
 from datetime import timedelta
 import numpy as np
@@ -780,6 +781,8 @@ def emir_gonder(trading, istek):
             return trading.submit_order(istek)
         except Exception as e:
             hata = e
+            if "42210000" in str(e) or "less than current price" in str(e):
+                break                       # fiyat kuralı reddi: tekrar denemek boşuna
             time.sleep(1.5)
     raise hata
 
@@ -839,8 +842,8 @@ def _stop_tek(trading, veri, kayitlar, h, p, simdi):
                 except Exception:
                     pass
 
-        # Fiyat zaten stopun altında
-        if anlik <= k["stop"]:
+        def stop_alti(anlik):
+            """Fiyat zaten stopun altında: kilitliyse maliyete limit (son çare piyasa), değilse piyasadan sat."""
             if kilitli and anlik < k["zararsiz"]:
                 if anlik <= k["stop0"]:            # ani çöküş: son çare piyasadan sat
                     hepsini_iptal()
@@ -858,8 +861,29 @@ def _stop_tek(trading, veri, kayitlar, h, p, simdi):
             hepsini_iptal()
             emir_gonder(trading, MarketOrderRequest(symbol=h, qty=adet, side=OrderSide.SELL, time_in_force=TimeInForce.DAY))
             kaydet(f"🔻 {h}: fiyat stopun altında ({yuvarla(anlik)} ≤ {yuvarla(k['stop'])}) — piyasadan satıldı.")
-            return
 
+        if anlik <= k["stop"]:
+            return stop_alti(anlik)
+        try:
+            _stop_emri(trading, h, adet, giris, k, kilitli, emirler, hepsini_iptal)
+        except Exception as e:
+            # Alpaca'nın gördüğü güncel fiyat (tüm piyasa) botun gördüğünden düşük olabilir:
+            # "stop price must be less than current price" → fiyat zaten stopun altında, hemen işlem yap
+            mp = _piyasa_fiyati_hatadan(e)
+            if mp is not None and mp <= k["stop"] * 1.0001:
+                kaydet(f"   {h}: Alpaca fiyatı {mp} stopun ({yuvarla(k['stop'])}) altında — stop yerine hemen işlem yapılıyor.")
+                k["dip"] = min(k.get("dip", giris), mp)
+                return stop_alti(mp)
+            raise
+
+
+def _piyasa_fiyati_hatadan(e):
+    m = re.search(r'"market_price"\s*:\s*"?([0-9.]+)', str(e))
+    return float(m.group(1)) if m else None
+
+
+def _stop_emri(trading, h, adet, giris, k, kilitli, emirler, hepsini_iptal):
+    if True:
         # Normal durum: Alpaca'da stop emri dursun
         stop = yuvarla(k["stop"])
         if kilitli:     # tetiklenince en az maliyet fiyatından satar (zararla kapanmaz)
