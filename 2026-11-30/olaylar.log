@@ -74,3 +74,53 @@ Giriş: 2.40 $
 Hacim 3,3x · VWAP üstü · EMA 9 > 21 · 15 dk %1.11
 Hedef (gösterim) 2.45 (%+2) · Stop 2.37 (%-1.45) · takip eden stop
 2026-11-30 09:48:28 ⚠️ BBOT stop hatası: {"code":42210000,"market_price":"2.31","message":"stop price must be less than current price","stop_price":"2.37"}
+2026-11-30 09:48:43 ⚠️ BBOT stop hatası: {"code":42210000,"market_price":"2.31","message":"stop price must be less than current price","stop_price":"2.37"}
+2026-11-30 09:48:43 📂 BBOT: 19636 adet, giriş 2.40, şimdi 2.40, %+0.00
+2026-11-30 09:48:43 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.07, %-0.20
+2026-11-30 09:49:03 ⚠️ BBOT stop hatası: {"code":42210000,"market_price":"2.31","message":"stop price must be less than current price","stop_price":"2.37"}
+2026-11-30 09:49:03 📂 BBOT: 19636 adet, giriş 2.40, şimdi 2.40, %+0.00
+2026-11-30 09:49:03 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.07, %-0.20
+2026-11-30 09:49:23 ⚠️ BBOT stop hatası: {"code":42210000,"market_price":"2.31","message":"stop price must be less than current price","stop_price":"2.37"}
+2026-11-30 09:49:23 📂 BBOT: 19636 adet, giriş 2.40, şimdi 2.40, %+0.00
+2026-11-30 09:49:23 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.04, %-0.79
+2026-11-30 09:49:36 🎯 BBOT: tepe 2.42 · stop 2.41 (girişe göre %+0.42)
+2026-11-30 09:49:36 📂 BBOT: 19636 adet, giriş 2.40, şimdi 2.38, %-0.83
+2026-11-30 09:49:36 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.03, %-1.00
+2026-11-30 09:49:56 📂 BBOT: 19636 adet, giriş 2.40, şimdi 2.38, %-0.83
+2026-11-30 09:49:56 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.03, %-1.00
+2026-11-30 09:50:15 🤖 BOT ÇALIŞTI  2026-11-30 09:50 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 09:50:15 💼 Hesap: 97,097 $   Bugün: %-2.90   Gün içi işlem: sınırsız
+2026-11-30 09:50:15 📂 BBOT: 19636 adet, giriş 2.40, şimdi 2.38, %-0.83
+2026-11-30 09:50:15 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.01, %-1.28
+2026-11-30 09:50:18 🌎 Tüm piyasa: 12694 hisse tarandı, 89 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 09:50:23 🔍 Tarama: 87 hisse, 10 AL sinyali, 42 izlemede.
+2026-11-30 09:50:35 📂 BBOT: 19636 adet, giriş 2.40, şimdi 2.38, %-0.83
+2026-11-30 09:50:35 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.08, %+0.00
+2026-11-30 09:50:55 🛑 BBOT: son çare stop (2.37) — piyasadan satıldı.
+2026-11-30 09:50:56 🎯 TSSI: tepe 5.11 · stop 5.09 (girişe göre %+0.20)
+2026-11-30 09:50:56 📂 BBOT: 19636 adet, giriş 2.40, şimdi 2.37, %-1.46
+2026-11-30 09:50:56 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.11, %+0.49
+2026-11-30 09:51:15 🔻 SATILDI: BBOT 19636 adet @ 2.36 $ (%-1,67)
+Giriş: 2.40 $
+📈 Alımdan bu yana en yüksek: 2.39 $ (%-0,42)
+2026-11-30 09:51:16 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.11, %+0.49
+2026-11-30 09:51:35 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.11, %+0.49
+2026-11-30 09:51:55 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.09, %+0.23
+2026-11-30 09:52:15 🤖 BOT ÇALIŞTI  2026-11-30 09:52 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 09:52:15 💼 Hesap: 97,634 $   Bugün: %-2.37   Gün içi işlem: sınırsız
+2026-11-30 09:52:15 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.11, %+0.49
+2026-11-30 09:52:18 🌎 Tüm piyasa: 12694 hisse tarandı, 87 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 09:52:22 🔍 Tarama: 85 hisse, 10 AL sinyali, 42 izlemede.
+2026-11-30 09:52:27 ✅ ALINDI: CRWG 10837 adet ~4.09 $ (≈44290.87 $)
+Hacim 5,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %10.63
+Hedef (gösterim) 4.17 (%+2) · Stop 4.03 (%-1.45) · takip eden stop
+2026-11-30 09:52:27 🎯 CRWG: tepe 4.09 · stop 4.03 (girişe göre %-1.39)
+2026-11-30 09:52:36 📂 CRWG: 10837 adet, giriş 4.09, şimdi 4.07, %-0.42
+2026-11-30 09:52:36 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.11, %+0.49
+2026-11-30 09:52:55 📂 CRWG: 10837 adet, giriş 4.09, şimdi 4.04, %-1.14
+2026-11-30 09:52:55 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.08, %-0.03
+2026-11-30 09:53:15 📂 CRWG: 10837 adet, giriş 4.09, şimdi 4.04, %-1.27
+2026-11-30 09:53:15 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.10, %+0.39
+2026-11-30 09:53:35 🔻 SATILDI: CRWG 10837 adet @ 4.02 $ (%-1,64)
+Giriş: 4.09 $
+2026-11-30 09:53:36 📂 TSSI: 10330 adet, giriş 5.08, şimdi 5.11, %+0.59
