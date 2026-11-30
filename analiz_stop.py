@@ -8,7 +8,6 @@ Bir günün stop/satışla kapanan tüm işlemlerinde, satıştan SONRA fiyat ne
 Veri: kayit dalındaki YYYY-MM-DD/islemler.csv + Alpaca SIP 1 dk mumlar. Saatler New York.
 """
 import os, json
-import numpy as np
 import pandas as pd
 import bot
 from alpaca.data.requests import StockBarsRequest
@@ -28,6 +27,7 @@ def ana():
     df = df[df["cikis_zaman"] < KAPAT + ":00"].copy()           # kapanış toplu satışı hariç: stop/satış çıkışları
     g0 = pd.Timestamp(TARIH).tz_localize(NY)
     acilis, son = g0 + pd.Timedelta(hours=9, minutes=30), g0 + pd.Timedelta(hours=16)
+    son = min(son, pd.Timestamp.now(tz=NY) - pd.Timedelta(minutes=16))   # ücretsiz SIP: son 15 dk verilmez
     sem = sorted(df["hisse"].unique())
     parca = []
     for i in range(0, len(sem), 100):
