@@ -274,3 +274,24 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-11-30 10:50:43,TARA,3.9,16.0,7.14,41.82,90,"Hacim 16,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-11-30 10:50:43,CWVX,3.24,9.0,3.18,12.89,75,"Hacim 9,0x · EMA 9 > 21",pozisyon yeri dolu
 2026-11-30 10:50:43,SNDG,1.24,3.4,1.64,6.9,66,"Hacim 3,4x · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:52:43,AADX,8.2,8.7,1.61,9.48,100,"Hacim 8,7x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-11-30 10:52:43,PDYN,3.21,3.9,1.58,23.27,95,"Hacim 3,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 14236 adet @ 3.24
+2026-11-30 10:52:43,TARA,3.9,16.0,7.14,41.82,90,"Hacim 16,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:52:43,URG,0.5224,8.5,0.5,6.16,77,"Hacim 8,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:52:43,CWVX,3.24,9.0,3.18,12.89,75,"Hacim 9,0x · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:52:43,SNDG,1.24,3.4,1.64,6.9,66,"Hacim 3,4x · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:54:43,AADX,8.2,8.7,1.61,9.48,100,"Hacim 8,7x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-11-30 10:54:43,PDYN,3.21,3.9,1.58,23.27,95,"Hacim 3,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-11-30 10:54:43,TARA,3.9,16.0,7.14,41.82,90,"Hacim 16,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:54:43,URG,0.5224,8.5,0.5,6.16,77,"Hacim 8,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:54:43,CWVX,3.24,9.0,3.18,12.89,75,"Hacim 9,0x · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:54:43,SNDG,1.24,3.4,1.64,6.9,66,"Hacim 3,4x · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:56:43,CRWG,3.86,13.1,2.93,13.86,90,"Hacim 13,1x · VWAP üstü · EMA 9 > 21",ALINDI 11838 adet @ 3.87
+2026-11-30 10:56:43,TARA,3.9,5.6,4.55,42.0,90,"Hacim 5,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:56:43,RAM,4.97,4.3,0.61,15.05,78,"Hacim 4,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:56:43,AADX,8.2,4.0,0.68,9.41,77,"Hacim 4,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:56:43,CWVX,3.27,17.2,1.87,13.94,75,"Hacim 17,2x · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:56:43,LAES,1.84,15.4,3.65,34.67,75,"Hacim 15,4x · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:56:43,IREG,0.672,26.0,2.58,18.81,75,"Hacim 26,0x · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:56:43,SNDU,3.1,4.0,1.31,8.01,71,"Hacim 4,0x · EMA 9 > 21",pozisyon yeri dolu
+2026-11-30 10:56:43,SNXX,2.08,3.7,0.97,8.64,68,"Hacim 3,7x · EMA 9 > 21",pozisyon yeri dolu
