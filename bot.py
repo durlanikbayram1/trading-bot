@@ -792,12 +792,17 @@ def emir_tur(o):
     return str(getattr(o.type, "value", o.type))
 
 
+_PIYASA_SATIS = {}             # hisse -> son piyasa satış emri zamanı (dolum bitene kadar tekrar satma)
+
+
 def emir_gonder(trading, istek):
     for _ in range(5):                      # iptal edilen emrin adetleri serbest kalana kadar bekle
         try:
             return trading.submit_order(istek)
         except Exception as e:
             hata = e
+            if "cannot be sold short" in str(e):
+                return None                 # pozisyon zaten satılmış (satış emri dolmuş): açığa satış yapılmaz
             if "42210000" in str(e) or "less than current price" in str(e):
                 break                       # fiyat kuralı reddi: tekrar denemek boşuna
             m = re.search(r'"available"\s*:\s*"?([0-9.]+)', str(e))
@@ -832,6 +837,8 @@ def stop_yonet(trading, veri, durum, simdi):
 
 
 def _stop_tek(trading, veri, kayitlar, h, p, simdi):
+    if time.time() - _PIYASA_SATIS.get(h, 0) < 30:
+        return                              # az önce piyasadan satış emri verildi: dolumu bekle
     if True:
         adet, giris, anlik = int(float(p.qty)), float(p.avg_entry_price), float(p.current_price)
         if adet <= 0:
@@ -878,6 +885,7 @@ def _stop_tek(trading, veri, kayitlar, h, p, simdi):
                 if anlik <= k["stop0"]:            # ani çöküş: son çare piyasadan sat
                     hepsini_iptal()
                     emir_gonder(trading, MarketOrderRequest(symbol=h, qty=adet, side=OrderSide.SELL, time_in_force=TimeInForce.DAY))
+                    _PIYASA_SATIS[h] = time.time()
                     kaydet(f"🛑 {h}: son çare stop ({yuvarla(k['stop0'])}) — piyasadan satıldı.")
                     return
                 limit = tavan(k["zararsiz"])
@@ -892,6 +900,7 @@ def _stop_tek(trading, veri, kayitlar, h, p, simdi):
                 return
             hepsini_iptal()
             emir_gonder(trading, MarketOrderRequest(symbol=h, qty=adet, side=OrderSide.SELL, time_in_force=TimeInForce.DAY))
+            _PIYASA_SATIS[h] = time.time()
             kaydet(f"🔻 {h}: fiyat stopun altında ({yuvarla(anlik)} ≤ {yuvarla(k['stop'])}) — piyasadan satıldı.")
 
         if anlik <= k["stop"]:
