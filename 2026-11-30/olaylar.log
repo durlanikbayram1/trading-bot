@@ -5482,3 +5482,195 @@ Hedef (gösterim) 1.31 (%+2) · Stop 1.26 (%-1.45) · takip eden stop
 2026-11-30 14:29:12 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.93
 2026-11-30 14:29:12 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.27, %-0.39
 2026-11-30 14:29:12 📂 SNXX: 3795 adet, giriş 2.12, şimdi 2.11, %-0.47
+2026-11-30 14:29:32 📂 ATOM: 3238 adet, giriş 2.67, şimdi 2.67, %-0.19
+2026-11-30 14:29:32 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.30
+2026-11-30 14:29:32 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.18
+2026-11-30 14:29:32 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.74
+2026-11-30 14:29:32 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.13
+2026-11-30 14:29:32 📂 MULL: 983 adet, giriş 8.75, şimdi 8.74, %-0.11
+2026-11-30 14:29:32 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.61, %-0.43
+2026-11-30 14:29:32 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.92
+2026-11-30 14:29:32 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.27, %-0.39
+2026-11-30 14:29:32 📂 SNXX: 3795 adet, giriş 2.12, şimdi 2.11, %-0.47
+2026-11-30 14:29:52 📂 ATOM: 3238 adet, giriş 2.67, şimdi 2.67, %-0.19
+2026-11-30 14:29:52 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.92, %-0.26
+2026-11-30 14:29:52 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.19, %-0.06
+2026-11-30 14:29:52 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.74
+2026-11-30 14:29:52 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.13
+2026-11-30 14:29:52 📂 MULL: 983 adet, giriş 8.75, şimdi 8.75, %+0.00
+2026-11-30 14:29:52 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.61, %-0.43
+2026-11-30 14:29:52 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.93
+2026-11-30 14:29:52 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.27, %-0.39
+2026-11-30 14:29:52 📂 SNXX: 3795 adet, giriş 2.12, şimdi 2.11, %-0.30
+2026-11-30 14:30:10 🔒 ATOM: stop kâra geçti (2.67, girişe göre %+0.05)
+2026-11-30 14:30:11 🎯 ATOM: tepe 2.67 · stop 2.68 (girişe göre %+0.37)
+2026-11-30 14:30:13 📂 ATOM: 3238 adet, giriş 2.67, şimdi 2.67, %+0.19
+2026-11-30 14:30:13 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.52
+2026-11-30 14:30:13 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.10
+2026-11-30 14:30:13 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.36, %-0.62
+2026-11-30 14:30:13 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.23
+2026-11-30 14:30:13 📂 MULL: 983 adet, giriş 8.75, şimdi 8.75, %+0.00
+2026-11-30 14:30:13 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.60, %-0.62
+2026-11-30 14:30:13 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.46
+2026-11-30 14:30:13 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.27, %-0.39
+2026-11-30 14:30:13 📂 SNXX: 3795 adet, giriş 2.12, şimdi 2.11, %-0.25
+2026-11-30 14:30:30 🤖 BOT ÇALIŞTI  2026-11-30 14:30 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 14:30:30 💼 Hesap: 85,863 $   Bugün: %-14.14   Gün içi işlem: sınırsız
+2026-11-30 14:30:31 ⏳ ATOM: maliyetin altına düştü (2.67), maliyet fiyatına (2.68) limit satış bekliyor
+2026-11-30 14:30:31 🔒 MULL: stop kâra geçti (8.75, girişe göre %+0.05)
+2026-11-30 14:30:32 🎯 MULL: tepe 8.76 · stop 8.76 (girişe göre %+0.11)
+2026-11-30 14:30:32 📂 ATOM: 3238 adet, giriş 2.67, şimdi 2.67, %+0.00
+2026-11-30 14:30:32 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.92, %-0.21
+2026-11-30 14:30:32 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.10
+2026-11-30 14:30:32 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.36, %-0.59
+2026-11-30 14:30:32 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.23
+2026-11-30 14:30:32 📂 MULL: 983 adet, giriş 8.75, şimdi 8.76, %+0.11
+2026-11-30 14:30:32 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.59, %-0.77
+2026-11-30 14:30:32 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.46
+2026-11-30 14:30:32 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %+0.00
+2026-11-30 14:30:32 📂 SNXX: 3795 adet, giriş 2.12, şimdi 2.12, %-0.20
+2026-11-30 14:30:35 🌎 Tüm piyasa: 12688 hisse tarandı, 97 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 14:30:39 🔍 Tarama: 97 hisse, 4 AL sinyali, 17 izlemede.
+2026-11-30 14:30:50 🔻 ATOM: fiyat stopun altında (2.67 ≤ 2.68) — piyasadan satıldı.
+2026-11-30 14:30:52 🔒 SNXX: stop kâra geçti (2.12, girişe göre %+0.05)
+2026-11-30 14:30:52 🎯 SNXX: tepe 2.12 · stop 2.13 (girişe göre %+0.47)
+2026-11-30 14:30:52 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.92, %-0.01
+2026-11-30 14:30:52 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.10
+2026-11-30 14:30:52 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.37, %-0.44
+2026-11-30 14:30:52 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.23
+2026-11-30 14:30:52 📂 MULL: 983 adet, giriş 8.75, şimdi 8.78, %+0.34
+2026-11-30 14:30:52 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.59, %-0.86
+2026-11-30 14:30:52 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.93
+2026-11-30 14:30:52 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %+0.00
+2026-11-30 14:30:52 📂 SNXX: 3795 adet, giriş 2.12, şimdi 2.12, %+0.24
+2026-11-30 14:31:10 🔻 SATILDI: ATOM 3238 adet @ 2.67 $ (%+0,00)
+Giriş: 2.67 $
+📈 Alımdan bu yana en yüksek: 2.67 $ (%+0,00)
+2026-11-30 14:31:12 ⏳ SNXX: maliyetin altına düştü (2.12), maliyet fiyatına (2.13) limit satış bekliyor
+2026-11-30 14:31:12 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.92, %-0.26
+2026-11-30 14:31:12 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.18
+2026-11-30 14:31:12 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.74
+2026-11-30 14:31:12 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.16
+2026-11-30 14:31:12 📂 MULL: 983 adet, giriş 8.75, şimdi 8.77, %+0.23
+2026-11-30 14:31:12 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.58, %-0.97
+2026-11-30 14:31:12 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.93
+2026-11-30 14:31:12 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %-0.02
+2026-11-30 14:31:12 📂 SNXX: 3795 adet, giriş 2.12, şimdi 2.12, %+0.24
+2026-11-30 14:31:32 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.52
+2026-11-30 14:31:32 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.18
+2026-11-30 14:31:32 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.74
+2026-11-30 14:31:32 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.15
+2026-11-30 14:31:32 📂 MULL: 983 adet, giriş 8.75, şimdi 8.77, %+0.23
+2026-11-30 14:31:32 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.59, %-0.76
+2026-11-30 14:31:32 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.93
+2026-11-30 14:31:32 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %-0.02
+2026-11-30 14:31:32 📂 SNXX: 3795 adet, giriş 2.12, şimdi 2.12, %+0.00
+2026-11-30 14:31:52 🔻 SNXX: fiyat stopun altında (2.13 ≤ 2.13) — piyasadan satıldı.
+2026-11-30 14:31:52 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.92, %-0.26
+2026-11-30 14:31:52 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.18
+2026-11-30 14:31:52 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.74
+2026-11-30 14:31:52 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.15
+2026-11-30 14:31:52 📂 MULL: 983 adet, giriş 8.75, şimdi 8.77, %+0.17
+2026-11-30 14:31:52 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.59, %-0.86
+2026-11-30 14:31:52 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.84
+2026-11-30 14:31:52 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %+0.00
+2026-11-30 14:31:52 📂 SNXX: 3795 adet, giriş 2.12, şimdi 2.13, %+0.27
+2026-11-30 14:32:10 🔻 SATILDI: SNXX 3795 adet @ 2.12 $ (%+0,00)
+Giriş: 2.12 $
+📈 Alımdan bu yana en yüksek: 2.12 $ (%+0,00)
+2026-11-30 14:32:11 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.52
+2026-11-30 14:32:11 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.12
+2026-11-30 14:32:11 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.36, %-0.59
+2026-11-30 14:32:11 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.15
+2026-11-30 14:32:11 📂 MULL: 983 adet, giriş 8.75, şimdi 8.77, %+0.23
+2026-11-30 14:32:11 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.58, %-1.08
+2026-11-30 14:32:11 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.84
+2026-11-30 14:32:11 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %+0.00
+2026-11-30 14:32:30 🤖 BOT ÇALIŞTI  2026-11-30 14:32 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 14:32:30 💼 Hesap: 85,784 $   Bugün: %-14.22   Gün içi işlem: sınırsız
+2026-11-30 14:32:31 🔻 MULL: fiyat stopun altında (8.76 ≤ 8.76) — piyasadan satıldı.
+2026-11-30 14:32:32 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.52
+2026-11-30 14:32:32 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.17, %-0.24
+2026-11-30 14:32:32 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.74
+2026-11-30 14:32:32 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.15
+2026-11-30 14:32:32 📂 MULL: 983 adet, giriş 8.75, şimdi 8.76, %+0.11
+2026-11-30 14:32:32 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.58, %-1.08
+2026-11-30 14:32:32 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.93
+2026-11-30 14:32:32 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %+0.00
+2026-11-30 14:32:35 🌎 Tüm piyasa: 12688 hisse tarandı, 98 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 14:32:38 🔍 Tarama: 98 hisse, 4 AL sinyali, 18 izlemede.
+2026-11-30 14:32:41 ✅ ALINDI: AGLT 1023 adet ~8.3 $ (≈8490.90 $)
+Hacim 9,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %6.21
+Hedef (gösterim) 8.47 (%+2) · Stop 8.18 (%-1.45) · takip eden stop
+2026-11-30 14:32:45 ✅ ALINDI: TARA 2556 adet ~3.22 $ (≈8230.32 $)
+Hacim 8,5x · 15 dk %0.63
+Hedef (gösterim) 3.28 (%+2) · Stop 3.17 (%-1.45) · takip eden stop
+2026-11-30 14:32:45 🎯 AGLT: tepe 8.3 · stop 8.18 (girişe göre %-1.45)
+2026-11-30 14:32:46 🎯 TARA: tepe 3.22 · stop 3.17 (girişe göre %-1.55)
+2026-11-30 14:32:51 💰 SATILDI: MULL 983 adet @ 8.76 $ (%+0,11)
+Giriş: 8.75 $
+📈 Alımdan bu yana en yüksek: 8.78 $ (%+0,34)
+2026-11-30 14:32:52 📂 AGLT: 1023 adet, giriş 8.30, şimdi 8.27, %-0.36
+2026-11-30 14:32:52 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.50
+2026-11-30 14:32:52 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.18
+2026-11-30 14:32:52 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.74
+2026-11-30 14:32:52 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.15
+2026-11-30 14:32:52 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.58, %-0.97
+2026-11-30 14:32:52 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.46
+2026-11-30 14:32:52 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %+0.00
+2026-11-30 14:32:52 📂 TARA: 2556 adet, giriş 3.22, şimdi 3.21, %-0.31
+2026-11-30 14:33:12 📂 AGLT: 1023 adet, giriş 8.30, şimdi 8.27, %-0.42
+2026-11-30 14:33:12 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.50
+2026-11-30 14:33:12 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.18
+2026-11-30 14:33:12 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.74
+2026-11-30 14:33:12 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.14
+2026-11-30 14:33:12 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.59, %-0.87
+2026-11-30 14:33:12 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.08, %+0.00
+2026-11-30 14:33:12 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %+0.00
+2026-11-30 14:33:12 📂 TARA: 2556 adet, giriş 3.22, şimdi 3.21, %-0.31
+2026-11-30 14:33:32 📂 AGLT: 1023 adet, giriş 8.30, şimdi 8.27, %-0.36
+2026-11-30 14:33:32 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.52
+2026-11-30 14:33:32 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.18
+2026-11-30 14:33:32 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.89
+2026-11-30 14:33:32 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.15
+2026-11-30 14:33:32 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.58, %-0.97
+2026-11-30 14:33:32 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.46
+2026-11-30 14:33:32 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %+0.00
+2026-11-30 14:33:32 📂 TARA: 2556 adet, giriş 3.22, şimdi 3.21, %-0.31
+2026-11-30 14:33:53 📂 AGLT: 1023 adet, giriş 8.30, şimdi 8.29, %-0.06
+2026-11-30 14:33:53 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.90, %-0.91
+2026-11-30 14:33:53 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.18
+2026-11-30 14:33:53 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-0.89
+2026-11-30 14:33:53 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.04, %-1.15
+2026-11-30 14:33:53 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.59, %-0.90
+2026-11-30 14:33:53 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.93
+2026-11-30 14:33:53 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %-0.01
+2026-11-30 14:33:53 📂 TARA: 2556 adet, giriş 3.22, şimdi 3.21, %-0.31
+2026-11-30 14:34:11 🔒 AGLT: stop kâra geçti (8.3, girişe göre %+0.05)
+2026-11-30 14:34:11 🎯 AGLT: tepe 8.33 · stop 8.31 (girişe göre %+0.12)
+2026-11-30 14:34:12 📂 AGLT: 1023 adet, giriş 8.30, şimdi 8.33, %+0.36
+2026-11-30 14:34:12 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.78
+2026-11-30 14:34:12 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.18, %-0.18
+2026-11-30 14:34:12 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-1.04
+2026-11-30 14:34:12 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.05, %-0.98
+2026-11-30 14:34:12 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.58, %-0.97
+2026-11-30 14:34:12 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.46
+2026-11-30 14:34:12 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %-0.01
+2026-11-30 14:34:12 📂 TARA: 2556 adet, giriş 3.22, şimdi 3.21, %-0.31
+2026-11-30 14:34:31 🤖 BOT ÇALIŞTI  2026-11-30 14:34 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 14:34:31 💼 Hesap: 85,763 $   Bugün: %-14.24   Gün içi işlem: sınırsız
+2026-11-30 14:34:33 📂 AGLT: 1023 adet, giriş 8.30, şimdi 8.33, %+0.36
+2026-11-30 14:34:33 📂 BBAI: 4498 adet, giriş 1.92, şimdi 1.91, %-0.78
+2026-11-30 14:34:33 📂 CTVA: 1064 adet, giriş 8.19, şimdi 8.19, %-0.06
+2026-11-30 14:34:33 📂 CWVX: 2542 adet, giriş 3.38, şimdi 3.35, %-1.04
+2026-11-30 14:34:33 📂 LABD: 1437 adet, giriş 6.11, şimdi 6.05, %-0.98
+2026-11-30 14:34:33 📂 NVD: 1881 adet, giriş 4.63, şimdi 4.58, %-1.08
+2026-11-30 14:34:33 📂 PLUG: 8069 adet, giriş 1.08, şimdi 1.07, %-0.92
+2026-11-30 14:34:33 📂 SNDG: 6675 adet, giriş 1.28, şimdi 1.28, %+0.00
+2026-11-30 14:34:33 📂 TARA: 2556 adet, giriş 3.22, şimdi 3.21, %-0.47
+2026-11-30 14:34:36 🌎 Tüm piyasa: 12688 hisse tarandı, 98 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 14:34:39 🔍 Tarama: 98 hisse, 4 AL sinyali, 17 izlemede.
+2026-11-30 14:34:43 ✅ ALINDI: MULL 981 adet ~8.76 $ (≈8597.20 $)
+Hacim 5,1x · VWAP üstü · EMA 9 > 21 · 15 dk %0.98
+Hedef (gösterim) 8.94 (%+2) · Stop 8.64 (%-1.45) · takip eden stop
+2026-11-30 14:34:44 🎯 MULL: tepe 8.76 · stop 8.64 (girişe göre %-1.41)
