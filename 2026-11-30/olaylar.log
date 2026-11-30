@@ -4225,3 +4225,95 @@ Hedef (gösterim) 4.44 (%+2) · Stop 4.29 (%-1.45) · takip eden stop
 2026-11-30 13:30:41 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.33, %-0.34
 2026-11-30 13:30:41 📂 LAES: 4871 adet, giriş 1.80, şimdi 1.79, %-0.28
 2026-11-30 13:30:41 📂 QNC: 413 adet, giriş 1.15, şimdi 1.13, %-1.74
+2026-11-30 13:31:00 🔻 SATILDI: QNC 7288 adet @ 1.13 $ (%-1,74)
+Giriş: 1.15 $
+📈 Alımdan bu yana en yüksek: 1.15 $ (%+0,00)
+2026-11-30 13:31:00 🔻 SATILDI: QNC 413 adet @ 1.13 $ (%-1,74)
+Giriş: 1.15 $
+📈 Alımdan bu yana en yüksek: 1.15 $ (%+0,00)
+2026-11-30 13:31:01 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.44
+2026-11-30 13:31:01 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.90, %-0.78
+2026-11-30 13:31:01 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.33, %-0.46
+2026-11-30 13:31:01 📂 LAES: 4871 adet, giriş 1.80, şimdi 1.79, %-0.28
+2026-11-30 13:31:21 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.44
+2026-11-30 13:31:21 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.90, %-0.78
+2026-11-30 13:31:21 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.33, %-0.34
+2026-11-30 13:31:21 📂 LAES: 4871 adet, giriş 1.80, şimdi 1.80, %-0.06
+2026-11-30 13:31:41 🔒 LAES: stop kâra geçti (1.8, girişe göre %+0.05)
+2026-11-30 13:31:41 🎯 LAES: tepe 1.8 · stop 1.81 (girişe göre %+0.56)
+2026-11-30 13:31:41 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.72, %-0.58
+2026-11-30 13:31:41 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.90, %-0.78
+2026-11-30 13:31:41 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.33, %-0.34
+2026-11-30 13:31:41 📂 LAES: 4871 adet, giriş 1.80, şimdi 1.80, %+0.28
+2026-11-30 13:31:59 🤖 BOT ÇALIŞTI  2026-11-30 13:31 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 13:31:59 💼 Hesap: 87,437 $   Bugün: %-12.56   Gün içi işlem: sınırsız
+2026-11-30 13:32:02 ⏳ LAES: maliyetin altına düştü (1.78), maliyet fiyatına (1.81) limit satış bekliyor
+2026-11-30 13:32:03 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.72, %-0.58
+2026-11-30 13:32:03 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.90, %-0.52
+2026-11-30 13:32:03 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.33, %-0.46
+2026-11-30 13:32:03 📂 LAES: 4871 adet, giriş 1.80, şimdi 1.78, %-0.83
+2026-11-30 13:32:06 🌎 Tüm piyasa: 12688 hisse tarandı, 97 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 13:32:09 🔍 Tarama: 97 hisse, 0 AL sinyali, 23 izlemede.
+2026-11-30 13:32:21 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-0.92
+2026-11-30 13:32:21 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.90, %-0.78
+2026-11-30 13:32:21 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.32, %-0.69
+2026-11-30 13:32:21 📂 LAES: 4871 adet, giriş 1.80, şimdi 1.78, %-0.96
+2026-11-30 13:32:41 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-0.92
+2026-11-30 13:32:41 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.89, %-1.05
+2026-11-30 13:32:41 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.32, %-0.60
+2026-11-30 13:32:41 📂 LAES: 4871 adet, giriş 1.80, şimdi 1.78, %-0.83
+2026-11-30 13:33:02 🛑 LAES: son çare stop (1.77) — piyasadan satıldı.
+2026-11-30 13:33:02 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.16
+2026-11-30 13:33:02 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.90, %-0.52
+2026-11-30 13:33:02 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.32, %-0.69
+2026-11-30 13:33:02 📂 LAES: 4871 adet, giriş 1.80, şimdi 1.77, %-1.62
+2026-11-30 13:33:20 🔻 SATILDI: LAES 4871 adet @ 1.77 $ (%-1,67)
+Giriş: 1.80 $
+📈 Alımdan bu yana en yüksek: 1.80 $ (%+0,28)
+2026-11-30 13:33:21 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.16
+2026-11-30 13:33:21 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.89, %-1.05
+2026-11-30 13:33:21 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.32, %-0.69
+2026-11-30 13:33:40 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.16
+2026-11-30 13:33:40 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.90, %-0.52
+2026-11-30 13:33:40 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.32, %-0.69
+2026-11-30 13:33:59 🤖 BOT ÇALIŞTI  2026-11-30 13:33 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 13:33:59 💼 Hesap: 87,246 $   Bugün: %-12.75   Gün içi işlem: sınırsız
+2026-11-30 13:34:01 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.16
+2026-11-30 13:34:01 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.89, %-1.05
+2026-11-30 13:34:01 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.32, %-0.69
+2026-11-30 13:34:04 🌎 Tüm piyasa: 12688 hisse tarandı, 97 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 13:34:07 🔍 Tarama: 97 hisse, 0 AL sinyali, 23 izlemede.
+2026-11-30 13:34:21 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.16
+2026-11-30 13:34:21 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.89, %-1.05
+2026-11-30 13:34:21 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.34, %-0.23
+2026-11-30 13:34:41 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.72, %-0.58
+2026-11-30 13:34:41 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.90, %-0.78
+2026-11-30 13:34:41 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.34, %-0.11
+2026-11-30 13:35:01 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-0.87
+2026-11-30 13:35:01 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.89, %-0.83
+2026-11-30 13:35:01 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.34, %-0.11
+2026-11-30 13:35:21 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.44
+2026-11-30 13:35:21 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.89, %-1.01
+2026-11-30 13:35:21 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.34, %-0.11
+2026-11-30 13:35:40 🔒 BRUN: stop kâra geçti (4.35, girişe göre %+0.05)
+2026-11-30 13:35:41 🎯 BRUN: tepe 4.37 · stop 4.36 (girişe göre %+0.23)
+2026-11-30 13:35:41 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.44
+2026-11-30 13:35:41 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.89, %-0.85
+2026-11-30 13:35:41 📂 BRUN: 2017 adet, giriş 4.35, şimdi 4.37, %+0.46
+2026-11-30 13:36:00 🤖 BOT ÇALIŞTI  2026-11-30 13:36 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 13:36:00 💼 Hesap: 87,325 $   Bugün: %-12.68   Gün içi işlem: sınırsız
+2026-11-30 13:36:00 💰 SATILDI: BRUN 2017 adet @ 4.36 $ (%+0,23)
+Giriş: 4.35 $
+📈 Alımdan bu yana en yüksek: 4.38 $ (%+0,57)
+2026-11-30 13:36:01 📂 ASPI: 5091 adet, giriş 1.73, şimdi 1.71, %-1.44
+2026-11-30 13:36:01 📂 BBAI: 4591 adet, giriş 1.91, şimdi 1.90, %-0.78
+2026-11-30 13:36:04 🌎 Tüm piyasa: 12688 hisse tarandı, 97 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 13:36:07 🔍 Tarama: 97 hisse, 2 AL sinyali, 13 izlemede.
+2026-11-30 13:36:14 ✅ ALINDI: BTQ 5077 adet ~1.73 $ (≈8783.21 $)
+Hacim 3,1x · VWAP üstü · EMA 9 > 21 · 15 dk %1.47
+Hedef (gösterim) 1.76 (%+2) · Stop 1.7 (%-1.45) · takip eden stop
+2026-11-30 13:36:16 ✅ ALINDI: SNXX 4158 adet ~2.11 $ (≈8773.38 $)
+Hacim 3,9x · EMA 9 > 21 · 15 dk %0.96
+Hedef (gösterim) 2.15 (%+2) · Stop 2.08 (%-1.45) · takip eden stop
+2026-11-30 13:36:17 🎯 BTQ: tepe 1.73 · stop 1.7 (girişe göre %-1.73)
+2026-11-30 13:36:17 🎯 SNXX: tepe 2.11 · stop 2.08 (girişe göre %-1.42)
