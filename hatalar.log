@@ -25,3 +25,10 @@ error: failed to push some refs t
 2026-11-30 14:23:12 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
 2026-11-30 14:23:32 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
 2026-11-30 14:23:52 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
+2026-11-30 14:24:12 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
+2026-11-30 14:24:32 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
+2026-11-30 14:24:52 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
+2026-11-30 14:25:12 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
+2026-11-30 14:25:32 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
+2026-11-30 14:25:52 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
+2026-11-30 14:26:12 ⚠️ RZLV stop hatası: {"code":42210000,"market_price":"1.01","message":"stop price must be less than current price","stop_price":"1.01"}
