@@ -45,6 +45,10 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           OTOMATIK: ${{ vars.OTOMATIK }}
+      - name: Panelin en güncel sürümünü al (eski panel yayınlanmasın)
+        if: always()
+        run: |
+          git fetch -q --depth 1 origin main && git checkout FETCH_HEAD -- site/index.html site/surum.txt || true
       - name: Mini uygulamayı yayınla
         if: always()
         uses: actions/upload-pages-artifact@v3

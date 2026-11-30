@@ -843,7 +843,9 @@ def _stop_tek(trading, veri, kayitlar, h, p, simdi):
         if kilitli and not k["kilit"]:
             k["kilit"] = True
             kz = (k["stop"] / giris - 1) * 100
-            bildir(f"🔒 {h} +%{(k['tepe'] / giris - 1) * 100:.2f}: stop kâra geçti ({yuvarla(k['stop'])}, girişe göre %{kz:+.2f}).\n"
+            kaydet(f"🔒 {h}: stop kâra geçti ({yuvarla(k['stop'])}, girişe göre %{kz:+.2f})")
+            if ALSAT_BILDIRIMI:
+                bildir(f"🔒 {h} +%{(k['tepe'] / giris - 1) * 100:.2f}: stop kâra geçti ({yuvarla(k['stop'])}, girişe göre %{kz:+.2f}).\n"
                    f"Artık zararla kapanmaz · fiyat yükseldikçe stop %{TAKIP_MESAFE:g} geriden takip ediyor.")
 
         emirler = satis_emirleri(trading, h)
@@ -872,7 +874,9 @@ def _stop_tek(trading, veri, kayitlar, h, p, simdi):
                     hepsini_iptal()
                     emir_gonder(trading, LimitOrderRequest(symbol=h, qty=adet, side=OrderSide.SELL,
                                                            time_in_force=TimeInForce.DAY, limit_price=limit))
-                    bildir(f"⏳ {h} maliyetin altına hızlı düştü ({yuvarla(anlik)}). Zararla satılmadı: maliyet fiyatına "
+                    kaydet(f"⏳ {h}: maliyetin altına düştü ({yuvarla(anlik)}), maliyet fiyatına ({limit}) limit satış bekliyor")
+                    if ALSAT_BILDIRIMI:
+                      bildir(f"⏳ {h} maliyetin altına hızlı düştü ({yuvarla(anlik)}). Zararla satılmadı: maliyet fiyatına "
                            f"({limit}) limit satış bekliyor. Ani çöküşe karşı son çare stop: {yuvarla(k['stop0'])}.")
                 return
             hepsini_iptal()
