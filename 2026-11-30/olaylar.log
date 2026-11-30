@@ -2604,3 +2604,212 @@ Hedef (gösterim) 1.92 (%+2) · Stop 1.85 (%-1.45) · takip eden stop
 2026-11-30 12:12:48 🎯 LAES: tepe 1.88 · stop 1.85 (girişe göre %-1.60)
 2026-11-30 12:12:49 🎯 SES: tepe 0.5394 · stop 0.5315 (girişe göre %-1.46)
 2026-11-30 12:12:49 🎯 SNXX: tepe 2.11 · stop 2.08 (girişe göre %-1.42)
+2026-11-30 12:12:56 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.96
+2026-11-30 12:12:56 📂 BTQ: 5129 adet, giriş 1.75, şimdi 1.74, %-0.86
+2026-11-30 12:12:56 📂 CRWG: 2273 adet, giriş 3.98, şimdi 3.98, %-0.04
+2026-11-30 12:12:56 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.33
+2026-11-30 12:12:56 📂 LAES: 4776 adet, giriş 1.88, şimdi 1.87, %-0.53
+2026-11-30 12:12:56 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.14
+2026-11-30 12:12:56 📂 SES: 16835 adet, giriş 0.54, şimdi 0.54, %-0.03
+2026-11-30 12:12:56 📂 SNXX: 4278 adet, giriş 2.11, şimdi 2.11, %-0.13
+2026-11-30 12:12:56 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.76, %-0.89
+2026-11-30 12:13:15 🔒 CRWG: stop kâra geçti (3.98, girişe göre %+0.05)
+2026-11-30 12:13:15 🎯 CRWG: tepe 3.98 · stop 3.99 (girişe göre %+0.25)
+2026-11-30 12:13:16 🔒 SNXX: stop kâra geçti (2.11, girişe göre %+0.05)
+2026-11-30 12:13:16 🎯 SNXX: tepe 2.12 · stop 2.12 (girişe göre %+0.47)
+2026-11-30 12:13:16 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.96
+2026-11-30 12:13:16 📂 BTQ: 5129 adet, giriş 1.75, şimdi 1.73, %-1.14
+2026-11-30 12:13:16 📂 CRWG: 2273 adet, giriş 3.98, şimdi 3.98, %+0.13
+2026-11-30 12:13:16 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.54, %+0.00
+2026-11-30 12:13:16 📂 LAES: 4776 adet, giriş 1.88, şimdi 1.87, %-0.43
+2026-11-30 12:13:16 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.14
+2026-11-30 12:13:16 📂 SES: 16835 adet, giriş 0.54, şimdi 0.54, %-0.03
+2026-11-30 12:13:16 📂 SNXX: 4278 adet, giriş 2.11, şimdi 2.12, %+0.47
+2026-11-30 12:13:16 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.76, %-0.89
+2026-11-30 12:13:36 💰 SATILDI: SNXX 4278 adet @ 2.12 $ (%+0,47)
+Giriş: 2.11 $
+2026-11-30 12:13:36 🔻 CRWG: fiyat stopun altında (3.99 ≤ 3.99) — piyasadan satıldı.
+2026-11-30 12:13:37 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.96
+2026-11-30 12:13:37 📂 BTQ: 5129 adet, giriş 1.75, şimdi 1.75, %+0.00
+2026-11-30 12:13:37 📂 CRWG: 2273 adet, giriş 3.98, şimdi 3.99, %+0.25
+2026-11-30 12:13:37 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.54, %+0.00
+2026-11-30 12:13:37 📂 LAES: 4776 adet, giriş 1.88, şimdi 1.87, %-0.53
+2026-11-30 12:13:37 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.10
+2026-11-30 12:13:37 📂 SES: 16835 adet, giriş 0.54, şimdi 0.54, %-0.03
+2026-11-30 12:13:37 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.76, %-0.89
+2026-11-30 12:13:55 💰 SATILDI: CRWG 2273 adet @ 3.99 $ (%+0,25)
+Giriş: 3.98 $
+2026-11-30 12:13:55 🔒 SES: stop kâra geçti (0.5396, girişe göre %+0.05)
+2026-11-30 12:13:56 🎯 SES: tepe 0.5397 · stop 0.5397 (girişe göre %+0.06)
+2026-11-30 12:13:56 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.96
+2026-11-30 12:13:56 📂 BTQ: 5129 adet, giriş 1.75, şimdi 1.74, %-0.57
+2026-11-30 12:13:56 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.54, %+0.00
+2026-11-30 12:13:56 📂 LAES: 4776 adet, giriş 1.88, şimdi 1.87, %-0.55
+2026-11-30 12:13:56 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.10
+2026-11-30 12:13:56 📂 SES: 16835 adet, giriş 0.54, şimdi 0.54, %+0.06
+2026-11-30 12:13:56 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.78, %-0.64
+2026-11-30 12:14:14 🤖 BOT ÇALIŞTI  2026-11-30 12:14 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 12:14:14 💼 Hesap: 90,299 $   Bugün: %-9.70   Gün içi işlem: sınırsız
+2026-11-30 12:14:16 🔻 SES: fiyat stopun altında (0.5397 ≤ 0.5397) — piyasadan satıldı.
+2026-11-30 12:14:16 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.59, %-0.39
+2026-11-30 12:14:16 📂 BTQ: 5129 adet, giriş 1.75, şimdi 1.75, %-0.29
+2026-11-30 12:14:16 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.33
+2026-11-30 12:14:16 📂 LAES: 4776 adet, giriş 1.88, şimdi 1.86, %-0.80
+2026-11-30 12:14:16 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.11
+2026-11-30 12:14:16 📂 SES: 16835 adet, giriş 0.54, şimdi 0.54, %+0.06
+2026-11-30 12:14:16 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.78, %-0.64
+2026-11-30 12:14:18 🌎 Tüm piyasa: 12688 hisse tarandı, 98 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 12:14:21 🔍 Tarama: 97 hisse, 7 AL sinyali, 36 izlemede.
+2026-11-30 12:14:24 ✅ ALINDI: CRWG 2274 adet ~4.0 $ (≈9096.00 $)
+Hacim 5,1x · VWAP üstü · EMA 9 > 21 · 15 dk %0.76
+Hedef (gösterim) 4.08 (%+2) · Stop 3.94 (%-1.45) · takip eden stop
+2026-11-30 12:14:26 ✅ ALINDI: SNXX 4279 adet ~2.13 $ (≈9114.27 $)
+Hacim 7,4x · EMA 9 > 21 · 15 dk %0.96
+Hedef (gösterim) 2.17 (%+2) · Stop 2.1 (%-1.45) · takip eden stop
+2026-11-30 12:14:26 🎯 CRWG: tepe 4.0 · stop 3.94 (girişe göre %-1.50)
+2026-11-30 12:14:27 🎯 SNXX: tepe 2.13 · stop 2.1 (girişe göre %-1.41)
+2026-11-30 12:14:35 💰 SATILDI: SES 16835 adet @ 0.54 $ (%+0,01)
+Giriş: 0.54 $
+2026-11-30 12:14:36 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.59, %-0.39
+2026-11-30 12:14:36 📂 BTQ: 5129 adet, giriş 1.75, şimdi 1.74, %-0.57
+2026-11-30 12:14:36 📂 CRWG: 2274 adet, giriş 4.00, şimdi 4.00, %+0.00
+2026-11-30 12:14:36 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.33
+2026-11-30 12:14:36 📂 LAES: 4776 adet, giriş 1.88, şimdi 1.86, %-1.06
+2026-11-30 12:14:36 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.11
+2026-11-30 12:14:36 📂 SNXX: 4279 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-11-30 12:14:36 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.77, %-0.77
+2026-11-30 12:14:56 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.58
+2026-11-30 12:14:56 📂 BTQ: 5129 adet, giriş 1.75, şimdi 1.74, %-0.86
+2026-11-30 12:14:56 📂 CRWG: 2274 adet, giriş 4.00, şimdi 4.00, %+0.00
+2026-11-30 12:14:56 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.33
+2026-11-30 12:14:56 📂 LAES: 4776 adet, giriş 1.88, şimdi 1.86, %-1.32
+2026-11-30 12:14:56 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.11
+2026-11-30 12:14:56 📂 SNXX: 4279 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-11-30 12:14:56 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.76, %-0.89
+2026-11-30 12:15:17 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.59, %-0.52
+2026-11-30 12:15:17 📂 BTQ: 5129 adet, giriş 1.75, şimdi 1.73, %-1.43
+2026-11-30 12:15:17 📂 CRWG: 2274 adet, giriş 4.00, şimdi 4.00, %-0.00
+2026-11-30 12:15:17 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.33
+2026-11-30 12:15:17 📂 LAES: 4776 adet, giriş 1.88, şimdi 1.86, %-0.80
+2026-11-30 12:15:17 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.14
+2026-11-30 12:15:17 📂 SNXX: 4279 adet, giriş 2.13, şimdi 2.13, %-0.20
+2026-11-30 12:15:17 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.76, %-0.83
+2026-11-30 12:15:35 🔻 SATILDI: BTQ 5129 adet @ 1.72 $ (%-1,71)
+Giriş: 1.75 $
+📈 Alımdan bu yana en yüksek: 1.73 $ (%-1,14)
+2026-11-30 12:15:35 🔒 CRWG: stop kâra geçti (4.0, girişe göre %+0.05)
+2026-11-30 12:15:35 🎯 CRWG: tepe 4.0 · stop 4.01 (girişe göre %+0.25)
+2026-11-30 12:15:36 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.59, %-0.45
+2026-11-30 12:15:36 📂 CRWG: 2274 adet, giriş 4.00, şimdi 4.00, %+0.12
+2026-11-30 12:15:36 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.33
+2026-11-30 12:15:36 📂 LAES: 4776 adet, giriş 1.88, şimdi 1.86, %-0.80
+2026-11-30 12:15:36 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.08
+2026-11-30 12:15:36 📂 SNXX: 4279 adet, giriş 2.13, şimdi 2.13, %-0.21
+2026-11-30 12:15:36 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.76, %-0.89
+2026-11-30 12:15:55 ⏳ CRWG: maliyetin altına düştü (4.0), maliyet fiyatına (4.01) limit satış bekliyor
+2026-11-30 12:15:56    LAES: Alpaca fiyatı 1.85 stopun (1.85) altında — stop yerine hemen işlem yapılıyor.
+2026-11-30 12:15:56 🔻 LAES: fiyat stopun altında (1.85 ≤ 1.85) — piyasadan satıldı.
+2026-11-30 12:15:56 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.58
+2026-11-30 12:15:56 📂 CRWG: 2274 adet, giriş 4.00, şimdi 4.00, %+0.00
+2026-11-30 12:15:56 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.65
+2026-11-30 12:15:56 📂 LAES: 1 adet, giriş 1.88, şimdi 1.85, %-1.33
+2026-11-30 12:15:56 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.07
+2026-11-30 12:15:56 📂 SNXX: 4279 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-11-30 12:15:56 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.76, %-0.94
+2026-11-30 12:16:14 🤖 BOT ÇALIŞTI  2026-11-30 12:16 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 12:16:14 💼 Hesap: 89,963 $   Bugün: %-10.04   Gün içi işlem: sınırsız
+2026-11-30 12:16:15 🔻 SATILDI: LAES 4775 adet @ 1.85 $ (%-1,60)
+Giriş: 1.88 $
+📈 Alımdan bu yana en yüksek: 1.86 $ (%-0,80)
+2026-11-30 12:16:15 🔻 SATILDI: LAES 1 adet @ 1.85 $ (%-1,60)
+Giriş: 1.88 $
+📈 Alımdan bu yana en yüksek: 1.86 $ (%-0,80)
+2026-11-30 12:16:16 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.58
+2026-11-30 12:16:16 📂 CRWG: 2274 adet, giriş 4.00, şimdi 3.99, %-0.25
+2026-11-30 12:16:16 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.64
+2026-11-30 12:16:16 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.11
+2026-11-30 12:16:16 📂 SNXX: 4279 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-11-30 12:16:16 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.75, %-1.09
+2026-11-30 12:16:18 🌎 Tüm piyasa: 12688 hisse tarandı, 98 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 12:16:22 🔍 Tarama: 97 hisse, 8 AL sinyali, 35 izlemede.
+2026-11-30 12:16:24 ✅ ALINDI: BTQ 5200 adet ~1.72 $ (≈8944.00 $)
+Hacim 5,3x · VWAP üstü · EMA 9 > 21 · 15 dk %6.13
+Hedef (gösterim) 1.75 (%+2) · Stop 1.7 (%-1.45) · takip eden stop
+2026-11-30 12:16:26 ✅ ALINDI: CWVX 2669 adet ~3.38 $ (≈9021.22 $)
+Hacim 9,7x · VWAP üstü · EMA 9 > 21 · 15 dk %1.05
+Hedef (gösterim) 3.45 (%+2) · Stop 3.33 (%-1.45) · takip eden stop
+2026-11-30 12:16:30 ✅ ALINDI: ASTX 4810 adet ~1.88 $ (≈9042.80 $)
+Hacim 4,4x · VWAP üstü · EMA 9 > 21 · 15 dk %1.63
+Hedef (gösterim) 1.92 (%+2) · Stop 1.85 (%-1.45) · takip eden stop
+2026-11-30 12:16:37 ✅ ALINDI: MULL 964 adet ~8.68 $ (≈8367.52 $)
+Hacim 3,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %0.93
+Hedef (gösterim) 8.85 (%+2) · Stop 8.55 (%-1.45) · takip eden stop
+2026-11-30 12:16:37 🎯 ASTX: tepe 1.88 · stop 1.85 (girişe göre %-1.60)
+2026-11-30 12:16:37 🎯 BTQ: tepe 1.72 · stop 1.7 (girişe göre %-1.16)
+2026-11-30 12:16:38 🎯 CWVX: tepe 3.38 · stop 3.33 (girişe göre %-1.48)
+2026-11-30 12:16:38 🎯 MULL: tepe 8.68 · stop 8.55 (girişe göre %-1.50)
+2026-11-30 12:16:44 📂 ASTX: 4810 adet, giriş 1.88, şimdi 1.87, %-0.53
+2026-11-30 12:16:44 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.59, %-0.54
+2026-11-30 12:16:44 📂 BTQ: 5200 adet, giriş 1.72, şimdi 1.73, %+0.29
+2026-11-30 12:16:44 📂 CRWG: 2274 adet, giriş 4.00, şimdi 3.98, %-0.50
+2026-11-30 12:16:44 📂 CWVX: 2669 adet, giriş 3.38, şimdi 3.37, %-0.44
+2026-11-30 12:16:44 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.33
+2026-11-30 12:16:44 📂 MULL: 964 adet, giriş 8.68, şimdi 8.68, %-0.06
+2026-11-30 12:16:44 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.11
+2026-11-30 12:16:44 📂 SNXX: 4279 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-11-30 12:16:44 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.75, %-1.09
+2026-11-30 12:17:03 🔒 BTQ: stop kâra geçti (1.72, girişe göre %+0.05)
+2026-11-30 12:17:03 🎯 BTQ: tepe 1.73 · stop 1.73 (girişe göre %+0.58)
+2026-11-30 12:17:04 🔒 MULL: stop kâra geçti (8.68, girişe göre %+0.05)
+2026-11-30 12:17:04 🎯 MULL: tepe 8.7 · stop 8.69 (girişe göre %+0.12)
+2026-11-30 12:17:04 🔒 SNXX: stop kâra geçti (2.13, girişe göre %+0.05)
+2026-11-30 12:17:05 🎯 SNXX: tepe 2.14 · stop 2.14 (girişe göre %+0.47)
+2026-11-30 12:17:05 📂 ASTX: 4810 adet, giriş 1.88, şimdi 1.87, %-0.52
+2026-11-30 12:17:05 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.58
+2026-11-30 12:17:05 📂 BTQ: 5200 adet, giriş 1.72, şimdi 1.73, %+0.55
+2026-11-30 12:17:05 📂 CRWG: 2274 adet, giriş 4.00, şimdi 3.98, %-0.50
+2026-11-30 12:17:05 📂 CWVX: 2669 adet, giriş 3.38, şimdi 3.37, %-0.44
+2026-11-30 12:17:05 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.33
+2026-11-30 12:17:05 📂 MULL: 964 adet, giriş 8.68, şimdi 8.70, %+0.23
+2026-11-30 12:17:05 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.11
+2026-11-30 12:17:05 📂 SNXX: 4279 adet, giriş 2.13, şimdi 2.14, %+0.47
+2026-11-30 12:17:05 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.75, %-1.09
+2026-11-30 12:17:23 🔻 BTQ: fiyat stopun altında (1.73 ≤ 1.73) — piyasadan satıldı.
+2026-11-30 12:17:24 🔻 SNXX: fiyat stopun altında (2.14 ≤ 2.14) — piyasadan satıldı.
+2026-11-30 12:17:25 📂 ASTX: 4810 adet, giriş 1.88, şimdi 1.88, %-0.27
+2026-11-30 12:17:25 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.77
+2026-11-30 12:17:25 📂 BTQ: 2004 adet, giriş 1.72, şimdi 1.73, %+0.29
+2026-11-30 12:17:25 📂 CRWG: 2274 adet, giriş 4.00, şimdi 3.98, %-0.50
+2026-11-30 12:17:25 📂 CWVX: 2669 adet, giriş 3.38, şimdi 3.38, %+0.00
+2026-11-30 12:17:25 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.53, %-0.33
+2026-11-30 12:17:25 📂 MULL: 964 adet, giriş 8.68, şimdi 8.70, %+0.28
+2026-11-30 12:17:25 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.10
+2026-11-30 12:17:25 📂 SNXX: 4279 adet, giriş 2.13, şimdi 2.14, %+0.47
+2026-11-30 12:17:25 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.77, %-0.77
+2026-11-30 12:17:43 💰 SATILDI: SNXX 4279 adet @ 2.14 $ (%+0,47)
+Giriş: 2.13 $
+📈 Alımdan bu yana en yüksek: 2.13 $ (%+0,23)
+2026-11-30 12:17:43 🔻 SATILDI: BTQ 5200 adet @ 1.72 $ (%+0,00)
+Giriş: 1.72 $
+2026-11-30 12:17:44 📂 ASTX: 4810 adet, giriş 1.88, şimdi 1.88, %-0.27
+2026-11-30 12:17:44 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.77
+2026-11-30 12:17:44 📂 CRWG: 2274 adet, giriş 4.00, şimdi 4.00, %-0.12
+2026-11-30 12:17:44 📂 CWVX: 2669 adet, giriş 3.38, şimdi 3.38, %+0.00
+2026-11-30 12:17:44 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.54, %+0.00
+2026-11-30 12:17:44 📂 MULL: 964 adet, giriş 8.68, şimdi 8.70, %+0.17
+2026-11-30 12:17:44 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.11
+2026-11-30 12:17:44 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.77, %-0.77
+2026-11-30 12:18:03 💰 SATILDI: MULL 964 adet @ 8.69 $ (%+0,12)
+Giriş: 8.68 $
+📈 Alımdan bu yana en yüksek: 8.70 $ (%+0,23)
+2026-11-30 12:18:04 🔒 CWVX: stop kâra geçti (3.38, girişe göre %+0.05)
+2026-11-30 12:18:05 🎯 CWVX: tepe 3.38 · stop 3.39 (girişe göre %+0.30)
+2026-11-30 12:18:05 🔒 KEEL: stop kâra geçti (1.54, girişe göre %+0.05)
+2026-11-30 12:18:06 🎯 KEEL: tepe 1.54 · stop 1.55 (girişe göre %+0.65)
+2026-11-30 12:18:06 📂 ASTX: 4810 adet, giriş 1.88, şimdi 1.88, %-0.18
+2026-11-30 12:18:06 📂 ATOM: 3516 adet, giriş 2.60, şimdi 2.58, %-0.77
+2026-11-30 12:18:06 📂 CRWG: 2274 adet, giriş 4.00, şimdi 4.00, %+0.00
+2026-11-30 12:18:06 📂 CWVX: 2669 adet, giriş 3.38, şimdi 3.38, %+0.12
+2026-11-30 12:18:06 📂 KEEL: 5922 adet, giriş 1.54, şimdi 1.55, %+0.65
+2026-11-30 12:18:06 📂 RR: 12329 adet, giriş 0.74, şimdi 0.74, %-0.12
+2026-11-30 12:18:06 📂 WYFI: 1166 adet, giriş 7.83, şimdi 7.78, %-0.64
