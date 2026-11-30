@@ -8,6 +8,9 @@ on:
       gun:
         description: "Kaç tam seans günü"
         default: "10"
+      tarih:
+        description: "Gün (YYYY-AA-GG), boşsa bugün"
+        default: ""
 jobs:
   analiz:
     runs-on: ubuntu-latest
@@ -19,14 +22,19 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Bot kayıtlarını al
+        run: |
+          git fetch -q --depth 1 origin kayit && mkdir -p kayit_veri && git --work-tree=kayit_veri checkout FETCH_HEAD -- . && git reset -q || true
       - run: python "${{ inputs.betik }}"
         env:
           ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
           ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
           TEST_GUN: ${{ inputs.gun }}
+          TARIH: ${{ inputs.tarih }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:
           name: analiz-sonuc
           path: |
             sicrama*
+            analiz_*
