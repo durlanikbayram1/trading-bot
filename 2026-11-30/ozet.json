@@ -1,0 +1,485 @@
+{
+ "tarih": "2026-11-30",
+ "hesap": 83705.86,
+ "dunku": 100000.0,
+ "gunluk_kz": -16294.14,
+ "gunluk_yuzde": -16.294,
+ "alim": 139,
+ "satim": 151,
+ "hisse_kz": {
+  "LAES": 8975.17,
+  "RCAT": 8830.52,
+  "OKLL": 9181.55,
+  "ASPI": 8887.529999999997,
+  "WYFI": -151.57999999999993,
+  "MPT": 0.0,
+  "CRWG": 9064.349534,
+  "BTQ": -779.6499999999996,
+  "LWLG": 16.418605000000753,
+  "ATOM": -326.7491239999963,
+  "MULL": 37.55776899999546,
+  "TE": -133.40000000000146,
+  "IONX": 23.140000000001237,
+  "CONL": 0.0,
+  "SES": 10.711189999999988,
+  "RR": -136.64330000000155,
+  "KEEL": 0.0,
+  "SNXX": -202.64999999999782,
+  "CWVX": -227.78000000000247,
+  "ASTX": -93.42999999999847,
+  "NBIL": -134.79999999999927,
+  "SNDG": -68.15000000000146,
+  "KORU": 12.409999999999854,
+  "QS": 0.0,
+  "ANVS": -171.51060000000143,
+  "BBAI": -417.47999999999956,
+  "AVXL": 0.0,
+  "AXTX": -144.36000000000058,
+  "PLUG": -486.60000000000036,
+  "TSLG": 0.0,
+  "RLX": -265.84999999999854,
+  "BTCZ": 15.930000000000291,
+  "LITX": 11.109999999998763,
+  "BRUN": 20.17000000000189,
+  "CGTX": -83.76000000000022,
+  "QNC": -308.29999999999984,
+  "LABD": -129.32999999999993,
+  "AREC": -239.82000000000153,
+  "CTVA": 0.0,
+  "NVD": 0.0,
+  "RZLV": -867.5499999999984,
+  "AGLT": -131.64000000000124,
+  "TARA": -96.30000000000018,
+  "CLSK": -126.63999999999942,
+  "PDYN": 0.0,
+  "AIRS": -146.17519999999968,
+  "BBD": 0.0,
+  "KDK": -172.38000000000102,
+  "RXRX": 58.63999999999942,
+  "AUR": -138.60000000000036,
+  "IREX": -68.94000000000051
+ },
+ "islemler": [
+  {
+   "tarih": "2026-11-30",
+   "hisse": "LAES",
+   "giris": 1.84,
+   "cikis": 1.82,
+   "sonuc": -0.77,
+   "max": 3.5
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "RCAT",
+   "giris": 2.29,
+   "cikis": 2.28,
+   "sonuc": -0.61,
+   "max": 1.97
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "OKLL",
+   "giris": 2.73,
+   "cikis": 2.72,
+   "sonuc": -0.57,
+   "max": 1.28
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "ASPI",
+   "giris": 1.71,
+   "cikis": 1.7,
+   "sonuc": -0.59,
+   "max": 2.21
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "WYFI",
+   "giris": 7.83,
+   "cikis": 7.7,
+   "sonuc": -1.66,
+   "max": 0.38
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "MPT",
+   "giris": 2.06,
+   "cikis": 2.06,
+   "sonuc": 0.0,
+   "max": 0.97
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "CRWG",
+   "giris": 4.0,
+   "cikis": 3.98,
+   "sonuc": -0.46,
+   "max": 0.95
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "BTQ",
+   "giris": 1.73,
+   "cikis": 1.72,
+   "sonuc": -0.73,
+   "max": 6.01
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "LWLG",
+   "giris": 3.23,
+   "cikis": 3.24,
+   "sonuc": 0.18,
+   "max": 1.24
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "ATOM",
+   "giris": 2.64,
+   "cikis": 2.62,
+   "sonuc": -0.62,
+   "max": 3.82
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "MULL",
+   "giris": 8.69,
+   "cikis": 8.69,
+   "sonuc": 0.04,
+   "max": 1.48
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "TE",
+   "giris": 1.37,
+   "cikis": 1.35,
+   "sonuc": -1.46,
+   "max": -0.0
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "IONX",
+   "giris": 7.89,
+   "cikis": 7.9,
+   "sonuc": 0.13,
+   "max": 0.89
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "CONL",
+   "giris": 1.65,
+   "cikis": 1.65,
+   "sonuc": 0.0,
+   "max": 1.21
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "SES",
+   "giris": 0.54,
+   "cikis": 0.54,
+   "sonuc": 0.06,
+   "max": 0.58
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "RR",
+   "giris": 0.74,
+   "cikis": 0.73,
+   "sonuc": -0.75,
+   "max": 1.29
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "KEEL",
+   "giris": 1.54,
+   "cikis": 1.54,
+   "sonuc": 0.0,
+   "max": 0.65
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "SNXX",
+   "giris": 2.13,
+   "cikis": 2.12,
+   "sonuc": -0.29,
+   "max": 2.84
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "CWVX",
+   "giris": 3.39,
+   "cikis": 3.37,
+   "sonuc": -0.65,
+   "max": 0.96
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "ASTX",
+   "giris": 1.87,
+   "cikis": 1.86,
+   "sonuc": -0.35,
+   "max": 1.06
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "NBIL",
+   "giris": 3.15,
+   "cikis": 3.1,
+   "sonuc": -1.59,
+   "max": -0.1
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "SNDG",
+   "giris": 1.28,
+   "cikis": 1.28,
+   "sonuc": -0.26,
+   "max": 2.86
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "KORU",
+   "giris": 7.26,
+   "cikis": 7.26,
+   "sonuc": 0.03,
+   "max": 1.27
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "QS",
+   "giris": 3.18,
+   "cikis": 3.18,
+   "sonuc": 0.0,
+   "max": 1.42
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "ANVS",
+   "giris": 1.01,
+   "cikis": 0.99,
+   "sonuc": -1.84,
+   "max": 0.5
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "BBAI",
+   "giris": 1.9,
+   "cikis": 1.87,
+   "sonuc": -1.58,
+   "max": 2.67
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "AVXL",
+   "giris": 1.04,
+   "cikis": 1.04,
+   "sonuc": 0.0,
+   "max": 2.88
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "AXTX",
+   "giris": 5.6,
+   "cikis": 5.51,
+   "sonuc": -1.61,
+   "max": 0.36
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "PLUG",
+   "giris": 1.1,
+   "cikis": 1.08,
+   "sonuc": -1.82,
+   "max": 1.21
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "TSLG",
+   "giris": 5.6,
+   "cikis": 5.6,
+   "sonuc": 0.0,
+   "max": 1.63
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "RLX",
+   "giris": 1.67,
+   "cikis": 1.64,
+   "sonuc": -1.5,
+   "max": -0.0
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "BTCZ",
+   "giris": 5.56,
+   "cikis": 5.57,
+   "sonuc": 0.18,
+   "max": 3.42
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "LITX",
+   "giris": 7.95,
+   "cikis": 7.96,
+   "sonuc": 0.13,
+   "max": 0.19
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "BRUN",
+   "giris": 4.33,
+   "cikis": 4.34,
+   "sonuc": 0.11,
+   "max": 1.5
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "CGTX",
+   "giris": 1.05,
+   "cikis": 1.04,
+   "sonuc": -0.95,
+   "max": 0.95
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "QNC",
+   "giris": 1.15,
+   "cikis": 1.13,
+   "sonuc": -1.16,
+   "max": 2.91
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "LABD",
+   "giris": 6.09,
+   "cikis": 6.05,
+   "sonuc": -0.74,
+   "max": 0.21
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "AREC",
+   "giris": 1.1,
+   "cikis": 1.08,
+   "sonuc": -1.39,
+   "max": 0.91
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "CTVA",
+   "giris": 8.19,
+   "cikis": 8.19,
+   "sonuc": 0.0,
+   "max": 0.61
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "NVD",
+   "giris": 4.63,
+   "cikis": 4.63,
+   "sonuc": 0.0,
+   "max": 0.79
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "RZLV",
+   "giris": 1.06,
+   "cikis": 1.05,
+   "sonuc": -1.7,
+   "max": 2.4
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "AGLT",
+   "giris": 8.39,
+   "cikis": 8.36,
+   "sonuc": -0.38,
+   "max": 0.72
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "TARA",
+   "giris": 3.2,
+   "cikis": 3.17,
+   "sonuc": -0.84,
+   "max": 0.73
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "CLSK",
+   "giris": 5.24,
+   "cikis": 5.16,
+   "sonuc": -1.53,
+   "max": 0.0
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "PDYN",
+   "giris": 3.35,
+   "cikis": 3.35,
+   "sonuc": 0.0,
+   "max": 1.04
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "AIRS",
+   "giris": 0.86,
+   "cikis": 0.84,
+   "sonuc": -1.7,
+   "max": 3.9
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "BBD",
+   "giris": 2.84,
+   "cikis": 2.84,
+   "sonuc": 0.0,
+   "max": 0.35
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "KDK",
+   "giris": 1.48,
+   "cikis": 1.45,
+   "sonuc": -2.03,
+   "max": 0.34
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "RXRX",
+   "giris": 2.91,
+   "cikis": 2.93,
+   "sonuc": 0.69,
+   "max": 3.09
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "AUR",
+   "giris": 4.29,
+   "cikis": 4.22,
+   "sonuc": -1.63,
+   "max": -0.12
+  },
+  {
+   "tarih": "2026-11-30",
+   "hisse": "IREX",
+   "giris": 1.2,
+   "cikis": 1.19,
+   "sonuc": -0.83,
+   "max": 0.74
+  }
+ ],
+ "ayarlar": {
+  "takip_mesafe": 1.5,
+  "kar_koru": 0.7,
+  "hacim_esigi": 3.0,
+  "fiyat_esigi": 0.5,
+  "fiyat_araligi": [
+   0.5,
+   10.0
+  ],
+  "maks_pozisyon": 10,
+  "pozisyon_orani": 0.1,
+  "maks_islem_usd": null
+ }
+}
