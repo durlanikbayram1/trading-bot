@@ -783,6 +783,11 @@ def tavan(x):
     return math.ceil(x * (1e4 if x < 1 else 100) - 1e-9) / (1e4 if x < 1 else 100)
 
 
+def taban(x):
+    """Satış stopu için aşağı yuvarla: yukarı yuvarlanan stop fiyatın üstüne çıkıp hemen tetiklenmesin."""
+    return math.floor(x * (1e4 if x < 1 else 100) + 1e-9) / (1e4 if x < 1 else 100)
+
+
 def satis_emirleri(trading, sembol):
     return [o for o in trading.get_orders(GetOrdersRequest(status=QueryOrderStatus.OPEN, symbols=[sembol]))
             if o.side == OrderSide.SELL]
@@ -792,7 +797,8 @@ def emir_tur(o):
     return str(getattr(o.type, "value", o.type))
 
 
-_PIYASA_SATIS = {}             # hisse -> son piyasa satış emri zamanı (dolum bitene kadar tekrar satma)
+_PIYASA_SATIS = {}
+_STOP_HATA = {}                # hisse -> ilk stop hatası zamanı             # hisse -> son piyasa satış emri zamanı (dolum bitene kadar tekrar satma)
 
 
 def emir_gonder(trading, istek):
@@ -833,7 +839,11 @@ def stop_yonet(trading, veri, durum, simdi):
             _stop_tek(trading, veri, kayitlar, h, p, simdi)
         except Exception as e:
             kaydet(f"⚠️ {h} stop hatası: {e}")
-            bildir(f"⚠️ {h} stop emri güncellenemedi: {str(e)[:200]}")
+            ilk = _STOP_HATA.setdefault(h, time.time())
+            if time.time() - ilk > 120:            # geçici hatalar için mesaj yok; 2 dk sürerse haber ver
+                bildir(f"⚠️ {h} stop emri 2 dakikadır güncellenemiyor: {str(e)[:200]}")
+        else:
+            _STOP_HATA.pop(h, None)
 
 
 def _stop_tek(trading, veri, kayitlar, h, p, simdi):
@@ -911,7 +921,9 @@ def _stop_tek(trading, veri, kayitlar, h, p, simdi):
             # Alpaca'nın gördüğü güncel fiyat (tüm piyasa) botun gördüğünden düşük olabilir:
             # "stop price must be less than current price" → fiyat zaten stopun altında, hemen işlem yap
             mp = _piyasa_fiyati_hatadan(e)
-            if mp is not None and mp <= k["stop"] * 1.0001:
+            sp = re.search(r'"stop_price"\s*:\s*"?([0-9.]+)', str(e))
+            esik = max(k["stop"], float(sp.group(1))) if (sp and kilitli) else k["stop"]
+            if mp is not None and mp <= esik * 1.0001:
                 kaydet(f"   {h}: Alpaca fiyatı {mp} stopun ({yuvarla(k['stop'])}) altında — stop yerine hemen işlem yapılıyor.")
                 k["dip"] = min(k.get("dip", giris), mp)
                 return stop_alti(mp)
@@ -926,7 +938,7 @@ def _piyasa_fiyati_hatadan(e):
 def _stop_emri(trading, h, adet, giris, k, kilitli, emirler, hepsini_iptal):
     if True:
         # Normal durum: Alpaca'da stop emri dursun
-        stop = yuvarla(k["stop"])
+        stop = taban(k["stop"])
         if kilitli:     # tetiklenince en az maliyet fiyatından satar (zararla kapanmaz)
             limit = tavan(k["zararsiz"])
             stop = max(stop, limit)

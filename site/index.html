@@ -105,6 +105,9 @@ body.qmod{background:#000}
 .qcanli b{font-size:20px;color:var(--qamb)}.qcanli .k{text-align:right}.qcanli .k b{font-size:14px}
 .qnone{color:var(--qdim);text-align:center;padding:14px 0;font-size:11px;letter-spacing:.4px}
 .qlg{display:flex;justify-content:space-between;font-size:9px;color:var(--qdim);margin-top:4px;letter-spacing:.4px}
+.qbild{display:flex!important;width:100%;justify-content:space-between;align-items:center;border:1px solid var(--qln2)!important;
+ background:var(--qpn)!important;padding:9px 10px!important;margin-bottom:8px;font-size:11px!important;letter-spacing:.6px;color:var(--qtx)}
+.qbild .sw{flex:none}
 .qnote{font-size:9.5px;color:var(--qdim);text-align:center;margin:10px 0;letter-spacing:.3px;line-height:1.6}
 
 /* özet (eski) */
@@ -168,6 +171,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
   <div><b>ABD MOMENTUM <i>×</i> QUANT</b><small id="q-sub">PAPER · ALPACA</small></div>
   <div class="qclk"><span class="qtg d" id="q-live">● —</span><b id="q-saat">--:--:--</b></div>
  </div>
+ <button class="qbild" id="q-bild" onclick="bildirimDegis()"><span id="q-bildT">🔕 AL-SAT MESAJLARI: KAPALI</span><i class="sw" id="q-bildSw"></i></button>
  <div class="qtape"><div id="q-tape"></div></div>
  <div class="qpn">
   <div class="qph"><b>Hesap <em>· demo</em></b><span class="qtg a">TOPLAM DEĞER · USD</span></div>
@@ -269,7 +273,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 <section class="tab" id="hesap">
  <div class="card">
   <div class="h"><h2>Bildirimler</h2><small id="bl-tag">—</small></div>
-  <div class="toggle"><div><b style="font-size:13px">Alış / satış / stop mesajları</b><div class="lbl" id="bl-alt" style="margin-top:2px">—</div></div><div class="sw" id="bl-sw" onclick="bildirimDegis()"></div></div>
+  <div class="toggle"><div><b style="font-size:13px">Alış / satış / stop mesajları</b><div class="lbl" id="bl-alt" style="margin-top:2px">—</div></div><button class="sw" id="bl-sw" onclick="bildirimDegis()" aria-label="Alış satış mesajları"></button></div>
   <div class="msg" id="bl-msg"></div>
  </div>
  <div id="hs-giris">
@@ -318,7 +322,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 </nav>
 
 <script>
-const SURUM='2026-11-30r';
+const SURUM='2026-11-30s';
 fetch('surum.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(v=>{v=v.trim();
  if(v&&v!==SURUM&&!location.search.includes('v='+v))location.replace(location.pathname+'?v='+encodeURIComponent(v)+location.hash)}).catch(()=>{});
 const tg=window.Telegram&&Telegram.WebApp;
@@ -678,6 +682,8 @@ function adim(n){
 let BL_BEKLE=null;
 function bildirimCiz(){
  if(!P||!$('bl-sw'))return;const ac=BL_BEKLE!=null?BL_BEKLE:!!P.alsat_bildirim;
+ $('q-bildSw').className='sw'+(ac?' on':'');
+ $('q-bildT').textContent=(ac?'🔔 AL-SAT MESAJLARI: AÇIK':'🔕 AL-SAT MESAJLARI: KAPALI')+(BL_BEKLE!=null?' · GÖNDERİLDİ':'');
  $('bl-sw').className='sw'+(ac?' on':'');
  $('bl-tag').textContent=BL_BEKLE!=null?'GÖNDERİLDİ · BEKLENİYOR':(ac?'AÇIK':'KAPALI');
  $('bl-alt').textContent=ac?'Her alım ve satışta Telegram mesajı gelir':'Mesaj gelmez · işlemler panelde ve kayıtlarda görünür';
