@@ -429,3 +429,52 @@ Giriş: 3.61 $
 Hacim 6,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.44
 Hedef (gösterim) 3.64 (%+2) · Stop 3.52 (%-1.45) · takip eden stop
 2026-11-30 10:26:33 🎯 TARA: tepe 3.57 · stop 3.52 (girişe göre %-1.40)
+2026-11-30 10:26:43 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.57, %-0.55
+2026-11-30 10:26:43 📂 TARA: 12905 adet, giriş 3.57, şimdi 3.56, %-0.14
+2026-11-30 10:27:03 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.57, %-0.55
+2026-11-30 10:27:03 📂 TARA: 12905 adet, giriş 3.57, şimdi 3.56, %-0.14
+2026-11-30 10:27:24 🎯 TARA: tepe 3.58 · stop 3.58 (girişe göre %+0.28)
+2026-11-30 10:27:24 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.55, %-0.76
+2026-11-30 10:27:24 📂 TARA: 12905 adet, giriş 3.57, şimdi 3.58, %+0.20
+2026-11-30 10:27:43 🔻 TARA: fiyat stopun altında (3.58 ≤ 3.58) — piyasadan satıldı.
+2026-11-30 10:27:43 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.55, %-0.76
+2026-11-30 10:27:43 📂 TARA: 12905 adet, giriş 3.57, şimdi 3.58, %+0.28
+2026-11-30 10:28:03 🔻 SATILDI: TARA 12905 adet @ 3.57 $ (%+0,00)
+Giriş: 3.57 $
+📈 Alımdan bu yana en yüksek: 3.58 $ (%+0,42)
+2026-11-30 10:28:03 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.55, %-0.76
+2026-11-30 10:28:23 🤖 BOT ÇALIŞTI  2026-11-30 10:28 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 10:28:23 💼 Hesap: 92,978 $   Bugün: %-7.02   Gün içi işlem: sınırsız
+2026-11-30 10:28:23 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.54, %-0.98
+2026-11-30 10:28:25 🌎 Tüm piyasa: 12688 hisse tarandı, 93 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 10:28:28 🔍 Tarama: 92 hisse, 5 AL sinyali, 26 izlemede.
+2026-11-30 10:28:32 ✅ ALINDI: TARA 12877 adet ~3.59 $ (≈46260.07 $)
+Hacim 6,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.44
+Hedef (gösterim) 3.66 (%+2) · Stop 3.54 (%-1.45) · takip eden stop
+2026-11-30 10:28:33 🎯 TARA: tepe 3.59 · stop 3.54 (girişe göre %-1.46)
+2026-11-30 10:28:43 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.54, %-0.98
+2026-11-30 10:28:43 📂 TARA: 12877 adet, giriş 3.59, şimdi 3.59, %-0.09
+2026-11-30 10:29:03 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.56, %-0.65
+2026-11-30 10:29:03 📂 TARA: 12877 adet, giriş 3.59, şimdi 3.59, %-0.07
+2026-11-30 10:29:23 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.56, %-0.65
+2026-11-30 10:29:23 📂 TARA: 12877 adet, giriş 3.59, şimdi 3.59, %-0.07
+2026-11-30 10:29:43 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.56, %-0.65
+2026-11-30 10:29:43 📂 TARA: 12877 adet, giriş 3.59, şimdi 3.59, %-0.07
+2026-11-30 10:30:07 🎯 TARA: tepe 3.6 · stop 3.6 (girişe göre %+0.21)
+2026-11-30 10:30:07 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.57, %-0.55
+2026-11-30 10:30:07 📂 TARA: 12877 adet, giriş 3.59, şimdi 3.59, %-0.07
+2026-11-30 10:30:23 🤖 BOT ÇALIŞTI  2026-11-30 10:30 (New York)  ·  otomatik işlem: AÇIK
+2026-11-30 10:30:23 💼 Hesap: 93,049 $   Bugün: %-6.95   Gün içi işlem: sınırsız
+2026-11-30 10:30:24 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.57, %-0.55
+2026-11-30 10:30:24 📂 TARA: 12877 adet, giriş 3.59, şimdi 3.59, %-0.07
+2026-11-30 10:30:26 🌎 Tüm piyasa: 12688 hisse tarandı, 92 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-11-30 10:30:30 🔍 Tarama: 91 hisse, 4 AL sinyali, 29 izlemede.
+2026-11-30 10:30:43 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.57, %-0.55
+2026-11-30 10:30:43 📂 TARA: 12877 adet, giriş 3.59, şimdi 3.58, %-0.35
+2026-11-30 10:31:03 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.56, %-0.65
+2026-11-30 10:31:03 📂 TARA: 12877 adet, giriş 3.59, şimdi 3.59, %-0.07
+2026-11-30 10:31:23 💰 SATILDI: TARA 12877 adet @ 3.60 $ (%+0,21)
+Giriş: 3.59 $
+📈 Alımdan bu yana en yüksek: 3.60 $ (%+0,07)
+2026-11-30 10:31:24 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.57, %-0.55
+2026-11-30 10:31:43 📂 ANGX: 9949 adet, giriş 4.59, şimdi 4.55, %-0.76
