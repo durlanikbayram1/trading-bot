@@ -1,0 +1,31 @@
+name: Paneli yayınla
+# Mini uygulama (site/) değişince botu beklemeden hemen yayınlar. Bot çalışmasını etkilemez.
+on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
+  workflow_dispatch:
+concurrency:
+  group: pages
+  cancel-in-progress: false
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - name: Canlı veriyi 'veri' dalından al (eski kopya yayınlanmasın)
+        run: |
+          if git fetch -q --depth 1 origin veri 2>/dev/null; then
+            git show FETCH_HEAD:panel.json > /tmp/d && mv /tmp/d site/panel.json || true
+            git show FETCH_HEAD:analiz.json > /tmp/d && mv /tmp/d site/analiz.json || true
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4

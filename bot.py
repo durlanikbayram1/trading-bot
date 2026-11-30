@@ -684,6 +684,10 @@ def satislari_bildir(trading, veri, durum, simdi):
                 "degisim_15dk": b.get("15dk"), "gun_yuzde": b.get("gun"), "gerekce": b.get("gerekce"),
                 "kayma_yuzde": round((g / b["fiyat"] - 1) * 100, 3) if g and b.get("fiyat") else None,
             })
+            if g:                               # panel: kapanan işlemlerin $ sonuçları (kâr eğrisi, risk konisi, KPI)
+                kl = durum.setdefault("kl", [])
+                kl.append(round((fiyat - g) * float(o.filled_qty), 2))
+                durum["kl"] = kl[-300:]
         except Exception as e:
             kaydet(f"   işlem kaydı hatası: {e}")
     durum["son_kontrol"] = pd.Timestamp(simdi).isoformat()
@@ -929,7 +933,7 @@ def panel_yaz(trading, durum):
     deger, dunku = float(hesap.equity), float(hesap.last_equity)
     hesap_no = str(getattr(hesap, "account_number", "") or "")
     if hesap_no and durum.get("hesap_no") != hesap_no:      # yeni hesaba geçildi: istatistikleri sıfırla
-        for k in ("baslangic", "gecmis", "mfe"):
+        for k in ("baslangic", "gecmis", "mfe", "kl"):
             durum.pop(k, None)
         durum["hesap_no"] = hesap_no
     durum.setdefault("baslangic", round(deger, 2))
@@ -948,7 +952,7 @@ def panel_yaz(trading, durum):
                             "hedef": yuvarla(g * (1 + GOSTERIM_HEDEF / 100)), "hedef_yuzde": GOSTERIM_HEDEF,
                             "stop": yuvarla(st) if st else None,
                             "stop_yuzde": round((st / g - 1) * 100, 2) if st else None,
-                            "kilit": bool(k.get("kilit")),
+                            "kilit": bool(k.get("kilit")), "zaman": k.get("zaman"),
                             "tepe": yuvarla(k["tepe"]) if k.get("tepe") else None})
     acik_emirler = [{"hisse": o.symbol, "yon": "AL" if o.side == OrderSide.BUY else "SAT",
                      "tur": str(o.type.value if hasattr(o.type, "value") else o.type),
@@ -978,6 +982,7 @@ def panel_yaz(trading, durum):
         "gunluk_yuzde": round((deger / dunku - 1) * 100, 2) if dunku else 0,
         "otomatik": OTOMATIK_ISLEM,
         "bot_kullanici": durum.get("bot_kullanici"),
+        "kl": durum.get("kl", [])[-300:],
         "hesap_bilgi": {"no": _maske(hesap_no), "durum": str(getattr(hesap.status, "value", hesap.status)),
                         "para": "USD", **hesap_kaynak()},
         "pozisyonlar": pozisyonlar, "acik_emirler": acik_emirler, "islemler": islemler,
