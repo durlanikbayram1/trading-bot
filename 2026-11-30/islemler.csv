@@ -1,0 +1,2 @@
+tarih,hisse,adet,giris_zaman,giris,cikis_zaman,cikis,sonuc_yuzde,sonuc_usd,en_yuksek_yuzde,en_dusuk_yuzde,son_stop,ilk_stop,maliyet_kilidi,emir_turu,cikis_sebebi,sinyal_fiyat,puan,hacimx,degisim_15dk,gun_yuzde,gerekce,kayma_yuzde
+2026-11-30,BBOT,20426.0,09:46:20,2.4,09:46:23,2.31,-3.75,-1838.34,0.0,-2.5,2.3651825912956475,2.3651825912956475,False,market,KAPANIS/PIYASA,2.28,80,3.3,1.11,6.05,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",5.263
