@@ -208,3 +208,35 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 10:27:29,CIFR,7.08,4.0,1.72,11.94,86,"Hacim 4,0x · VWAP üstü · EMA 9 > 21",ALINDI 1170 adet @ 7.11
 2026-12-01 10:27:29,BRUN,4.71,3.7,3.85,10.55,83,"Hacim 3,7x · VWAP üstü · EMA 9 > 21",ALINDI 1759 adet @ 4.76
 2026-12-01 10:27:29,TSLG,5.83,3.8,0.52,3.0,72,"Hacim 3,8x · VWAP üstü · EMA 9 > 21",ALINDI 1421 adet @ 5.86
+2026-12-01 10:29:46,BULL,4.47,10.1,2.41,8.89,100,"Hacim 10,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:29:46,DJT,4.75,6.1,4.51,16.26,100,"Hacim 6,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:29:46,HTZ,1.29,29.6,4.45,9.79,100,"Hacim 29,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:29:46,SNAP,5.79,4.4,0.96,8.23,97,"Hacim 4,4x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:29:46,LAES,1.91,3.8,4.09,11.05,94,"Hacim 3,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:29:46,ABTC,5.8,9.8,2.84,43.56,90,"Hacim 9,8x · VWAP üstü · EMA 9 > 21",ALINDI 1429 adet @ 5.8
+2026-12-01 10:29:46,CBRG,0.9814,5.7,1.72,49.13,90,"Hacim 5,7x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:29:46,PLUG,1.15,5.9,1.78,4.57,90,"Hacim 5,9x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:29:46,GLAS,1.86,10.9,3.9,59.4,90,"Hacim 10,9x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:29:46,CIFR,7.08,4.0,1.72,11.94,86,"Hacim 4,0x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 10:29:46,BRUN,4.71,3.7,3.85,10.55,83,"Hacim 3,7x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 10:29:46,TSLG,5.83,3.8,0.52,3.0,72,"Hacim 3,8x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 10:31:48,BULL,4.47,4.7,1.36,9.01,100,"Hacim 4,7x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1856 adet @ 4.51
+2026-12-01 10:31:48,LAES,1.95,11.2,5.99,13.08,100,"Hacim 11,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 4255 adet @ 1.94
+2026-12-01 10:31:48,HTZ,1.3,6.2,5.69,10.64,100,"Hacim 6,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 6383 adet @ 1.29
+2026-12-01 10:31:48,BRUN,4.77,4.0,3.25,11.84,95,"Hacim 4,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1739 adet @ 4.83
+2026-12-01 10:31:48,BKKT,2.48,17.0,3.33,15.89,90,"Hacim 17,0x · VWAP üstü · EMA 9 > 21",ALINDI 3346 adet @ 2.52
+2026-12-01 10:31:48,CBRG,0.9872,12.0,1.91,50.01,90,"Hacim 12,0x · VWAP üstü · EMA 9 > 21",ALINDI 8406 adet @ 1.01
+2026-12-01 10:31:48,AAOX,1.18,5.7,2.61,7.27,90,"Hacim 5,7x · VWAP üstü · EMA 9 > 21",ALINDI 7032 adet @ 1.2
+2026-12-01 10:31:48,DJT,4.75,14.2,3.15,16.01,90,"Hacim 14,2x · VWAP üstü · EMA 9 > 21",ALINDI 1747 adet @ 4.71
+2026-12-01 10:31:48,GLAS,1.87,7.1,4.18,59.83,90,"Hacim 7,1x · VWAP üstü · EMA 9 > 21",ALINDI 4117 adet @ 1.87
+2026-12-01 10:31:48,NRGV,3.62,3.0,1.4,9.86,78,"Hacim 3,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 10:34:03,BULL,4.47,4.7,1.36,9.01,100,"Hacim 4,7x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-01 10:34:03,HTZ,1.3,6.2,5.69,10.64,100,"Hacim 6,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:34:03,LAES,1.95,11.2,5.99,13.08,100,"Hacim 11,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-01 10:34:03,BRUN,4.77,4.0,3.25,11.84,95,"Hacim 4,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:34:03,AAOX,1.18,5.7,2.61,7.27,90,"Hacim 5,7x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 10:34:03,BKKT,2.48,17.0,3.33,15.89,90,"Hacim 17,0x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:34:03,CBRG,0.9872,12.0,1.91,50.01,90,"Hacim 12,0x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 10:34:03,DJT,4.75,14.2,3.15,16.01,90,"Hacim 14,2x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:34:03,GLAS,1.87,7.1,4.18,59.83,90,"Hacim 7,1x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:34:03,NRGV,3.62,3.0,1.4,9.86,78,"Hacim 3,0x · VWAP üstü · EMA 9 > 21",ALINDI 2285 adet @ 3.6
