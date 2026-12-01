@@ -20,7 +20,7 @@ kod bilmez. Tüm mesajlar ve commit'ler Türkçe, kısa ve sade.
 - Çıkış: kripto botundaki takip eden stop. Maliyete göre (kayma dahil); hisse yükseldikçe stop yükselir, asla inmez;
   +%1'den itibaren net kârın en az %70'i korunur; maliyet geçilince stop maliyete kilitlenir (zararla kapanmaz);
   maliyetin altına sıçrarsa maliyet fiyatına limit satış, ani çöküşte ilk stop seviyesinde son çare satış.
-  Sabit hedef yok (hedef sadece gösterim). Mesafe şu an %1,5.
+  Sabit hedef yok (hedef sadece gösterim). Mesafe şu an %3 (1 Ara 2026: 1,5 → 3, kullanıcı isteği).
 - Kapanışa 20 dk kala tüm pozisyonlar satılır. Tamamen demo: gerçek para, yeni API anahtarı, canlı hesap ekleme.
 - Gizli bilgileri (token, anahtar) dosyaya yazma.
 

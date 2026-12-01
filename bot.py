@@ -62,7 +62,7 @@ def pozisyon_butcesi(deger):
 #    Fiyat maliyetin altına sıçrarsa piyasadan satılmaz, maliyet fiyatında limit satış bekler;
 #    ani çöküşte (ilk stop seviyesi) son çare olarak piyasadan satılır.
 #  - Sabit hedef yok; hedef sadece gösterim içindir (bu fiyatta satılmaz).
-TAKIP_MESAFE = 1.5          # % (kripto botundaki 150 ayarı; 5 günlük simülasyonda en iyi sonuç)
+TAKIP_MESAFE = 3.0          # % (kullanıcı isteği 1 Ara 2026: 1,5 → 3; kademeli artış)
 KAR_KILIT_BASLA = 1.0       # coin bu kadar yükselince kâr kilidi devreye girer
 KAR_KORU_ORAN = 0.70        # kilit devredeyken net kârın en az %70'i korunur
 BASABAS_KILIT_NET_YUZDE = 0.0
