@@ -19,3 +19,10 @@
 - 30 Kasım gerçek işlem analizinde %5 stop ~3.900 $ daha kötüydü; %3 orta yol.
 - Kural 4: sonraki 20 kapanmış işlemde (islem_id'ye göre) önce/sonra karşılaştır; kötüleşirse %1,5'e dön.
   Not: aynı gün "aynı mumla tekrar alım" düzeltmesi de devrede, karşılaştırmada ayrıştır.
+
+## 2026-12-01 13:55 NY — Ara karşılaştırma (stop %3 + aynı-mum düzeltmesi, gün ortası)
+- 30 Kas aynı saate kadar: 161 işlem, %29 kazanan, -13.692 $, en kötü -1.838 $.
+- 1 Ara: 199 işlem, %43 kazanan, -3.365 $, en kötü -321 $. ZARAR DURDUR 31→15 adet (-8.517 → -4.067 $).
+  Aynı-mum engeli 91 tekrar alımı durdurdu. (Farklı gün/piyasa; kural 4 için 20+ işlem tamam, gün sonu tekrar bak.)
+- Finnhub ücretsiz (analiz_finnhub.py): SIP hacminin %0,5'i (IEX %5,1); %2+ yükseliş dakikalarının %27'sini görüyor (IEX %77).
+  SONUÇ: Finnhub ücretsiz plan IEX'ten kötü, sinyal kaynağı olamaz. Tek gerçek çözüm SIP (ücretli).
