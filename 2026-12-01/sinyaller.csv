@@ -872,3 +872,14 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 14:47:02,PALI,1.21,5.5,0.84,21.68,85,"Hacim 5,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-01 14:47:02,ABTC,5.68,5.3,0.98,40.72,74,"Hacim 5,3x · VWAP üstü",pozisyon yeri dolu
 2026-12-01 14:47:02,NIO,2.6,5.4,1.76,-10.19,60,"Hacim 5,4x",pozisyon yeri dolu
+2026-12-01 14:49:02,NAK,0.6321,60.5,13.97,33.52,100,"Hacim 60,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 14:49:02,AIRJ,2.04,5.5,0.99,21.07,99,"Hacim 5,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-01 14:49:02,SRFM,0.5286,15.5,2.82,33.12,90,"Hacim 15,5x · VWAP üstü · EMA 9 > 21",ALINDI 14388 adet @ 0.5261
+2026-12-01 14:49:02,IREG,0.8252,10.8,0.92,19.94,87,"Hacim 10,8x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:49:02,PALI,1.21,5.5,0.84,21.68,85,"Hacim 5,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:49:02,ABTC,5.68,5.3,0.98,40.72,74,"Hacim 5,3x · VWAP üstü",pozisyon yeri dolu
+2026-12-01 14:49:02,NIO,2.6,5.4,1.76,-10.19,60,"Hacim 5,4x",pozisyon yeri dolu
+2026-12-01 14:51:02,EOSE,1.93,6.0,1.31,22.15,100,"Hacim 6,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-01 14:51:02,NAK,0.5897,48.7,5.27,24.57,90,"Hacim 48,7x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:51:02,ABTC,5.72,3.4,0.88,41.58,63,"Hacim 3,4x · VWAP üstü",pozisyon yeri dolu
+2026-12-01 14:51:02,NIO,2.61,9.2,0.97,-9.84,59,"Hacim 9,2x",pozisyon yeri dolu
