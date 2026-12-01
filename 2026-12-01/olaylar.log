@@ -4536,3 +4536,212 @@ Giriş: 1.78 $
 2026-12-01 11:52:58 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.24, %-0.44
 2026-12-01 11:52:58 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.56, %-1.35
 2026-12-01 11:52:58 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.95, %-0.50
+2026-12-01 11:53:18 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.45, %-1.44
+2026-12-01 11:53:18 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.25, %-1.23
+2026-12-01 11:53:18 📂 GLAS: 3900 adet, giriş 2.09, şimdi 2.08, %-0.24
+2026-12-01 11:53:18 📂 IONL: 1583 adet, giriş 4.98, şimdi 4.97, %-0.23
+2026-12-01 11:53:18 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.23, %-0.88
+2026-12-01 11:53:18 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.56, %-1.35
+2026-12-01 11:53:18 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.96, %-0.33
+2026-12-01 11:53:37 🔒 GLAS: stop kâra geçti (2.09, girişe göre %+0.05)
+2026-12-01 11:53:38 🎯 GLAS: tepe 2.1 · stop 2.1 (girişe göre %+0.48)
+2026-12-01 11:53:38 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.45, %-1.33
+2026-12-01 11:53:38 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.25, %-1.23
+2026-12-01 11:53:38 📂 GLAS: 3900 adet, giriş 2.09, şimdi 2.10, %+0.24
+2026-12-01 11:53:38 📂 IONL: 1583 adet, giriş 4.98, şimdi 4.98, %+0.00
+2026-12-01 11:53:38 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.25, %-0.22
+2026-12-01 11:53:38 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.56, %-1.35
+2026-12-01 11:53:38 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.98, %-0.00
+2026-12-01 11:53:57 🤖 BOT ÇALIŞTI  2026-12-01 11:53 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 11:53:57 💼 Hesap: 81,147 $   Bugün: %-2.98   Gün içi işlem: sınırsız
+2026-12-01 11:53:57 🔻 GLAS: fiyat stopun altında (2.1 ≤ 2.1) — piyasadan satıldı.
+2026-12-01 11:53:58 🎯 LAES: tepe 2.25 · stop 2.26 (girişe göre %+0.44)
+2026-12-01 11:53:58 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.45, %-1.44
+2026-12-01 11:53:58 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.24, %-1.36
+2026-12-01 11:53:58 📂 GLAS: 2105 adet, giriş 2.09, şimdi 2.10, %+0.24
+2026-12-01 11:53:58 📂 IONL: 1583 adet, giriş 4.98, şimdi 4.97, %-0.10
+2026-12-01 11:53:58 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.25, %+0.01
+2026-12-01 11:53:58 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.56, %-1.16
+2026-12-01 11:53:58 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.97, %-0.08
+2026-12-01 11:54:01 🌎 Tüm piyasa: 12692 hisse tarandı, 93 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 11:54:05 🔍 Tarama: 91 hisse, 9 AL sinyali, 34 izlemede.
+2026-12-01 11:54:15 ✅ ALINDI: NNBR 2422 adet ~3.33 $ (≈8065.26 $)
+Hacim 9,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %0.9
+Hedef (gösterim) 3.4 (%+2) · Stop 3.23 (%-2.95) · takip eden stop
+2026-12-01 11:54:19 ✅ ALINDI: BKKT 3272 adet ~2.49 $ (≈8147.28 $)
+Hacim 7,5x · VWAP üstü · EMA 9 > 21 · 15 dk %1.64
+Hedef (gösterim) 2.54 (%+2) · Stop 2.42 (%-2.95) · takip eden stop
+2026-12-01 11:54:24 ✅ ALINDI: CONL 4372 adet ~1.86 $ (≈8131.92 $)
+Hacim 4,2x · VWAP üstü · EMA 9 > 21 · 15 dk %1.37
+Hedef (gösterim) 1.9 (%+2) · Stop 1.81 (%-2.95) · takip eden stop
+2026-12-01 11:54:24 🎯 BKKT: tepe 2.49 · stop 2.41 (girişe göre %-3.21)
+2026-12-01 11:54:24 🎯 CONL: tepe 1.86 · stop 1.8 (girişe göre %-3.23)
+2026-12-01 11:54:24 ⏳ LAES: maliyetin altına düştü (2.25), maliyet fiyatına (2.26) limit satış bekliyor
+2026-12-01 11:54:25 🎯 NNBR: tepe 3.33 · stop 3.23 (girişe göre %-3.00)
+2026-12-01 11:54:25 🔻 TSLG: fiyat stopun altında (5.98 ≤ 5.99) — piyasadan satıldı.
+2026-12-01 11:54:25 📡 Finnhub: bağlı, 50 hisse, 11045 işlem alındı
+2026-12-01 11:54:29 💰 SATILDI: GLAS 3900 adet @ 2.09 $ (%+0,02)
+Giriş: 2.09 $
+📈 Alımdan bu yana en yüksek: 2.10 $ (%+0,24)
+2026-12-01 11:54:30 🔻 SATILDI: TSLG 1361 adet @ 5.98 $ (%+0,00)
+Giriş: 5.98 $
+📈 Alımdan bu yana en yüksek: 5.98 $ (%+0,00)
+2026-12-01 11:54:31 📂 BKKT: 3272 adet, giriş 2.49, şimdi 2.49, %+0.00
+2026-12-01 11:54:31 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.22
+2026-12-01 11:54:31 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.25, %-1.29
+2026-12-01 11:54:31 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.85, %-0.27
+2026-12-01 11:54:31 📂 IONL: 1583 adet, giriş 4.98, şimdi 4.97, %-0.10
+2026-12-01 11:54:31 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.25, %-0.01
+2026-12-01 11:54:31 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.33, %+0.00
+2026-12-01 11:54:31 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.55, %-1.54
+2026-12-01 11:54:50 🔒 BKKT: stop kâra geçti (2.49, girişe göre %+0.05)
+2026-12-01 11:54:50 🎯 BKKT: tepe 2.5 · stop 2.5 (girişe göre %+0.40)
+2026-12-01 11:54:50 🔒 IONL: stop kâra geçti (4.98, girişe göre %+0.05)
+2026-12-01 11:54:50 🎯 IONL: tepe 4.99 · stop 4.99 (girişe göre %+0.20)
+2026-12-01 11:54:51 📂 BKKT: 3272 adet, giriş 2.49, şimdi 2.50, %+0.40
+2026-12-01 11:54:51 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.45, %-1.33
+2026-12-01 11:54:51 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.25, %-1.23
+2026-12-01 11:54:51 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.85, %-0.27
+2026-12-01 11:54:51 📂 IONL: 1583 adet, giriş 4.98, şimdi 4.99, %+0.20
+2026-12-01 11:54:51 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.24, %-0.44
+2026-12-01 11:54:51 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.33, %+0.00
+2026-12-01 11:54:51 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-1.74
+2026-12-01 11:55:09 💰 SATILDI: IONL 1583 adet @ 4.99 $ (%+0,20)
+Giriş: 4.98 $
+📈 Alımdan bu yana en yüksek: 4.98 $ (%+0,00)
+2026-12-01 11:55:10 🔻 BKKT: fiyat stopun altında (2.5 ≤ 2.5) — piyasadan satıldı.
+2026-12-01 11:55:11 📂 BKKT: 3272 adet, giriş 2.49, şimdi 2.50, %+0.40
+2026-12-01 11:55:11 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.00
+2026-12-01 11:55:11 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.28, %-0.89
+2026-12-01 11:55:11 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.85, %-0.27
+2026-12-01 11:55:11 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.25, %-0.22
+2026-12-01 11:55:11 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.33, %-0.15
+2026-12-01 11:55:11 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-1.74
+2026-12-01 11:55:29 🔻 SATILDI: BKKT 3272 adet @ 2.49 $ (%+0,00)
+Giriş: 2.49 $
+2026-12-01 11:55:30 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.11
+2026-12-01 11:55:30 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.27, %-0.95
+2026-12-01 11:55:30 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.86, %-0.01
+2026-12-01 11:55:30 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.25, %-0.22
+2026-12-01 11:55:30 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.33, %-0.15
+2026-12-01 11:55:30 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-1.74
+2026-12-01 11:55:50 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.00
+2026-12-01 11:55:50 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.27, %-0.95
+2026-12-01 11:55:50 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.86, %-0.11
+2026-12-01 11:55:50 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.25, %+0.00
+2026-12-01 11:55:50 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.31, %-0.45
+2026-12-01 11:55:50 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-1.74
+2026-12-01 11:56:09 🤖 BOT ÇALIŞTI  2026-12-01 11:56 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 11:56:09 💼 Hesap: 81,081 $   Bugün: %-3.05   Gün içi işlem: sınırsız
+2026-12-01 11:56:10 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.00
+2026-12-01 11:56:10 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.25, %-1.16
+2026-12-01 11:56:10 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.85, %-0.27
+2026-12-01 11:56:10 📂 LAES: 3582 adet, giriş 2.25, şimdi 2.25, %-0.22
+2026-12-01 11:56:10 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.31, %-0.45
+2026-12-01 11:56:10 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-1.74
+2026-12-01 11:56:13 🌎 Tüm piyasa: 12692 hisse tarandı, 93 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 11:56:17 🔍 Tarama: 92 hisse, 16 AL sinyali, 40 izlemede.
+2026-12-01 11:56:21 ✅ ALINDI: DJT 1678 adet ~4.82 $ (≈8087.96 $)
+Hacim 26,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.9
+Hedef (gösterim) 4.92 (%+2) · Stop 4.68 (%-2.95) · takip eden stop
+2026-12-01 11:56:23 ✅ ALINDI: SMCX 1838 adet ~4.4 $ (≈8087.20 $)
+Hacim 6,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.32
+Hedef (gösterim) 4.49 (%+2) · Stop 4.27 (%-2.95) · takip eden stop
+2026-12-01 11:56:28 ✅ ALINDI: KEEL 4606 adet ~1.77 $ (≈8152.62 $)
+Hacim 9,7x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.33
+Hedef (gösterim) 1.81 (%+2) · Stop 1.72 (%-2.95) · takip eden stop
+2026-12-01 11:56:30 ✅ ALINDI: GLAS 3795 adet ~2.12 $ (≈8045.40 $)
+Hacim 8,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %4.99
+Hedef (gösterim) 2.16 (%+2) · Stop 2.06 (%-2.95) · takip eden stop
+2026-12-01 11:56:30 🎯 DJT: tepe 4.82 · stop 4.67 (girişe göre %-3.11)
+2026-12-01 11:56:31 🎯 GLAS: tepe 2.12 · stop 2.05 (girişe göre %-3.30)
+2026-12-01 11:56:31 🎯 KEEL: tepe 1.77 · stop 1.71 (girişe göre %-3.39)
+2026-12-01 11:56:31 🔻 LAES: fiyat stopun altında (2.26 ≤ 2.26) — piyasadan satıldı.
+2026-12-01 11:56:31 🔒 SMCX: stop kâra geçti (4.4, girişe göre %+0.05)
+2026-12-01 11:56:31 🎯 SMCX: tepe 4.41 · stop 4.41 (girişe göre %+0.23)
+2026-12-01 11:56:31 📡 Finnhub: bağlı, 50 hisse, 11186 işlem alındı
+2026-12-01 11:56:37 🔻 SMCX: fiyat stopun altında (4.41 ≤ 4.41) — piyasadan satıldı.
+2026-12-01 11:56:37 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.00
+2026-12-01 11:56:37 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.33, %-0.20
+2026-12-01 11:56:37 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.85, %-0.43
+2026-12-01 11:56:37 📂 DJT: 1678 adet, giriş 4.82, şimdi 4.82, %-0.06
+2026-12-01 11:56:37 📂 GLAS: 3795 adet, giriş 2.12, şimdi 2.11, %-0.36
+2026-12-01 11:56:37 📂 KEEL: 4606 adet, giriş 1.77, şimdi 1.77, %+0.00
+2026-12-01 11:56:37 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.33, %-0.15
+2026-12-01 11:56:37 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-1.74
+2026-12-01 11:56:37 📂 SMCX: 1838 adet, giriş 4.40, şimdi 4.41, %+0.11
+2026-12-01 11:56:55 💰 SATILDI: LAES 3582 adet @ 2.25 $ (%+0,15)
+Giriş: 2.25 $
+📈 Alımdan bu yana en yüksek: 2.25 $ (%+0,22)
+2026-12-01 11:56:56 🔻 SATILDI: SMCX 1838 adet @ 4.40 $ (%+0,00)
+Giriş: 4.40 $
+2026-12-01 11:56:56 🔒 KEEL: stop kâra geçti (1.77, girişe göre %+0.05)
+2026-12-01 11:56:56 🎯 KEEL: tepe 1.78 · stop 1.78 (girişe göre %+0.56)
+2026-12-01 11:56:57 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.47, %-0.79
+2026-12-01 11:56:57 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.32, %-0.27
+2026-12-01 11:56:57 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.85, %-0.47
+2026-12-01 11:56:57 📂 DJT: 1678 adet, giriş 4.82, şimdi 4.82, %-0.10
+2026-12-01 11:56:57 📂 GLAS: 3795 adet, giriş 2.12, şimdi 2.10, %-0.71
+2026-12-01 11:56:57 📂 KEEL: 4606 adet, giriş 1.77, şimdi 1.77, %+0.28
+2026-12-01 11:56:57 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.33, %-0.15
+2026-12-01 11:56:57 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-1.89
+2026-12-01 11:57:16 🔻 KEEL: fiyat stopun altında (1.78 ≤ 1.78) — piyasadan satıldı.
+2026-12-01 11:57:17 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.47, %-0.78
+2026-12-01 11:57:17 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.32, %-0.27
+2026-12-01 11:57:17 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.86, %-0.07
+2026-12-01 11:57:17 📂 DJT: 1678 adet, giriş 4.82, şimdi 4.81, %-0.21
+2026-12-01 11:57:17 📂 GLAS: 3795 adet, giriş 2.12, şimdi 2.12, %+0.05
+2026-12-01 11:57:17 📂 KEEL: 4606 adet, giriş 1.77, şimdi 1.78, %+0.56
+2026-12-01 11:57:17 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.33, %-0.15
+2026-12-01 11:57:17 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-1.93
+2026-12-01 11:57:36 🔻 SATILDI: KEEL 4606 adet @ 1.77 $ (%+0,00)
+Giriş: 1.77 $
+2026-12-01 11:57:36 🔒 GLAS: stop kâra geçti (2.12, girişe göre %+0.05)
+2026-12-01 11:57:36 🎯 GLAS: tepe 2.13 · stop 2.13 (girişe göre %+0.47)
+2026-12-01 11:57:37 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.47, %-0.78
+2026-12-01 11:57:37 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.32, %-0.27
+2026-12-01 11:57:37 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.85, %-0.27
+2026-12-01 11:57:37 📂 DJT: 1678 adet, giriş 4.82, şimdi 4.82, %-0.10
+2026-12-01 11:57:37 📂 GLAS: 3795 adet, giriş 2.12, şimdi 2.14, %+0.94
+2026-12-01 11:57:37 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.33, %-0.15
+2026-12-01 11:57:37 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-1.93
+2026-12-01 11:57:56 🔒 NNBR: stop kâra geçti (3.33, girişe göre %+0.05)
+2026-12-01 11:57:56 🎯 NNBR: tepe 3.34 · stop 3.34 (girişe göre %+0.30)
+2026-12-01 11:57:57 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.47, %-0.78
+2026-12-01 11:57:57 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.32, %-0.27
+2026-12-01 11:57:57 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.86, %+0.00
+2026-12-01 11:57:57 📂 DJT: 1678 adet, giriş 4.82, şimdi 4.81, %-0.21
+2026-12-01 11:57:57 📂 GLAS: 3795 adet, giriş 2.12, şimdi 2.14, %+0.94
+2026-12-01 11:57:57 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.34, %+0.30
+2026-12-01 11:57:57 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-2.12
+2026-12-01 11:58:15 🤖 BOT ÇALIŞTI  2026-12-01 11:58 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 11:58:15 💼 Hesap: 81,271 $   Bugün: %-2.83   Gün içi işlem: sınırsız
+2026-12-01 11:58:16 💰 SATILDI: GLAS 3795 adet @ 2.13 $ (%+0,47)
+Giriş: 2.12 $
+📈 Alımdan bu yana en yüksek: 2.14 $ (%+0,94)
+2026-12-01 11:58:16 🔻 NNBR: fiyat stopun altında (3.34 ≤ 3.34) — piyasadan satıldı.
+2026-12-01 11:58:17 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.47, %-0.89
+2026-12-01 11:58:17 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.31, %-0.41
+2026-12-01 11:58:17 📂 CONL: 4372 adet, giriş 1.86, şimdi 1.86, %-0.06
+2026-12-01 11:58:17 📂 DJT: 1678 adet, giriş 4.82, şimdi 4.82, %-0.10
+2026-12-01 11:58:17 📂 NNBR: 2422 adet, giriş 3.33, şimdi 3.34, %+0.30
+2026-12-01 11:58:17 📂 SANA: 3145 adet, giriş 2.59, şimdi 2.54, %-2.12
+2026-12-01 11:58:19 🌎 Tüm piyasa: 12692 hisse tarandı, 93 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 11:58:23 🔍 Tarama: 92 hisse, 16 AL sinyali, 40 izlemede.
+2026-12-01 11:58:27 ✅ ALINDI: POET 1755 adet ~4.67 $ (≈8195.85 $)
+Hacim 5,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.43
+Hedef (gösterim) 4.76 (%+2) · Stop 4.53 (%-2.95) · takip eden stop
+2026-12-01 11:58:29 ✅ ALINDI: EROC 1250 adet ~6.48 $ (≈8100.00 $)
+Hacim 4,4x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.1
+Hedef (gösterim) 6.61 (%+2) · Stop 6.29 (%-2.95) · takip eden stop
+2026-12-01 11:58:42 ✅ ALINDI: EOSE 4540 adet ~1.81 $ (≈8217.40 $)
+Hacim 4,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.87
+Hedef (gösterim) 1.85 (%+2) · Stop 1.76 (%-2.95) · takip eden stop
+2026-12-01 11:58:44 ✅ ALINDI: NB 2730 adet ~2.87 $ (≈7835.10 $)
+Hacim 5,3x · VWAP üstü · EMA 9 > 21 · 15 dk %2.14
+Hedef (gösterim) 2.93 (%+2) · Stop 2.79 (%-2.95) · takip eden stop
+2026-12-01 11:58:45 🎯 EOSE: tepe 1.81 · stop 1.75 (girişe göre %-3.31)
+2026-12-01 11:58:45 🎯 EROC: tepe 6.48 · stop 6.28 (girişe göre %-3.09)
+2026-12-01 11:58:45 🎯 NB: tepe 2.87 · stop 2.78 (girişe göre %-3.14)
+2026-12-01 11:58:45 🎯 POET: tepe 4.67 · stop 4.53 (girişe göre %-3.00)
+2026-12-01 11:58:45 📡 Finnhub: bağlı, 50 hisse, 11305 işlem alındı
