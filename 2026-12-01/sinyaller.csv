@@ -240,3 +240,19 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 10:34:03,DJT,4.75,14.2,3.15,16.01,90,"Hacim 14,2x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
 2026-12-01 10:34:03,GLAS,1.87,7.1,4.18,59.83,90,"Hacim 7,1x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
 2026-12-01 10:34:03,NRGV,3.62,3.0,1.4,9.86,78,"Hacim 3,0x · VWAP üstü · EMA 9 > 21",ALINDI 2285 adet @ 3.6
+2026-12-01 10:36:03,CBRX,3.06,4.6,2.35,53.52,100,"Hacim 4,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 2706 adet @ 3.08
+2026-12-01 10:36:03,GLAS,1.93,16.6,4.32,64.96,100,"Hacim 16,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 4290 adet @ 1.94
+2026-12-01 10:36:03,BKKT,2.52,4.2,5.01,17.52,97,"Hacim 4,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 3286 adet @ 2.52
+2026-12-01 10:36:03,NBIG,2.46,5.4,2.5,20.29,90,"Hacim 5,4x · VWAP üstü · EMA 9 > 21",ALINDI 3366 adet @ 2.48
+2026-12-01 10:36:03,BBAI,1.96,3.7,1.03,2.62,83,"Hacim 3,7x · VWAP üstü · EMA 9 > 21",ALINDI 4225 adet @ 1.97
+2026-12-01 10:36:03,NB,2.77,3.5,1.09,11.45,82,"Hacim 3,5x · VWAP üstü · EMA 9 > 21",ALINDI 2863 adet @ 2.77
+2026-12-01 10:36:03,AAOX,1.19,3.4,1.71,8.18,81,"Hacim 3,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 10:36:03,DJT,4.7,8.2,0.64,14.91,81,"Hacim 8,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 10:38:20,CBRX,3.06,4.6,2.35,53.52,100,"Hacim 4,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-01 10:38:20,GLAS,1.93,16.6,4.32,64.96,100,"Hacim 16,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-01 10:38:20,BKKT,2.52,4.2,5.01,17.52,97,"Hacim 4,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-01 10:38:20,NBIG,2.46,5.4,2.5,20.29,90,"Hacim 5,4x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 10:38:20,BBAI,1.96,3.7,1.03,2.62,83,"Hacim 3,7x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 10:38:20,NB,2.77,3.5,1.09,11.45,82,"Hacim 3,5x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:38:20,DJT,4.7,8.2,0.64,14.91,81,"Hacim 8,2x · VWAP üstü · EMA 9 > 21",ALINDI 1687 adet @ 4.69
+2026-12-01 10:38:20,AAOX,1.19,3.4,1.71,8.18,81,"Hacim 3,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu

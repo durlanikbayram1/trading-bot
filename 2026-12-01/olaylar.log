@@ -1659,3 +1659,195 @@ Hedef (gösterim) 3.67 (%+2) · Stop 3.49 (%-2.95) · takip eden stop
 2026-12-01 10:34:45 📂 LAES: 4255 adet, giriş 1.94, şimdi 1.97, %+1.50
 2026-12-01 10:34:45 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.60, %-0.14
 2026-12-01 10:34:45 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.80, %-1.02
+2026-12-01 10:35:06 🔻 LAES: fiyat stopun altında (1.96 ≤ 1.96) — piyasadan satıldı.
+2026-12-01 10:35:07 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.19, %-1.23
+2026-12-01 10:35:07 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.11
+2026-12-01 10:35:07 📂 CBRG: 8406 adet, giriş 1.01, şimdi 1.01, %+0.00
+2026-12-01 10:35:07 📂 LAES: 4255 adet, giriş 1.94, şimdi 1.96, %+0.77
+2026-12-01 10:35:07 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.60, %-0.14
+2026-12-01 10:35:07 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.79, %-1.17
+2026-12-01 10:35:24 💰 SATILDI: LAES 4255 adet @ 1.95 $ (%+0,52)
+Giriş: 1.94 $
+📈 Alımdan bu yana en yüksek: 1.97 $ (%+1,55)
+2026-12-01 10:35:24 🔒 CBRG: stop kâra geçti (1.01, girişe göre %+0.05)
+2026-12-01 10:35:24 🎯 CBRG: tepe 1.02 · stop 1.02 (girişe göre %+0.99)
+2026-12-01 10:35:24 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.19, %-1.25
+2026-12-01 10:35:24 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.11
+2026-12-01 10:35:24 📂 CBRG: 8406 adet, giriş 1.01, şimdi 1.02, %+0.70
+2026-12-01 10:35:24 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.59, %-0.28
+2026-12-01 10:35:24 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.80, %-1.02
+2026-12-01 10:35:44 🔻 CBRG: fiyat stopun altında (1.02 ≤ 1.02) — piyasadan satıldı.
+2026-12-01 10:35:44 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-1.89
+2026-12-01 10:35:44 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.22
+2026-12-01 10:35:44 📂 CBRG: 8406 adet, giriş 1.01, şimdi 1.02, %+0.55
+2026-12-01 10:35:44 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.58, %-0.42
+2026-12-01 10:35:44 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.83, %-0.60
+2026-12-01 10:36:03 🤖 BOT ÇALIŞTI  2026-12-01 10:36 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 10:36:03 💼 Hesap: 82,811 $   Bugün: %-0.99   Gün içi işlem: sınırsız
+2026-12-01 10:36:04 🔻 SATILDI: CBRG 8406 adet @ 1.01 $ (%+0,00)
+Giriş: 1.01 $
+2026-12-01 10:36:04 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-2.08
+2026-12-01 10:36:04 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.11
+2026-12-01 10:36:04 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.60, %-0.14
+2026-12-01 10:36:04 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.82, %-0.68
+2026-12-01 10:36:07 🌎 Tüm piyasa: 12692 hisse tarandı, 92 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 10:36:11 🔍 Tarama: 87 hisse, 8 AL sinyali, 45 izlemede.
+2026-12-01 10:36:13 ✅ ALINDI: CBRX 2706 adet ~3.08 $ (≈8334.48 $)
+Hacim 4,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.35
+Hedef (gösterim) 3.14 (%+2) · Stop 2.99 (%-2.95) · takip eden stop
+2026-12-01 10:36:20 ✅ ALINDI: GLAS 4290 adet ~1.94 $ (≈8322.60 $)
+Hacim 16,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %4.32
+Hedef (gösterim) 1.98 (%+2) · Stop 1.88 (%-2.95) · takip eden stop
+2026-12-01 10:36:22 ✅ ALINDI: BKKT 3286 adet ~2.52 $ (≈8280.72 $)
+Hacim 4,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %5.01
+Hedef (gösterim) 2.57 (%+2) · Stop 2.45 (%-2.95) · takip eden stop
+2026-12-01 10:36:24 ✅ ALINDI: NBIG 3366 adet ~2.48 $ (≈8347.68 $)
+Hacim 5,4x · VWAP üstü · EMA 9 > 21 · 15 dk %2.5
+Hedef (gösterim) 2.53 (%+2) · Stop 2.41 (%-2.95) · takip eden stop
+2026-12-01 10:36:30 ✅ ALINDI: BBAI 4225 adet ~1.97 $ (≈8323.25 $)
+Hacim 3,7x · VWAP üstü · EMA 9 > 21 · 15 dk %1.03
+Hedef (gösterim) 2.01 (%+2) · Stop 1.91 (%-2.95) · takip eden stop
+2026-12-01 10:36:35 ✅ ALINDI: NB 2863 adet ~2.77 $ (≈7930.51 $)
+Hacim 3,5x · VWAP üstü · EMA 9 > 21 · 15 dk %1.09
+Hedef (gösterim) 2.83 (%+2) · Stop 2.69 (%-2.95) · takip eden stop
+2026-12-01 10:36:35 🎯 BBAI: tepe 1.97 · stop 1.91 (girişe göre %-3.05)
+2026-12-01 10:36:35 🎯 BKKT: tepe 2.52 · stop 2.44 (girişe göre %-3.17)
+2026-12-01 10:36:35 🎯 CBRX: tepe 3.08 · stop 2.98 (girişe göre %-3.25)
+2026-12-01 10:36:35 🎯 GLAS: tepe 1.94 · stop 1.88 (girişe göre %-3.09)
+2026-12-01 10:36:35 🎯 NB: tepe 2.77 · stop 2.68 (girişe göre %-3.25)
+2026-12-01 10:36:36 🎯 NBIG: tepe 2.48 · stop 2.4 (girişe göre %-3.23)
+2026-12-01 10:36:36 📡 Finnhub: bağlı, 50 hisse, 5649 işlem alındı
+2026-12-01 10:36:41 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-2.00
+2026-12-01 10:36:41 📂 BBAI: 4225 adet, giriş 1.97, şimdi 1.97, %+0.00
+2026-12-01 10:36:41 📂 BKKT: 3286 adet, giriş 2.52, şimdi 2.50, %-0.79
+2026-12-01 10:36:41 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.33
+2026-12-01 10:36:41 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.04, %-1.29
+2026-12-01 10:36:41 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.92, %-0.96
+2026-12-01 10:36:41 📂 NB: 2863 adet, giriş 2.77, şimdi 2.77, %-0.04
+2026-12-01 10:36:41 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.47, %-0.40
+2026-12-01 10:36:41 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.60, %-0.14
+2026-12-01 10:36:41 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.81, %-0.81
+2026-12-01 10:37:01 🔒 NB: stop kâra geçti (2.77, girişe göre %+0.05)
+2026-12-01 10:37:01 🎯 NB: tepe 2.77 · stop 2.78 (girişe göre %+0.36)
+2026-12-01 10:37:02 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-2.08
+2026-12-01 10:37:02 📂 BBAI: 4225 adet, giriş 1.97, şimdi 1.97, %+0.00
+2026-12-01 10:37:02 📂 BKKT: 3286 adet, giriş 2.52, şimdi 2.50, %-0.79
+2026-12-01 10:37:02 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.22
+2026-12-01 10:37:02 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.03, %-1.62
+2026-12-01 10:37:02 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.93, %-0.67
+2026-12-01 10:37:02 📂 NB: 2863 adet, giriş 2.77, şimdi 2.77, %+0.18
+2026-12-01 10:37:02 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.46, %-0.63
+2026-12-01 10:37:02 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.60, %-0.14
+2026-12-01 10:37:02 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.81, %-0.81
+2026-12-01 10:37:21 🔻 NB: fiyat stopun altında (2.77 ≤ 2.78) — piyasadan satıldı.
+2026-12-01 10:37:21 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-1.67
+2026-12-01 10:37:21 📂 BBAI: 4225 adet, giriş 1.97, şimdi 1.96, %-0.51
+2026-12-01 10:37:21 📂 BKKT: 3286 adet, giriş 2.52, şimdi 2.49, %-1.01
+2026-12-01 10:37:21 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.33
+2026-12-01 10:37:21 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.04, %-1.29
+2026-12-01 10:37:21 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.93, %-0.62
+2026-12-01 10:37:21 📂 NB: 2863 adet, giriş 2.77, şimdi 2.77, %+0.18
+2026-12-01 10:37:21 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.46, %-0.60
+2026-12-01 10:37:21 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.60, %-0.14
+2026-12-01 10:37:21 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.82, %-0.68
+2026-12-01 10:37:40 🔻 SATILDI: NB 2863 adet @ 2.77 $ (%+0,00)
+Giriş: 2.77 $
+2026-12-01 10:37:41 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-1.67
+2026-12-01 10:37:41 📂 BBAI: 4225 adet, giriş 1.97, şimdi 1.96, %-0.51
+2026-12-01 10:37:41 📂 BKKT: 3286 adet, giriş 2.52, şimdi 2.49, %-1.01
+2026-12-01 10:37:41 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.33
+2026-12-01 10:37:41 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.04, %-1.46
+2026-12-01 10:37:41 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.92, %-1.03
+2026-12-01 10:37:41 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.46, %-0.60
+2026-12-01 10:37:41 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.59, %-0.28
+2026-12-01 10:37:41 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.82, %-0.70
+2026-12-01 10:38:01 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-1.67
+2026-12-01 10:38:01 📂 BBAI: 4225 adet, giriş 1.97, şimdi 1.97, %+0.00
+2026-12-01 10:38:01 📂 BKKT: 3286 adet, giriş 2.52, şimdi 2.50, %-0.60
+2026-12-01 10:38:01 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.49, %-0.44
+2026-12-01 10:38:01 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.04, %-1.30
+2026-12-01 10:38:01 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.92, %-1.03
+2026-12-01 10:38:01 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.48, %-0.20
+2026-12-01 10:38:01 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.60, %-0.14
+2026-12-01 10:38:01 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.83, %-0.60
+2026-12-01 10:38:20 🤖 BOT ÇALIŞTI  2026-12-01 10:38 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 10:38:20 💼 Hesap: 82,541 $   Bugün: %-1.31   Gün içi işlem: sınırsız
+2026-12-01 10:38:21 🔒 NBIG: stop kâra geçti (2.48, girişe göre %+0.05)
+2026-12-01 10:38:21 🎯 NBIG: tepe 2.49 · stop 2.49 (girişe göre %+0.40)
+2026-12-01 10:38:21 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-1.72
+2026-12-01 10:38:21 📂 BBAI: 4225 adet, giriş 1.97, şimdi 1.97, %-0.04
+2026-12-01 10:38:21 📂 BKKT: 3286 adet, giriş 2.52, şimdi 2.51, %-0.40
+2026-12-01 10:38:21 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.33
+2026-12-01 10:38:21 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.04, %-1.30
+2026-12-01 10:38:21 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.91, %-1.44
+2026-12-01 10:38:21 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.48, %+0.20
+2026-12-01 10:38:21 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.60, %-0.14
+2026-12-01 10:38:21 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.82, %-0.74
+2026-12-01 10:38:24 🌎 Tüm piyasa: 12692 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 10:38:28 🔍 Tarama: 85 hisse, 8 AL sinyali, 43 izlemede.
+2026-12-01 10:38:30 ✅ ALINDI: DJT 1687 adet ~4.69 $ (≈7912.03 $)
+Hacim 8,2x · VWAP üstü · EMA 9 > 21 · 15 dk %0.64
+Hedef (gösterim) 4.78 (%+2) · Stop 4.55 (%-2.95) · takip eden stop
+2026-12-01 10:38:30 🔒 BBAI: stop kâra geçti (1.97, girişe göre %+0.05)
+2026-12-01 10:38:31 🎯 BBAI: tepe 1.97 · stop 1.98 (girişe göre %+0.51)
+2026-12-01 10:38:31 🎯 DJT: tepe 4.69 · stop 4.55 (girişe göre %-2.99)
+2026-12-01 10:38:31 ⏳ NBIG: maliyetin altına düştü (2.48), maliyet fiyatına (2.49) limit satış bekliyor
+2026-12-01 10:38:32 📡 Finnhub: bağlı, 50 hisse, 5784 işlem alındı
+2026-12-01 10:38:40 🔻 BBAI: fiyat stopun altında (1.98 ≤ 1.98) — piyasadan satıldı.
+2026-12-01 10:38:41 🔒 NRGV: stop kâra geçti (3.6, girişe göre %+0.05)
+2026-12-01 10:38:41 🎯 NRGV: tepe 3.62 · stop 3.61 (girişe göre %+0.28)
+2026-12-01 10:38:42 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-1.67
+2026-12-01 10:38:42 📂 BBAI: 3158 adet, giriş 1.97, şimdi 1.98, %+0.25
+2026-12-01 10:38:42 📂 BKKT: 3286 adet, giriş 2.52, şimdi 2.51, %-0.40
+2026-12-01 10:38:42 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.11
+2026-12-01 10:38:42 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.05, %-0.97
+2026-12-01 10:38:42 📂 DJT: 1687 adet, giriş 4.69, şimdi 4.70, %+0.21
+2026-12-01 10:38:42 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.93, %-0.77
+2026-12-01 10:38:42 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.48, %+0.00
+2026-12-01 10:38:42 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.62, %+0.42
+2026-12-01 10:38:42 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.83, %-0.51
+2026-12-01 10:39:00 🔻 SATILDI: BBAI 4225 adet @ 1.97 $ (%+0,00)
+Giriş: 1.97 $
+📈 Alımdan bu yana en yüksek: 1.98 $ (%+0,25)
+2026-12-01 10:39:01 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-1.67
+2026-12-01 10:39:01 📂 BKKT: 3286 adet, giriş 2.52, şimdi 2.51, %-0.40
+2026-12-01 10:39:01 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.22
+2026-12-01 10:39:01 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.04, %-1.30
+2026-12-01 10:39:01 📂 DJT: 1687 adet, giriş 4.69, şimdi 4.68, %-0.21
+2026-12-01 10:39:01 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.94, %-0.07
+2026-12-01 10:39:01 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.48, %-0.01
+2026-12-01 10:39:01 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.63, %+0.97
+2026-12-01 10:39:01 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.83, %-0.43
+2026-12-01 10:39:20 🔒 BKKT: stop kâra geçti (2.52, girişe göre %+0.05)
+2026-12-01 10:39:21 🎯 BKKT: tepe 2.53 · stop 2.53 (girişe göre %+0.40)
+2026-12-01 10:39:21 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-1.56
+2026-12-01 10:39:21 📂 BKKT: 3286 adet, giriş 2.52, şimdi 2.53, %+0.40
+2026-12-01 10:39:21 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.11
+2026-12-01 10:39:21 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.04, %-1.30
+2026-12-01 10:39:21 📂 DJT: 1687 adet, giriş 4.69, şimdi 4.68, %-0.21
+2026-12-01 10:39:21 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.93, %-0.52
+2026-12-01 10:39:21 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.48, %-0.20
+2026-12-01 10:39:21 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.62, %+0.56
+2026-12-01 10:39:21 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.83, %-0.43
+2026-12-01 10:39:40 💰 SATILDI: BKKT 3286 adet @ 2.53 $ (%+0,40)
+Giriş: 2.52 $
+📈 Alımdan bu yana en yüksek: 2.52 $ (%+0,00)
+2026-12-01 10:39:41 🔒 GLAS: stop kâra geçti (1.96, girişe göre %+0.92)
+2026-12-01 10:39:41 🎯 GLAS: tepe 1.97 · stop 1.95 (girişe göre %+0.52)
+2026-12-01 10:39:41 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-2.08
+2026-12-01 10:39:41 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.11
+2026-12-01 10:39:41 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.03, %-1.62
+2026-12-01 10:39:41 📂 DJT: 1687 adet, giriş 4.69, şimdi 4.68, %-0.21
+2026-12-01 10:39:41 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.97, %+1.55
+2026-12-01 10:39:41 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.46, %-0.77
+2026-12-01 10:39:41 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.62, %+0.56
+2026-12-01 10:39:41 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.83, %-0.51
+2026-12-01 10:40:03 🔻 GLAS: fiyat stopun altında (1.95 ≤ 1.96) — piyasadan satıldı.
+2026-12-01 10:40:03 📂 AAOX: 7032 adet, giriş 1.20, şimdi 1.18, %-1.88
+2026-12-01 10:40:03 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.50, %-0.22
+2026-12-01 10:40:03 📂 CBRX: 2706 adet, giriş 3.08, şimdi 3.05, %-0.97
+2026-12-01 10:40:03 📂 DJT: 1687 adet, giriş 4.69, şimdi 4.67, %-0.53
+2026-12-01 10:40:03 📂 GLAS: 4290 adet, giriş 1.94, şimdi 1.95, %+0.52
+2026-12-01 10:40:03 📂 NBIG: 3366 adet, giriş 2.48, şimdi 2.47, %-0.41
+2026-12-01 10:40:03 📂 NRGV: 2285 adet, giriş 3.60, şimdi 3.62, %+0.69
+2026-12-01 10:40:03 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.84, %-0.34
