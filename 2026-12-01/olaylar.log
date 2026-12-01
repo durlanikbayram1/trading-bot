@@ -8262,3 +8262,192 @@ Hedef (gösterim) 1.96 (%+2) · Stop 1.86 (%-2.95) · takip eden stop
 2026-12-01 13:43:51 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.18, %-1.67
 2026-12-01 13:43:51 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-1.93
 2026-12-01 13:43:51 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-2.04
+2026-12-01 13:44:11 🔒 NRGV: stop kâra geçti (3.8, girişe göre %+0.05)
+2026-12-01 13:44:11 🎯 NRGV: tepe 3.81 · stop 3.81 (girişe göre %+0.26)
+2026-12-01 13:44:11 📂 CTVA: 971 adet, giriş 8.19, şimdi 8.19, %+0.00
+2026-12-01 13:44:11 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.92, %+0.00
+2026-12-01 13:44:11 📂 MVIS: 7648 adet, giriş 1.05, şimdi 1.03, %-1.91
+2026-12-01 13:44:11 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.80, %+0.00
+2026-12-01 13:44:11 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:44:11 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:44:11 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.18, %-1.67
+2026-12-01 13:44:11 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-1.93
+2026-12-01 13:44:11 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-2.04
+2026-12-01 13:44:30 🔒 CTVA: stop kâra geçti (8.19, girişe göre %+0.05)
+2026-12-01 13:44:30 🎯 CTVA: tepe 8.2 · stop 8.2 (girişe göre %+0.12)
+2026-12-01 13:44:31 ⏳ NRGV: maliyetin altına düştü (3.79), maliyet fiyatına (3.81) limit satış bekliyor
+2026-12-01 13:44:32 📂 CTVA: 971 adet, giriş 8.19, şimdi 8.20, %+0.06
+2026-12-01 13:44:32 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.92, %+0.00
+2026-12-01 13:44:32 📂 MVIS: 7648 adet, giriş 1.05, şimdi 1.02, %-2.86
+2026-12-01 13:44:32 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.26
+2026-12-01 13:44:32 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:44:32 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:44:32 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.83
+2026-12-01 13:44:32 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-1.82
+2026-12-01 13:44:32 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-2.04
+2026-12-01 13:44:50 🔻 CTVA: fiyat stopun altında (8.2 ≤ 8.2) — piyasadan satıldı.
+2026-12-01 13:44:51 📂 CTVA: 887 adet, giriş 8.19, şimdi 8.20, %+0.06
+2026-12-01 13:44:51 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.92, %-0.26
+2026-12-01 13:44:51 📂 MVIS: 7648 adet, giriş 1.05, şimdi 1.02, %-2.38
+2026-12-01 13:44:51 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.26
+2026-12-01 13:44:51 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:44:51 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:44:51 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.85
+2026-12-01 13:44:51 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-1.82
+2026-12-01 13:44:51 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-2.04
+2026-12-01 13:45:10 🤖 BOT ÇALIŞTI  2026-12-01 13:45 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 13:45:10 💼 Hesap: 79,108 $   Bugün: %-5.41   Gün içi işlem: sınırsız
+2026-12-01 13:45:10 🔻 SATILDI: CTVA 971 adet @ 8.19 $ (%+0,00)
+Giriş: 8.19 $
+📈 Alımdan bu yana en yüksek: 8.20 $ (%+0,06)
+2026-12-01 13:45:11 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.92, %+0.00
+2026-12-01 13:45:11 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.26
+2026-12-01 13:45:11 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:45:11 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:45:11 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.83
+2026-12-01 13:45:11 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-1.93
+2026-12-01 13:45:11 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-1.85
+2026-12-01 13:45:14 🌎 Tüm piyasa: 12692 hisse tarandı, 97 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 13:45:19 🔍 Tarama: 96 hisse, 6 AL sinyali, 24 izlemede.
+2026-12-01 13:45:23 ✅ ALINDI: GLAS 3424 adet ~2.32 $ (≈7943.68 $)
+Hacim 8,5x · VWAP üstü · EMA 9 > 21 · 15 dk %2.22
+Hedef (gösterim) 2.37 (%+2) · Stop 2.25 (%-2.95) · takip eden stop
+2026-12-01 13:45:25 ✅ ALINDI: LAES 3424 adet ~2.32 $ (≈7943.68 $)
+Hacim 4,5x · VWAP üstü · EMA 9 > 21 · 15 dk %1.76
+Hedef (gösterim) 2.37 (%+2) · Stop 2.25 (%-2.95) · takip eden stop
+2026-12-01 13:45:29 ✅ ALINDI: FCEL 765 adet ~9.99 $ (≈7642.35 $)
+Hacim 3,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.41
+Hedef (gösterim) 10.19 (%+2) · Stop 9.7 (%-2.95) · takip eden stop
+2026-12-01 13:45:30 🎯 FCEL: tepe 9.99 · stop 9.69 (girişe göre %-3.00)
+2026-12-01 13:45:30 🎯 GLAS: tepe 2.32 · stop 2.25 (girişe göre %-3.02)
+2026-12-01 13:45:30 🔒 LAES: stop kâra geçti (2.32, girişe göre %+0.05)
+2026-12-01 13:45:30 🎯 LAES: tepe 2.33 · stop 2.33 (girişe göre %+0.43)
+2026-12-01 13:45:31 📡 Finnhub: bağlı, 50 hisse, 15208 işlem alındı
+2026-12-01 13:45:36 🔻 LAES: fiyat stopun altında (2.33 ≤ 2.33) — piyasadan satıldı.
+2026-12-01 13:45:37 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.92, %-0.06
+2026-12-01 13:45:37 📂 FCEL: 765 adet, giriş 9.99, şimdi 9.99, %-0.04
+2026-12-01 13:45:37 📂 GLAS: 3424 adet, giriş 2.32, şimdi 2.31, %-0.22
+2026-12-01 13:45:37 📂 LAES: 3424 adet, giriş 2.32, şimdi 2.33, %+0.43
+2026-12-01 13:45:37 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.13
+2026-12-01 13:45:37 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:45:37 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:45:37 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.87
+2026-12-01 13:45:37 📂 POET: 1755 adet, giriş 4.67, şimdi 4.59, %-1.71
+2026-12-01 13:45:37 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.66, %-1.48
+2026-12-01 13:45:55 🔻 SATILDI: LAES 3424 adet @ 2.32 $ (%+0,00)
+Giriş: 2.32 $
+2026-12-01 13:45:56 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.92, %-0.26
+2026-12-01 13:45:56 📂 FCEL: 765 adet, giriş 9.99, şimdi 9.98, %-0.05
+2026-12-01 13:45:56 📂 GLAS: 3424 adet, giriş 2.32, şimdi 2.32, %-0.08
+2026-12-01 13:45:56 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.13
+2026-12-01 13:45:56 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:45:56 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:45:56 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.83
+2026-12-01 13:45:56 📂 POET: 1755 adet, giriş 4.67, şimdi 4.59, %-1.71
+2026-12-01 13:45:56 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.66, %-1.48
+2026-12-01 13:46:15 🔒 EOSE: stop kâra geçti (1.92, girişe göre %+0.05)
+2026-12-01 13:46:16 ⏳ EOSE: maliyetin altına düştü (1.92), maliyet fiyatına (1.93) limit satış bekliyor
+2026-12-01 13:46:17 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.92, %-0.26
+2026-12-01 13:46:17 📂 FCEL: 765 adet, giriş 9.99, şimdi 9.98, %-0.05
+2026-12-01 13:46:17 📂 GLAS: 3424 adet, giriş 2.32, şimdi 2.31, %-0.22
+2026-12-01 13:46:17 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.26
+2026-12-01 13:46:17 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:46:17 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:46:17 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.83
+2026-12-01 13:46:17 📂 POET: 1755 adet, giriş 4.67, şimdi 4.59, %-1.71
+2026-12-01 13:46:17 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-1.67
+2026-12-01 13:46:35 🔒 FCEL: stop kâra geçti (9.99, girişe göre %+0.05)
+2026-12-01 13:46:36 🎯 FCEL: tepe 9.99 · stop 10.0 (girişe göre %+0.10)
+2026-12-01 13:46:36 🔒 GLAS: stop kâra geçti (2.32, girişe göre %+0.05)
+2026-12-01 13:46:36 🎯 GLAS: tepe 2.33 · stop 2.33 (girişe göre %+0.43)
+2026-12-01 13:46:37 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.91, %-0.78
+2026-12-01 13:46:37 📂 FCEL: 765 adet, giriş 9.99, şimdi 10.00, %+0.09
+2026-12-01 13:46:37 📂 GLAS: 3424 adet, giriş 2.32, şimdi 2.33, %+0.43
+2026-12-01 13:46:37 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.26
+2026-12-01 13:46:37 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:46:37 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:46:37 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.84
+2026-12-01 13:46:37 📂 POET: 1755 adet, giriş 4.67, şimdi 4.59, %-1.71
+2026-12-01 13:46:37 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-1.67
+2026-12-01 13:46:56 🔻 FCEL: fiyat stopun altında (9.99 ≤ 10.0) — piyasadan satıldı.
+2026-12-01 13:46:56 🔻 GLAS: fiyat stopun altında (2.33 ≤ 2.33) — piyasadan satıldı.
+2026-12-01 13:46:57 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.90, %-1.04
+2026-12-01 13:46:57 📂 FCEL: 765 adet, giriş 9.99, şimdi 9.99, %+0.05
+2026-12-01 13:46:57 📂 GLAS: 3424 adet, giriş 2.32, şimdi 2.33, %+0.22
+2026-12-01 13:46:57 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.78, %-0.53
+2026-12-01 13:46:57 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-0.91
+2026-12-01 13:46:57 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:46:57 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.86
+2026-12-01 13:46:57 📂 POET: 1755 adet, giriş 4.67, şimdi 4.59, %-1.71
+2026-12-01 13:46:57 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-1.67
+2026-12-01 13:47:15 🤖 BOT ÇALIŞTI  2026-12-01 13:47 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 13:47:15 💼 Hesap: 79,012 $   Bugün: %-5.53   Gün içi işlem: sınırsız
+2026-12-01 13:47:15 🔻 SATILDI: FCEL 765 adet @ 9.99 $ (%+0,00)
+Giriş: 9.99 $
+📈 Alımdan bu yana en yüksek: 10.00 $ (%+0,10)
+2026-12-01 13:47:15 🔻 SATILDI: GLAS 3424 adet @ 2.32 $ (%+0,00)
+Giriş: 2.32 $
+📈 Alımdan bu yana en yüksek: 2.32 $ (%+0,00)
+2026-12-01 13:47:16 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.90, %-1.04
+2026-12-01 13:47:16 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.40
+2026-12-01 13:47:16 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:47:16 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:47:16 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.88
+2026-12-01 13:47:16 📂 POET: 1755 adet, giriş 4.67, şimdi 4.59, %-1.71
+2026-12-01 13:47:16 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.66, %-1.48
+2026-12-01 13:47:19 🌎 Tüm piyasa: 12692 hisse tarandı, 96 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 13:47:23 🔍 Tarama: 95 hisse, 6 AL sinyali, 24 izlemede.
+2026-12-01 13:47:25 ✅ ALINDI: SMR 1995 adet ~3.96 $ (≈7900.20 $)
+Hacim 7,7x · VWAP üstü · EMA 9 > 21 · 15 dk %0.76
+Hedef (gösterim) 4.04 (%+2) · Stop 3.84 (%-2.95) · takip eden stop
+2026-12-01 13:47:30 ✅ ALINDI: IREX 5525 adet ~1.44 $ (≈7956.00 $)
+Hacim 8,3x · VWAP üstü · EMA 9 > 21 · 15 dk %0.7
+Hedef (gösterim) 1.47 (%+2) · Stop 1.4 (%-2.95) · takip eden stop
+2026-12-01 13:47:30 🎯 IREX: tepe 1.44 · stop 1.39 (girişe göre %-3.47)
+2026-12-01 13:47:31 🎯 SMR: tepe 3.96 · stop 3.84 (girişe göre %-3.03)
+2026-12-01 13:47:31 📡 Finnhub: bağlı, 50 hisse, 15276 işlem alındı
+2026-12-01 13:47:36 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.90, %-1.04
+2026-12-01 13:47:36 📂 IREX: 5525 adet, giriş 1.44, şimdi 1.43, %-0.42
+2026-12-01 13:47:36 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.78, %-0.42
+2026-12-01 13:47:36 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:47:36 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:47:36 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.83
+2026-12-01 13:47:36 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-1.84
+2026-12-01 13:47:36 📂 SMR: 1995 adet, giriş 3.96, şimdi 3.96, %-0.13
+2026-12-01 13:47:36 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-1.67
+2026-12-01 13:47:57 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.90, %-1.04
+2026-12-01 13:47:57 📂 IREX: 5525 adet, giriş 1.44, şimdi 1.44, %-0.01
+2026-12-01 13:47:57 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.40
+2026-12-01 13:47:57 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:47:57 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:47:57 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.90
+2026-12-01 13:47:57 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-1.82
+2026-12-01 13:47:57 📂 SMR: 1995 adet, giriş 3.96, şimdi 3.96, %-0.13
+2026-12-01 13:47:57 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-1.67
+2026-12-01 13:48:17 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.89, %-1.56
+2026-12-01 13:48:17 📂 IREX: 5525 adet, giriş 1.44, şimdi 1.44, %-0.01
+2026-12-01 13:48:17 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.40
+2026-12-01 13:48:17 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:48:17 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.71
+2026-12-01 13:48:17 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.83
+2026-12-01 13:48:17 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-1.82
+2026-12-01 13:48:17 📂 SMR: 1995 adet, giriş 3.96, şimdi 3.96, %-0.13
+2026-12-01 13:48:17 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-1.67
+2026-12-01 13:48:36 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.90, %-1.30
+2026-12-01 13:48:36 📂 IREX: 5525 adet, giriş 1.44, şimdi 1.44, %-0.01
+2026-12-01 13:48:36 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.79, %-0.40
+2026-12-01 13:48:36 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:48:36 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.73
+2026-12-01 13:48:36 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.83
+2026-12-01 13:48:36 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-2.03
+2026-12-01 13:48:36 📂 SMR: 1995 adet, giriş 3.96, şimdi 3.95, %-0.25
+2026-12-01 13:48:36 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-1.67
+2026-12-01 13:48:56 📂 EOSE: 4197 adet, giriş 1.92, şimdi 1.88, %-2.08
+2026-12-01 13:48:56 📂 IREX: 5525 adet, giriş 1.44, şimdi 1.44, %-0.35
+2026-12-01 13:48:56 📂 NRGV: 2031 adet, giriş 3.80, şimdi 3.78, %-0.53
+2026-12-01 13:48:56 📂 PALI: 6506 adet, giriş 1.21, şimdi 1.20, %-1.24
+2026-12-01 13:48:56 📂 PLTD: 1665 adet, giriş 4.78, şimdi 4.75, %-0.73
+2026-12-01 13:48:56 📂 PLUG: 6735 adet, giriş 1.20, şimdi 1.19, %-0.83
+2026-12-01 13:48:56 📂 POET: 1755 adet, giriş 4.67, şimdi 4.58, %-2.03
+2026-12-01 13:48:56 📂 SMR: 1995 adet, giriş 3.96, şimdi 3.95, %-0.25
+2026-12-01 13:48:56 📂 UAMY: 2999 adet, giriş 2.70, şimdi 2.65, %-1.67
