@@ -673,3 +673,7 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 12:24:44,PLUG,1.19,7.6,0.85,8.68,86,"Hacim 7,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-01 12:24:44,NIO,2.63,3.5,0.76,-8.98,46,"Hacim 3,5x",pozisyon yeri dolu
 2026-12-01 12:24:44,LABD,5.75,3.0,0.61,-1.46,38,"Hacim 3,0x",pozisyon yeri dolu
+2026-12-01 12:26:44,PLUG,1.2,4.9,1.7,9.13,100,"Hacim 4,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 6735 adet @ 1.2
+2026-12-01 12:26:44,AEHG,1.6,4.1,1.26,27.89,86,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",ALINDI 5051 adet @ 1.63
+2026-12-01 12:28:46,PLUG,1.2,4.9,1.7,9.13,100,"Hacim 4,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-01 12:28:46,AEHG,1.6,4.1,1.26,27.89,86,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
