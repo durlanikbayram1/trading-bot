@@ -912,3 +912,9 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 15:07:03,DJT,4.84,3.2,1.04,18.34,79,"Hacim 3,2x · VWAP üstü · EMA 9 > 21",ALINDI 1496 adet @ 4.85
 2026-12-01 15:07:03,RXRX,3.4,5.4,0.59,11.49,79,"Hacim 5,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-01 15:07:03,SANA,2.52,26.1,0.8,15.9,70,"Hacim 26,1x · VWAP üstü",pozisyon yeri dolu
+2026-12-01 15:09:03,GLAS,2.35,7.8,1.52,100.43,90,"Hacim 7,8x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 15:09:03,DJT,4.84,3.2,1.04,18.34,79,"Hacim 3,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 15:09:03,RXRX,3.4,5.4,0.59,11.49,79,"Hacim 5,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 15:09:03,SANA,2.52,26.1,0.8,15.9,70,"Hacim 26,1x · VWAP üstü",pozisyon yeri dolu
+2026-12-01 15:11:02,SANA,2.52,4.9,1.0,16.13,75,"Hacim 4,9x · VWAP üstü",ALINDI 3084 adet @ 2.54
+2026-12-01 15:13:02,SANA,2.52,4.9,1.0,16.13,75,"Hacim 4,9x · VWAP üstü",zaten elde / emri var
