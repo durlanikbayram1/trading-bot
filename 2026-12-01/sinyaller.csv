@@ -739,3 +739,9 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 13:21:01,SNXX,2.16,4.9,3.35,1.89,90,"Hacim 4,9x · VWAP üstü · EMA 9 > 21",ALINDI 3690 adet @ 2.16
 2026-12-01 13:21:01,FCEL,9.78,4.5,0.57,17.13,89,"Hacim 4,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 814 adet @ 9.77
 2026-12-01 13:21:01,MVIS,1.04,3.1,0.97,14.59,78,"Hacim 3,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 13:23:01,SNXX,2.16,4.9,3.35,1.89,90,"Hacim 4,9x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 13:23:01,FCEL,9.78,4.5,0.57,17.13,89,"Hacim 4,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-01 13:23:01,MVIS,1.04,3.1,0.97,14.59,78,"Hacim 3,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 13:25:01,PALI,1.2,6.6,0.84,20.67,86,"Hacim 6,6x · VWAP üstü · EMA 9 > 21",ALINDI 6518 adet @ 1.2
+2026-12-01 13:25:01,IPSC,1.96,4.1,2.89,15.29,86,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 13:27:01,PALI,1.2,6.6,0.84,20.67,86,"Hacim 6,6x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
