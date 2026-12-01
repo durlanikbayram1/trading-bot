@@ -1312,3 +1312,181 @@ Giriş: 1.68 $
 2026-12-01 10:24:20 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.83, %-0.17
 2026-12-01 10:24:20 📂 HTZ: 6717 adet, giriş 1.26, şimdi 1.28, %+1.28
 2026-12-01 10:24:20 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.70, %-0.58
+2026-12-01 10:24:40 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.82, %-0.34
+2026-12-01 10:24:40 📂 HTZ: 6717 adet, giriş 1.26, şimdi 1.28, %+1.29
+2026-12-01 10:24:40 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.71, %-0.21
+2026-12-01 10:25:00 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.80, %-0.60
+2026-12-01 10:25:00 📂 HTZ: 6717 adet, giriş 1.26, şimdi 1.28, %+1.28
+2026-12-01 10:25:00 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.71, %-0.10
+2026-12-01 10:25:19 🤖 BOT ÇALIŞTI  2026-12-01 10:25 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 10:25:19 💼 Hesap: 82,773 $   Bugün: %-1.03   Gün içi işlem: sınırsız
+2026-12-01 10:25:20 🔻 HTZ: fiyat stopun altında (1.28 ≤ 1.28) — piyasadan satıldı.
+2026-12-01 10:25:20 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.81, %-0.51
+2026-12-01 10:25:20 📂 HTZ: 6717 adet, giriş 1.26, şimdi 1.28, %+1.39
+2026-12-01 10:25:20 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.71, %+0.00
+2026-12-01 10:25:23 🌎 Tüm piyasa: 12692 hisse tarandı, 90 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 10:25:26 🔍 Tarama: 86 hisse, 13 AL sinyali, 15 izlemede.
+2026-12-01 10:25:29 ✅ ALINDI: BULL 1851 adet ~4.48 $ (≈8292.48 $)
+Hacim 10,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.41
+Hedef (gösterim) 4.57 (%+2) · Stop 4.35 (%-2.95) · takip eden stop
+2026-12-01 10:25:31 ✅ ALINDI: DJT 1742 adet ~4.76 $ (≈8291.92 $)
+Hacim 6,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %4.51
+Hedef (gösterim) 4.86 (%+2) · Stop 4.62 (%-2.95) · takip eden stop
+2026-12-01 10:25:33 ✅ ALINDI: RLMD 2500 adet ~3.31 $ (≈8275.00 $)
+Hacim 5,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.54
+Hedef (gösterim) 3.38 (%+2) · Stop 3.21 (%-2.95) · takip eden stop
+2026-12-01 10:25:37 ✅ ALINDI: SNAP 1429 adet ~5.79 $ (≈8273.91 $)
+Hacim 4,4x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %0.96
+Hedef (gösterim) 5.91 (%+2) · Stop 5.62 (%-2.95) · takip eden stop
+2026-12-01 10:25:40 ✅ ALINDI: LAES 4333 adet ~1.89 $ (≈8189.37 $)
+Hacim 3,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %4.09
+Hedef (gösterim) 1.93 (%+2) · Stop 1.83 (%-2.95) · takip eden stop
+2026-12-01 10:25:42 ✅ ALINDI: GLAS 4450 adet ~1.88 $ (≈8366.00 $)
+Hacim 10,9x · VWAP üstü · EMA 9 > 21 · 15 dk %3.9
+Hedef (gösterim) 1.92 (%+2) · Stop 1.82 (%-2.95) · takip eden stop
+2026-12-01 10:25:44 ✅ ALINDI: PLUG 6899 adet ~1.15 $ (≈7933.85 $)
+Hacim 5,9x · VWAP üstü · EMA 9 > 21 · 15 dk %1.78
+Hedef (gösterim) 1.17 (%+2) · Stop 1.12 (%-2.95) · takip eden stop
+2026-12-01 10:25:44 🎯 BULL: tepe 4.48 · stop 4.34 (girişe göre %-3.13)
+2026-12-01 10:25:44 🎯 DJT: tepe 4.76 · stop 4.61 (girişe göre %-3.15)
+2026-12-01 10:25:44 🔒 GLAS: stop kâra geçti (1.88, girişe göre %+0.05)
+2026-12-01 10:25:44 🎯 GLAS: tepe 1.88 · stop 1.89 (girişe göre %+0.53)
+2026-12-01 10:25:45 🔒 LAES: stop kâra geçti (1.89, girişe göre %+0.05)
+2026-12-01 10:25:45 🎯 LAES: tepe 1.9 · stop 1.9 (girişe göre %+0.53)
+2026-12-01 10:25:45 🎯 PLUG: tepe 1.15 · stop 1.11 (girişe göre %-3.48)
+2026-12-01 10:25:45 🎯 RLMD: tepe 3.31 · stop 3.21 (girişe göre %-3.02)
+2026-12-01 10:25:45 🎯 SNAP: tepe 5.79 · stop 5.61 (girişe göre %-3.11)
+2026-12-01 10:25:45 📡 Finnhub: bağlı, 50 hisse, 4842 işlem alındı
+2026-12-01 10:25:49 💰 SATILDI: HTZ 6717 adet @ 1.28 $ (%+1,28)
+Giriş: 1.26 $
+📈 Alımdan bu yana en yüksek: 1.29 $ (%+2,08)
+2026-12-01 10:25:50 🔻 GLAS: fiyat stopun altında (1.89 ≤ 1.89) — piyasadan satıldı.
+2026-12-01 10:25:50 🔻 LAES: fiyat stopun altında (1.9 ≤ 1.9) — piyasadan satıldı.
+2026-12-01 10:25:51 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.82, %-0.35
+2026-12-01 10:25:51 📂 BULL: 1851 adet, giriş 4.48, şimdi 4.47, %-0.11
+2026-12-01 10:25:51 📂 DJT: 1742 adet, giriş 4.76, şimdi 4.75, %-0.32
+2026-12-01 10:25:51 📂 GLAS: 4450 adet, giriş 1.88, şimdi 1.89, %+0.53
+2026-12-01 10:25:51 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.72, %+0.29
+2026-12-01 10:25:51 📂 LAES: 4333 adet, giriş 1.89, şimdi 1.89, %+0.00
+2026-12-01 10:25:51 📂 PLUG: 6899 adet, giriş 1.15, şimdi 1.15, %+0.00
+2026-12-01 10:25:51 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.31, %+0.00
+2026-12-01 10:25:51 📂 SNAP: 1429 adet, giriş 5.79, şimdi 5.79, %-0.09
+2026-12-01 10:26:09 🔻 SATILDI: LAES 4333 adet @ 1.89 $ (%+0,00)
+Giriş: 1.89 $
+2026-12-01 10:26:09 🔻 SATILDI: GLAS 4450 adet @ 1.88 $ (%+0,00)
+Giriş: 1.88 $
+2026-12-01 10:26:10 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.80, %-0.69
+2026-12-01 10:26:10 📂 BULL: 1851 adet, giriş 4.48, şimdi 4.48, %+0.00
+2026-12-01 10:26:10 📂 DJT: 1742 adet, giriş 4.76, şimdi 4.75, %-0.32
+2026-12-01 10:26:10 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.71, %+0.00
+2026-12-01 10:26:10 📂 PLUG: 6899 adet, giriş 1.15, şimdi 1.15, %+0.00
+2026-12-01 10:26:10 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.31, %+0.00
+2026-12-01 10:26:10 📂 SNAP: 1429 adet, giriş 5.79, şimdi 5.78, %-0.16
+2026-12-01 10:26:30 🔻 KEEL: fiyat stopun altında (1.71 ≤ 1.72) — piyasadan satıldı.
+2026-12-01 10:26:30 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.81, %-0.51
+2026-12-01 10:26:30 📂 BULL: 1851 adet, giriş 4.48, şimdi 4.47, %-0.22
+2026-12-01 10:26:30 📂 DJT: 1742 adet, giriş 4.76, şimdi 4.75, %-0.32
+2026-12-01 10:26:30 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.71, %+0.21
+2026-12-01 10:26:30 📂 PLUG: 6899 adet, giriş 1.15, şimdi 1.15, %+0.00
+2026-12-01 10:26:30 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.31, %+0.00
+2026-12-01 10:26:30 📂 SNAP: 1429 adet, giriş 5.79, şimdi 5.79, %-0.00
+2026-12-01 10:26:49 🔻 SATILDI: KEEL 4813 adet @ 1.71 $ (%+0,00)
+Giriş: 1.71 $
+📈 Alımdan bu yana en yüksek: 1.72 $ (%+0,58)
+2026-12-01 10:26:49 🔒 BULL: stop kâra geçti (4.48, girişe göre %+0.05)
+2026-12-01 10:26:50 🎯 BULL: tepe 4.49 · stop 4.49 (girişe göre %+0.22)
+2026-12-01 10:26:50 🔒 DJT: stop kâra geçti (4.76, girişe göre %+0.05)
+2026-12-01 10:26:50 🎯 DJT: tepe 4.76 · stop 4.77 (girişe göre %+0.21)
+2026-12-01 10:26:50 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.82, %-0.34
+2026-12-01 10:26:50 📂 BULL: 1851 adet, giriş 4.48, şimdi 4.49, %+0.11
+2026-12-01 10:26:50 📂 DJT: 1742 adet, giriş 4.76, şimdi 4.76, %+0.10
+2026-12-01 10:26:50 📂 PLUG: 6899 adet, giriş 1.15, şimdi 1.15, %-0.43
+2026-12-01 10:26:50 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.30, %-0.30
+2026-12-01 10:26:50 📂 SNAP: 1429 adet, giriş 5.79, şimdi 5.79, %-0.09
+2026-12-01 10:27:10 🔻 BULL: fiyat stopun altında (4.49 ≤ 4.49) — piyasadan satıldı.
+2026-12-01 10:27:10 🔻 DJT: fiyat stopun altında (4.77 ≤ 4.77) — piyasadan satıldı.
+2026-12-01 10:27:10 🔒 PLUG: stop kâra geçti (1.15, girişe göre %+0.05)
+2026-12-01 10:27:10 🎯 PLUG: tepe 1.16 · stop 1.16 (girişe göre %+0.87)
+2026-12-01 10:27:10 🔒 SNAP: stop kâra geçti (5.79, girişe göre %+0.05)
+2026-12-01 10:27:11 🎯 SNAP: tepe 5.79 · stop 5.8 (girişe göre %+0.17)
+2026-12-01 10:27:11 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.83, %-0.09
+2026-12-01 10:27:11 📂 PLUG: 6899 adet, giriş 1.15, şimdi 1.16, %+0.43
+2026-12-01 10:27:11 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.31, %-0.15
+2026-12-01 10:27:11 📂 SNAP: 1429 adet, giriş 5.79, şimdi 5.79, %+0.09
+2026-12-01 10:27:29 🤖 BOT ÇALIŞTI  2026-12-01 10:27 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 10:27:29 💼 Hesap: 82,860 $   Bugün: %-0.93   Gün içi işlem: sınırsız
+2026-12-01 10:27:29 💰 SATILDI: DJT 1354 adet @ 4.77 $ (%+0,21)
+Giriş: 4.76 $
+📈 Alımdan bu yana en yüksek: 4.79 $ (%+0,63)
+2026-12-01 10:27:29 💰 SATILDI: DJT 388 adet @ 4.77 $ (%+0,21)
+Giriş: 4.76 $
+📈 Alımdan bu yana en yüksek: 4.79 $ (%+0,63)
+2026-12-01 10:27:29 🔻 SATILDI: BULL 1851 adet @ 4.48 $ (%+0,00)
+Giriş: 4.48 $
+📈 Alımdan bu yana en yüksek: 4.49 $ (%+0,11)
+2026-12-01 10:27:29 💰 SATILDI: SNAP 1429 adet @ 5.80 $ (%+0,17)
+Giriş: 5.79 $
+📈 Alımdan bu yana en yüksek: 5.79 $ (%+0,00)
+2026-12-01 10:27:30 🔻 PLUG: fiyat stopun altında (1.16 ≤ 1.16) — piyasadan satıldı.
+2026-12-01 10:27:30 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.84, %+0.00
+2026-12-01 10:27:30 📂 PLUG: 6899 adet, giriş 1.15, şimdi 1.16, %+0.43
+2026-12-01 10:27:30 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.30, %-0.30
+2026-12-01 10:27:33 🌎 Tüm piyasa: 12692 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 10:27:37 🔍 Tarama: 86 hisse, 12 AL sinyali, 16 izlemede.
+2026-12-01 10:27:41 ✅ ALINDI: HTZ 6423 adet ~1.28 $ (≈8221.44 $)
+Hacim 29,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %4.45
+Hedef (gösterim) 1.31 (%+2) · Stop 1.24 (%-2.95) · takip eden stop
+2026-12-01 10:27:49 ✅ ALINDI: CIFR 1170 adet ~7.11 $ (≈8322.16 $)
+Hacim 4,0x · VWAP üstü · EMA 9 > 21 · 15 dk %1.72
+Hedef (gösterim) 7.26 (%+2) · Stop 6.9 (%-2.95) · takip eden stop
+2026-12-01 10:27:56 ✅ ALINDI: BRUN 1759 adet ~4.76 $ (≈8372.84 $)
+Hacim 3,7x · VWAP üstü · EMA 9 > 21 · 15 dk %3.85
+Hedef (gösterim) 4.86 (%+2) · Stop 4.62 (%-2.95) · takip eden stop
+2026-12-01 10:28:00 ✅ ALINDI: TSLG 1421 adet ~5.86 $ (≈8327.06 $)
+Hacim 3,8x · VWAP üstü · EMA 9 > 21 · 15 dk %0.52
+Hedef (gösterim) 5.98 (%+2) · Stop 5.69 (%-2.95) · takip eden stop
+2026-12-01 10:28:00 🔒 ABTC: stop kâra geçti (5.84, girişe göre %+0.05)
+2026-12-01 10:28:00 🎯 ABTC: tepe 5.87 · stop 5.85 (girişe göre %+0.17)
+2026-12-01 10:28:01 🎯 BRUN: tepe 4.76 · stop 4.61 (girişe göre %-3.15)
+2026-12-01 10:28:01 🔒 CIFR: stop kâra geçti (7.12, girişe göre %+0.05)
+2026-12-01 10:28:01 🎯 CIFR: tepe 7.12 · stop 7.12 (girişe göre %+0.10)
+2026-12-01 10:28:01 🎯 HTZ: tepe 1.28 · stop 1.24 (girişe göre %-3.12)
+2026-12-01 10:28:01 🎯 TSLG: tepe 5.86 · stop 5.68 (girişe göre %-3.07)
+2026-12-01 10:28:01 📡 Finnhub: bağlı, 50 hisse, 4950 işlem alındı
+2026-12-01 10:28:05 🔻 SATILDI: PLUG 6899 adet @ 1.15 $ (%+0,00)
+Giriş: 1.15 $
+📈 Alımdan bu yana en yüksek: 1.16 $ (%+0,43)
+2026-12-01 10:28:06 ⏳ CIFR: maliyetin altına düştü (7.12), maliyet fiyatına (7.12) limit satış bekliyor
+2026-12-01 10:28:06 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.88, %+0.66
+2026-12-01 10:28:06 📂 BRUN: 1759 adet, giriş 4.76, şimdi 4.76, %+0.00
+2026-12-01 10:28:06 📂 CIFR: 1170 adet, giriş 7.11, şimdi 7.12, %+0.10
+2026-12-01 10:28:06 📂 HTZ: 6423 adet, giriş 1.28, şimdi 1.27, %-0.39
+2026-12-01 10:28:06 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.31, %-0.15
+2026-12-01 10:28:06 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.85, %-0.17
+2026-12-01 10:28:25 🔻 ABTC: fiyat stopun altında (5.85 ≤ 5.85) — piyasadan satıldı.
+2026-12-01 10:28:26 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.85, %+0.17
+2026-12-01 10:28:26 📂 BRUN: 1759 adet, giriş 4.76, şimdi 4.76, %-0.00
+2026-12-01 10:28:26 📂 CIFR: 1170 adet, giriş 7.11, şimdi 7.11, %-0.11
+2026-12-01 10:28:26 📂 HTZ: 6423 adet, giriş 1.28, şimdi 1.27, %-0.51
+2026-12-01 10:28:26 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.31, %+0.00
+2026-12-01 10:28:26 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.83, %-0.51
+2026-12-01 10:28:45 💰 SATILDI: ABTC 1403 adet @ 5.86 $ (%+0,34)
+Giriş: 5.84 $
+📈 Alımdan bu yana en yüksek: 5.84 $ (%+0,00)
+2026-12-01 10:28:46 📂 BRUN: 1759 adet, giriş 4.76, şimdi 4.76, %-0.00
+2026-12-01 10:28:46 📂 CIFR: 1170 adet, giriş 7.11, şimdi 7.09, %-0.25
+2026-12-01 10:28:46 📂 HTZ: 6423 adet, giriş 1.28, şimdi 1.27, %-0.77
+2026-12-01 10:28:46 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.31, %+0.00
+2026-12-01 10:28:46 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.82, %-0.68
+2026-12-01 10:29:06 📂 BRUN: 1759 adet, giriş 4.76, şimdi 4.76, %+0.00
+2026-12-01 10:29:06 📂 CIFR: 1170 adet, giriş 7.11, şimdi 7.09, %-0.25
+2026-12-01 10:29:06 📂 HTZ: 6423 adet, giriş 1.28, şimdi 1.28, %-0.09
+2026-12-01 10:29:06 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.31, %+0.00
+2026-12-01 10:29:06 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.82, %-0.68
+2026-12-01 10:29:26 🔒 HTZ: stop kâra geçti (1.28, girişe göre %+0.05)
+2026-12-01 10:29:26 🎯 HTZ: tepe 1.29 · stop 1.29 (girişe göre %+0.78)
+2026-12-01 10:29:26 📂 BRUN: 1759 adet, giriş 4.76, şimdi 4.76, %+0.00
+2026-12-01 10:29:26 📂 CIFR: 1170 adet, giriş 7.11, şimdi 7.10, %-0.18
+2026-12-01 10:29:26 📂 HTZ: 6423 adet, giriş 1.28, şimdi 1.29, %+0.78
+2026-12-01 10:29:26 📂 RLMD: 2500 adet, giriş 3.31, şimdi 3.31, %+0.00
+2026-12-01 10:29:26 📂 TSLG: 1421 adet, giriş 5.86, şimdi 5.81, %-0.85
