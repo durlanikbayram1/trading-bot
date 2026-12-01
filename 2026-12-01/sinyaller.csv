@@ -895,3 +895,12 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 14:57:02,EOSE,1.92,6.3,0.79,21.2,84,"Hacim 6,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-01 14:57:02,XNDU,2.58,3.4,0.58,18.62,70,"Hacim 3,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-01 14:57:02,NAK,0.566,7.4,0.84,19.56,70,"Hacim 7,4x · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:59:02,NIO,2.65,5.3,2.31,-8.29,90,"Hacim 5,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:59:02,EU,0.612,3.3,2.43,11.8,90,"Hacim 3,3x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-01 14:59:02,EOSE,1.92,6.3,0.79,21.2,84,"Hacim 6,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:59:02,XNDU,2.58,3.4,0.58,18.62,70,"Hacim 3,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:59:02,NAK,0.566,7.4,0.84,19.56,70,"Hacim 7,4x · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 15:01:02,NIO,2.65,5.0,1.73,-8.64,90,"Hacim 5,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 15:01:02,LAES,2.21,3.8,1.61,28.49,69,"Hacim 3,8x · VWAP üstü",pozisyon yeri dolu
+2026-12-01 15:03:03,NIO,2.65,5.0,1.73,-8.64,90,"Hacim 5,0x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 15:03:03,LAES,2.21,3.8,1.61,28.49,69,"Hacim 3,8x · VWAP üstü",ALINDI 3263 adet @ 2.22
