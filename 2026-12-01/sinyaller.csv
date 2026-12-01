@@ -536,3 +536,19 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 11:47:41,BBAI,2.02,4.7,1.0,6.02,89,"Hacim 4,7x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-01 11:47:41,NB,2.82,3.3,1.62,13.25,80,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-01 11:47:41,TSDD,4.84,5.6,0.62,-4.54,50,"Hacim 5,6x",pozisyon yeri dolu
+2026-12-01 11:49:41,NNBR,3.32,4.6,2.15,13.7,90,"Hacim 4,6x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 11:49:41,KEEL,1.73,11.1,2.37,13.49,90,"Hacim 11,1x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 11:49:41,GLAS,2.0,9.9,3.09,70.94,90,"Hacim 9,9x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 11:49:41,EOSE,1.76,4.5,1.73,11.39,90,"Hacim 4,5x · VWAP üstü · EMA 9 > 21",ALINDI 4589 adet @ 1.78
+2026-12-01 11:49:41,RLMD,3.44,6.7,2.23,12.05,90,"Hacim 6,7x · VWAP üstü · EMA 9 > 21",ALINDI 2340 adet @ 3.47
+2026-12-01 11:49:41,BBAI,2.02,4.7,1.0,6.02,89,"Hacim 4,7x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 11:49:41,NB,2.82,3.3,1.62,13.25,80,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 11:49:41,TSDD,4.84,5.6,0.62,-4.54,50,"Hacim 5,6x",pozisyon yeri dolu
+2026-12-01 11:51:46,GLAS,2.08,12.1,4.53,77.35,100,"Hacim 12,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 3900 adet @ 2.09
+2026-12-01 11:51:46,IONX,8.66,4.0,1.29,11.89,96,"Hacim 4,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 936 adet @ 8.72
+2026-12-01 11:51:46,IONL,4.93,3.9,1.02,12.17,95,"Hacim 3,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1583 adet @ 4.98
+2026-12-01 11:51:46,BKKT,2.48,7.5,1.64,15.89,90,"Hacim 7,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 11:51:46,CONL,1.85,4.2,1.37,16.35,87,"Hacim 4,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 11:51:46,NB,2.84,3.3,1.97,14.06,81,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 11:51:46,UAMY,2.63,3.2,1.74,12.88,79,"Hacim 3,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 11:51:46,PALI,1.16,3.1,1.32,16.63,78,"Hacim 3,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
