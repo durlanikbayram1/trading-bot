@@ -677,3 +677,27 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 12:26:44,AEHG,1.6,4.1,1.26,27.89,86,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",ALINDI 5051 adet @ 1.63
 2026-12-01 12:28:46,PLUG,1.2,4.9,1.7,9.13,100,"Hacim 4,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
 2026-12-01 12:28:46,AEHG,1.6,4.1,1.26,27.89,86,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 12:30:46,NB,2.88,6.1,1.05,15.66,100,"Hacim 6,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 2806 adet @ 2.89
+2026-12-01 12:30:46,GLAS,2.11,5.0,1.44,80.34,90,"Hacim 5,0x · VWAP üstü · EMA 9 > 21",ALINDI 3830 adet @ 2.15
+2026-12-01 12:30:46,RXRX,3.35,15.6,1.05,10.18,90,"Hacim 15,6x · VWAP üstü · EMA 9 > 21",ALINDI 2292 adet @ 3.37
+2026-12-01 12:30:46,AEHG,1.6,4.1,1.26,27.89,86,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:30:46,ABTC,6.1,5.4,0.74,50.99,83,"Hacim 5,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:30:46,KEEL,1.79,21.6,0.56,17.76,79,"Hacim 21,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:30:46,UAMY,2.69,6.2,0.56,15.45,79,"Hacim 6,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:30:46,PALI,1.16,3.0,0.87,16.63,75,"Hacim 3,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:32:52,NB,2.88,6.1,1.05,15.66,100,"Hacim 6,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-01 12:32:52,GLAS,2.11,5.0,1.44,80.34,90,"Hacim 5,0x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 12:32:52,RXRX,3.35,15.6,1.05,10.18,90,"Hacim 15,6x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 12:32:52,AEHG,1.6,4.1,1.26,27.89,86,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 12:32:52,ABTC,6.1,5.4,0.74,50.99,83,"Hacim 5,4x · VWAP üstü · EMA 9 > 21",ALINDI 1322 adet @ 6.02
+2026-12-01 12:32:52,UAMY,2.69,6.2,0.56,15.45,79,"Hacim 6,2x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 12:32:52,KEEL,1.79,21.6,0.56,17.76,79,"Hacim 21,6x · VWAP üstü · EMA 9 > 21",ALINDI 4441 adet @ 1.78
+2026-12-01 12:32:52,PALI,1.16,3.0,0.87,16.63,75,"Hacim 3,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:34:54,NB,2.88,6.1,1.05,15.66,100,"Hacim 6,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-01 12:34:54,GLAS,2.11,5.0,1.44,80.34,90,"Hacim 5,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:34:54,RXRX,3.35,15.6,1.05,10.18,90,"Hacim 15,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:34:54,AEHG,1.6,4.1,1.26,27.89,86,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:34:54,ABTC,6.1,5.4,0.74,50.99,83,"Hacim 5,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:34:54,KEEL,1.79,21.6,0.56,17.76,79,"Hacim 21,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:34:54,UAMY,2.69,6.2,0.56,15.45,79,"Hacim 6,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:34:54,PALI,1.16,3.0,0.87,16.63,75,"Hacim 3,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
