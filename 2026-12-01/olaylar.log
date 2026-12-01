@@ -3766,3 +3766,181 @@ Hedef (gösterim) 6.0 (%+2) · Stop 5.71 (%-2.95) · takip eden stop
 2026-12-01 11:32:06 🔒 TSLG: stop kâra geçti (5.98, girişe göre %+0.05)
 2026-12-01 11:32:06 🎯 TSLG: tepe 5.99 · stop 5.99 (girişe göre %+0.17)
 2026-12-01 11:32:06 📡 Finnhub: bağlı, 50 hisse, 9790 işlem alındı
+2026-12-01 11:32:13 ⏳ TSLG: maliyetin altına düştü (5.98), maliyet fiyatına (5.99) limit satış bekliyor
+2026-12-01 11:32:13 📂 BBAI: 4056 adet, giriş 2.01, şimdi 2.01, %-0.03
+2026-12-01 11:32:13 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.43, %-1.77
+2026-12-01 11:32:13 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.20, %-1.91
+2026-12-01 11:32:13 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:32:13 📂 LAES: 3568 adet, giriş 2.26, şimdi 2.27, %+0.53
+2026-12-01 11:32:13 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.25, %-0.30
+2026-12-01 11:32:13 📂 SANA: 3292 adet, giriş 2.52, şimdi 2.52, %+0.00
+2026-12-01 11:32:13 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.08
+2026-12-01 11:32:13 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.98, %+0.02
+2026-12-01 11:32:32 💰 SATILDI: LAES 3568 adet @ 2.26 $ (%+0,12)
+Giriş: 2.26 $
+2026-12-01 11:32:33 📂 BBAI: 4056 adet, giriş 2.01, şimdi 2.01, %+0.00
+2026-12-01 11:32:33 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-1.88
+2026-12-01 11:32:33 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.84
+2026-12-01 11:32:33 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:32:33 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.25, %-0.30
+2026-12-01 11:32:33 📂 SANA: 3292 adet, giriş 2.52, şimdi 2.52, %-0.20
+2026-12-01 11:32:33 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.08
+2026-12-01 11:32:33 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.97, %-0.17
+2026-12-01 11:32:52 🔒 BBAI: stop kâra geçti (2.01, girişe göre %+0.05)
+2026-12-01 11:32:52 🎯 BBAI: tepe 2.01 · stop 2.02 (girişe göre %+0.50)
+2026-12-01 11:32:53 🔒 SANA: stop kâra geçti (2.52, girişe göre %+0.05)
+2026-12-01 11:32:53 🎯 SANA: tepe 2.54 · stop 2.53 (girişe göre %+0.40)
+2026-12-01 11:32:53 📂 BBAI: 4056 adet, giriş 2.01, şimdi 2.02, %+0.25
+2026-12-01 11:32:53 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-1.88
+2026-12-01 11:32:53 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.84
+2026-12-01 11:32:53 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:32:53 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.25, %-0.30
+2026-12-01 11:32:53 📂 SANA: 3292 adet, giriş 2.52, şimdi 2.54, %+0.79
+2026-12-01 11:32:53 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.08
+2026-12-01 11:32:53 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.95, %-0.50
+2026-12-01 11:33:12 🔻 BBAI: fiyat stopun altında (2.02 ≤ 2.02) — piyasadan satıldı.
+2026-12-01 11:33:13 📂 BBAI: 4056 adet, giriş 2.01, şimdi 2.02, %+0.25
+2026-12-01 11:33:13 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.43, %-1.77
+2026-12-01 11:33:13 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.20, %-1.91
+2026-12-01 11:33:13 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:33:13 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.25, %-0.15
+2026-12-01 11:33:13 📂 SANA: 3292 adet, giriş 2.52, şimdi 2.54, %+0.99
+2026-12-01 11:33:13 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.08
+2026-12-01 11:33:13 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.94, %-0.63
+2026-12-01 11:33:31 🤖 BOT ÇALIŞTI  2026-12-01 11:33 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 11:33:31 💼 Hesap: 81,076 $   Bugün: %-3.06   Gün içi işlem: sınırsız
+2026-12-01 11:33:32 🔻 SATILDI: BBAI 4056 adet @ 2.01 $ (%+0,00)
+Giriş: 2.01 $
+📈 Alımdan bu yana en yüksek: 2.01 $ (%+0,00)
+2026-12-01 11:33:33 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.43, %-1.77
+2026-12-01 11:33:33 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.70
+2026-12-01 11:33:33 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:33:33 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.25, %-0.15
+2026-12-01 11:33:33 📂 SANA: 3292 adet, giriş 2.52, şimdi 2.54, %+0.99
+2026-12-01 11:33:33 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.87, %-0.17
+2026-12-01 11:33:33 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.93, %-0.83
+2026-12-01 11:33:35 🌎 Tüm piyasa: 12692 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 11:33:39 🔍 Tarama: 91 hisse, 6 AL sinyali, 23 izlemede.
+2026-12-01 11:33:39 📡 Finnhub: bağlı, 50 hisse, 9844 işlem alındı
+2026-12-01 11:33:53 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.43, %-1.77
+2026-12-01 11:33:53 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.77
+2026-12-01 11:33:53 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:33:53 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.25, %-0.15
+2026-12-01 11:33:53 📂 SANA: 3292 adet, giriş 2.52, şimdi 2.54, %+0.79
+2026-12-01 11:33:53 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.08
+2026-12-01 11:33:53 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.93, %-0.86
+2026-12-01 11:34:12 💰 SATILDI: SANA 3292 adet @ 2.53 $ (%+0,40)
+Giriş: 2.52 $
+📈 Alımdan bu yana en yüksek: 2.55 $ (%+1,19)
+2026-12-01 11:34:12 🔒 NNBR: stop kâra geçti (3.3, girişe göre %+1.30)
+2026-12-01 11:34:12 🎯 NNBR: tepe 3.32 · stop 3.3 (girişe göre %+1.23)
+2026-12-01 11:34:13 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-1.94
+2026-12-01 11:34:13 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.20, %-1.98
+2026-12-01 11:34:13 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:34:13 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.32, %+1.84
+2026-12-01 11:34:13 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.08
+2026-12-01 11:34:13 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.92, %-1.00
+2026-12-01 11:34:32 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-1.88
+2026-12-01 11:34:32 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.19, %-2.07
+2026-12-01 11:34:32 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:34:32 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.32, %+1.84
+2026-12-01 11:34:32 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.04
+2026-12-01 11:34:32 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.92, %-1.00
+2026-12-01 11:34:53 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.43, %-1.66
+2026-12-01 11:34:53 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.84
+2026-12-01 11:34:53 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:34:53 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.31, %+1.69
+2026-12-01 11:34:53 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %+0.00
+2026-12-01 11:34:53 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.94, %-0.68
+2026-12-01 11:35:12 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.43, %-1.66
+2026-12-01 11:35:12 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.74
+2026-12-01 11:35:12 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:35:12 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.31, %+1.69
+2026-12-01 11:35:12 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %+0.00
+2026-12-01 11:35:12 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.93, %-0.75
+2026-12-01 11:35:31    Telegram okunamadı: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-01 11:35:31 🤖 BOT ÇALIŞTI  2026-12-01 11:35 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 11:35:31 💼 Hesap: 81,192 $   Bugün: %-2.92   Gün içi işlem: sınırsız
+2026-12-01 11:35:32 🔒 SNAP: stop kâra geçti (5.88, girişe göre %+0.05)
+2026-12-01 11:35:33 🎯 SNAP: tepe 5.89 · stop 5.89 (girişe göre %+0.17)
+2026-12-01 11:35:33 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-1.88
+2026-12-01 11:35:33 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.77
+2026-12-01 11:35:33 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:35:33 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.31, %+1.69
+2026-12-01 11:35:33 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.89, %+0.26
+2026-12-01 11:35:33 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.92, %-1.09
+2026-12-01 11:35:35 🌎 Tüm piyasa: 12692 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 11:35:39 🔍 Tarama: 91 hisse, 8 AL sinyali, 30 izlemede.
+2026-12-01 11:35:44 ✅ ALINDI: SANA 3221 adet ~2.59 $ (≈8342.39 $)
+Hacim 12,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %7.22
+Hedef (gösterim) 2.64 (%+2) · Stop 2.51 (%-2.95) · takip eden stop
+2026-12-01 11:35:48 ✅ ALINDI: RLMD 2353 adet ~3.5 $ (≈8236.79 $)
+Hacim 4,4x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.6
+Hedef (gösterim) 3.57 (%+2) · Stop 3.4 (%-2.95) · takip eden stop
+2026-12-01 11:35:50 ✅ ALINDI: KEEL 4776 adet ~1.71 $ (≈8166.96 $)
+Hacim 6,5x · VWAP üstü · EMA 9 > 21 · 15 dk %1.5
+Hedef (gösterim) 1.74 (%+2) · Stop 1.66 (%-2.95) · takip eden stop
+2026-12-01 11:35:54 ✅ ALINDI: BW 1519 adet ~4.84 $ (≈7351.96 $)
+Hacim 8,9x · VWAP üstü · EMA 9 > 21 · 15 dk %1.05
+Hedef (gösterim) 4.94 (%+2) · Stop 4.7 (%-2.95) · takip eden stop
+2026-12-01 11:35:55 🎯 BW: tepe 4.84 · stop 4.69 (girişe göre %-3.10)
+2026-12-01 11:35:55 🎯 KEEL: tepe 1.71 · stop 1.65 (girişe göre %-3.51)
+2026-12-01 11:35:55 🎯 RLMD: tepe 3.5 · stop 3.39 (girişe göre %-3.16)
+2026-12-01 11:35:55 🎯 SANA: tepe 2.59 · stop 2.51 (girişe göre %-3.09)
+2026-12-01 11:35:56 📡 Finnhub: bağlı, 50 hisse, 9948 işlem alındı
+2026-12-01 11:36:01 🔒 SANA: stop kâra geçti (2.59, girişe göre %+0.05)
+2026-12-01 11:36:01 🎯 SANA: tepe 2.6 · stop 2.6 (girişe göre %+0.39)
+2026-12-01 11:36:01 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-1.88
+2026-12-01 11:36:01 📂 BW: 1519 adet, giriş 4.84, şimdi 4.83, %-0.10
+2026-12-01 11:36:01 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.70
+2026-12-01 11:36:01 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:36:01 📂 KEEL: 4776 adet, giriş 1.71, şimdi 1.71, %+0.00
+2026-12-01 11:36:01 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.31, %+1.69
+2026-12-01 11:36:01 📂 RLMD: 2353 adet, giriş 3.50, şimdi 3.50, %-0.02
+2026-12-01 11:36:01 📂 SANA: 3221 adet, giriş 2.59, şimdi 2.60, %+0.58
+2026-12-01 11:36:01 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.91, %+0.43
+2026-12-01 11:36:01 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.93, %-0.84
+2026-12-01 11:36:20 💰 SATILDI: SANA 3221 adet @ 2.60 $ (%+0,39)
+Giriş: 2.59 $
+2026-12-01 11:36:21 ⏳ SNAP: maliyetin altına düştü (5.88), maliyet fiyatına (5.89) limit satış bekliyor
+2026-12-01 11:36:21 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-2.00
+2026-12-01 11:36:21 📂 BW: 1519 adet, giriş 4.84, şimdi 4.83, %-0.31
+2026-12-01 11:36:21 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.84
+2026-12-01 11:36:21 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:36:21 📂 KEEL: 4776 adet, giriş 1.71, şimdi 1.71, %+0.00
+2026-12-01 11:36:21 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.31, %+1.69
+2026-12-01 11:36:21 📂 RLMD: 2353 adet, giriş 3.50, şimdi 3.50, %-0.16
+2026-12-01 11:36:21 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.08
+2026-12-01 11:36:21 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.93, %-0.84
+2026-12-01 11:36:41 🔒 RLMD: stop kâra geçti (3.5, girişe göre %+0.05)
+2026-12-01 11:36:41 🎯 RLMD: tepe 3.5 · stop 3.51 (girişe göre %+0.27)
+2026-12-01 11:36:41 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-2.11
+2026-12-01 11:36:41 📂 BW: 1519 adet, giriş 4.84, şimdi 4.83, %-0.31
+2026-12-01 11:36:41 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.20, %-1.91
+2026-12-01 11:36:41 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:36:41 📂 KEEL: 4776 adet, giriş 1.71, şimdi 1.71, %+0.00
+2026-12-01 11:36:41 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.31, %+1.69
+2026-12-01 11:36:41 📂 RLMD: 2353 adet, giriş 3.50, şimdi 3.50, %+0.13
+2026-12-01 11:36:41 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.02
+2026-12-01 11:36:41 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.91, %-1.17
+2026-12-01 11:37:02 🔻 RLMD: fiyat stopun altında (3.5 ≤ 3.51) — piyasadan satıldı.
+2026-12-01 11:37:03 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-2.11
+2026-12-01 11:37:03 📂 BW: 1519 adet, giriş 4.84, şimdi 4.83, %-0.31
+2026-12-01 11:37:03 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.80
+2026-12-01 11:37:03 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:37:03 📂 KEEL: 4776 adet, giriş 1.71, şimdi 1.71, %+0.00
+2026-12-01 11:37:03 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.31, %+1.38
+2026-12-01 11:37:03 📂 RLMD: 2353 adet, giriş 3.50, şimdi 3.50, %+0.13
+2026-12-01 11:37:03 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.05
+2026-12-01 11:37:03 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.91, %-1.17
+2026-12-01 11:37:20 🔻 SATILDI: RLMD 2353 adet @ 3.50 $ (%-0,02)
+Giriş: 3.50 $
+📈 Alımdan bu yana en yüksek: 3.50 $ (%-0,16)
+2026-12-01 11:37:21 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.42, %-2.11
+2026-12-01 11:37:21 📂 BW: 1519 adet, giriş 4.84, şimdi 4.82, %-0.41
+2026-12-01 11:37:21 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.21, %-1.84
+2026-12-01 11:37:21 📂 IPSC: 4240 adet, giriş 1.90, şimdi 1.90, %-0.26
+2026-12-01 11:37:21 📂 KEEL: 4776 adet, giriş 1.71, şimdi 1.71, %+0.00
+2026-12-01 11:37:21 📂 NNBR: 2531 adet, giriş 3.26, şimdi 3.31, %+1.38
+2026-12-01 11:37:21 📂 SNAP: 1382 adet, giriş 5.88, şimdi 5.88, %-0.08
+2026-12-01 11:37:21 📂 TSLG: 1361 adet, giriş 5.98, şimdi 5.91, %-1.17
