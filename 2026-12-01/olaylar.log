@@ -2858,3 +2858,199 @@ Giriş: 5.86 $
 2026-12-01 11:06:05 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.43
 2026-12-01 11:06:05 📂 NB: 2886 adet, giriş 2.86, şimdi 2.82, %-1.40
 2026-12-01 11:06:05 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:06:24 🔒 CLSK: stop kâra geçti (5.59, girişe göre %+0.05)
+2026-12-01 11:06:24 🎯 CLSK: tepe 5.59 · stop 5.6 (girişe göre %+0.18)
+2026-12-01 11:06:25 📂 ABTC: 1366 adet, giriş 5.88, şimdi 5.82, %-1.02
+2026-12-01 11:06:25 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.17, %+0.56
+2026-12-01 11:06:25 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.45, %-1.27
+2026-12-01 11:06:25 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.30, %-0.61
+2026-12-01 11:06:25 📂 CLSK: 1469 adet, giriş 5.59, şimdi 5.59, %+0.09
+2026-12-01 11:06:25 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.43
+2026-12-01 11:06:25 📂 NB: 2886 adet, giriş 2.86, şimdi 2.81, %-1.57
+2026-12-01 11:06:25 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:06:43 🤖 BOT ÇALIŞTI  2026-12-01 11:06 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 11:06:43 💼 Hesap: 81,904 $   Bugün: %-2.07   Gün içi işlem: sınırsız
+2026-12-01 11:06:43 💰 SATILDI: CLSK 1469 adet @ 5.60 $ (%+0,18)
+Giriş: 5.59 $
+📈 Alımdan bu yana en yüksek: 5.58 $ (%-0,09)
+2026-12-01 11:06:44 📂 ABTC: 1366 adet, giriş 5.88, şimdi 5.83, %-0.79
+2026-12-01 11:06:44 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.16, %+0.39
+2026-12-01 11:06:44 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.22
+2026-12-01 11:06:44 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.28, %-0.75
+2026-12-01 11:06:44 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.43
+2026-12-01 11:06:44 📂 NB: 2886 adet, giriş 2.86, şimdi 2.81, %-1.57
+2026-12-01 11:06:44 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:06:47 🌎 Tüm piyasa: 12692 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 11:06:51 🔍 Tarama: 91 hisse, 6 AL sinyali, 28 izlemede.
+2026-12-01 11:06:57 ✅ ALINDI: TSLG 1381 adet ~5.93 $ (≈8189.33 $)
+Hacim 4,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.89
+Hedef (gösterim) 6.05 (%+2) · Stop 5.75 (%-2.95) · takip eden stop
+2026-12-01 11:07:01 ✅ ALINDI: GLAS 4115 adet ~1.98 $ (≈8147.70 $)
+Hacim 3,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.32
+Hedef (gösterim) 2.02 (%+2) · Stop 1.92 (%-2.95) · takip eden stop
+2026-12-01 11:07:08 ✅ ALINDI: CLSK 1467 adet ~5.61 $ (≈8229.87 $)
+Hacim 8,8x · VWAP üstü · EMA 9 > 21 · 15 dk %1.36
+Hedef (gösterim) 5.72 (%+2) · Stop 5.44 (%-2.95) · takip eden stop
+2026-12-01 11:07:08 🔒 ABTC: stop kâra geçti (5.88, girişe göre %+0.05)
+2026-12-01 11:07:08 🎯 ABTC: tepe 5.91 · stop 5.89 (girişe göre %+0.17)
+2026-12-01 11:07:09 🎯 CLSK: tepe 5.61 · stop 5.44 (girişe göre %-3.03)
+2026-12-01 11:07:09 🎯 GLAS: tepe 1.98 · stop 1.92 (girişe göre %-3.03)
+2026-12-01 11:07:09 🎯 TSLG: tepe 5.93 · stop 5.75 (girişe göre %-3.04)
+2026-12-01 11:07:09 📡 Finnhub: bağlı, 50 hisse, 8195 işlem alındı
+2026-12-01 11:07:15 📂 ABTC: 1366 adet, giriş 5.88, şimdi 5.91, %+0.51
+2026-12-01 11:07:15 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.16, %+0.48
+2026-12-01 11:07:15 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.22
+2026-12-01 11:07:15 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.25, %-1.23
+2026-12-01 11:07:15 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.61, %-0.09
+2026-12-01 11:07:15 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.98, %-0.25
+2026-12-01 11:07:15 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.52
+2026-12-01 11:07:15 📂 NB: 2886 adet, giriş 2.86, şimdi 2.82, %-1.40
+2026-12-01 11:07:15 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:07:15 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.91, %-0.34
+2026-12-01 11:07:34 🎯 ABTC: tepe 5.97 · stop 5.94 (girişe göre %+1.02)
+2026-12-01 11:07:35 📂 ABTC: 1366 adet, giriş 5.88, şimdi 5.97, %+1.50
+2026-12-01 11:07:35 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.17, %+0.51
+2026-12-01 11:07:35 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.22
+2026-12-01 11:07:35 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.23, %-1.55
+2026-12-01 11:07:35 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.60, %-0.20
+2026-12-01 11:07:35 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.97, %-0.51
+2026-12-01 11:07:35 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.40
+2026-12-01 11:07:35 📂 NB: 2886 adet, giriş 2.86, şimdi 2.81, %-1.57
+2026-12-01 11:07:35 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:07:35 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.91, %-0.42
+2026-12-01 11:07:54 💰 SATILDI: ABTC 1366 adet @ 5.89 $ (%+0,17)
+Giriş: 5.88 $
+📈 Alımdan bu yana en yüksek: 5.88 $ (%-0,09)
+2026-12-01 11:07:55 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.18, %+0.72
+2026-12-01 11:07:55 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.45, %-1.33
+2026-12-01 11:07:55 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.22, %-1.57
+2026-12-01 11:07:55 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.61, %-0.09
+2026-12-01 11:07:55 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.96, %-0.97
+2026-12-01 11:07:55 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.40
+2026-12-01 11:07:55 📂 NB: 2886 adet, giriş 2.86, şimdi 2.81, %-1.57
+2026-12-01 11:07:55 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:07:55 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.91, %-0.34
+2026-12-01 11:08:16 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.17, %+0.58
+2026-12-01 11:08:16 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.22
+2026-12-01 11:08:16 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.23, %-1.50
+2026-12-01 11:08:16 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.59, %-0.36
+2026-12-01 11:08:16 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.96, %-1.01
+2026-12-01 11:08:16 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.40
+2026-12-01 11:08:16 📂 NB: 2886 adet, giriş 2.86, şimdi 2.82, %-1.40
+2026-12-01 11:08:16 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:08:16 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.92, %-0.12
+2026-12-01 11:08:35 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.19, %+0.97
+2026-12-01 11:08:35 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.45, %-1.33
+2026-12-01 11:08:35 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.22, %-1.57
+2026-12-01 11:08:35 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.59, %-0.36
+2026-12-01 11:08:35 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.95, %-1.44
+2026-12-01 11:08:35 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.31
+2026-12-01 11:08:35 📂 NB: 2886 adet, giriş 2.86, şimdi 2.82, %-1.40
+2026-12-01 11:08:35 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:08:35 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.92, %-0.17
+2026-12-01 11:08:54 🤖 BOT ÇALIŞTI  2026-12-01 11:08 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 11:08:54 💼 Hesap: 81,711 $   Bugün: %-2.30   Gün içi işlem: sınırsız
+2026-12-01 11:08:56 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.17, %+0.60
+2026-12-01 11:08:56 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.22
+2026-12-01 11:08:56 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.24, %-1.43
+2026-12-01 11:08:56 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.60, %-0.23
+2026-12-01 11:08:56 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.95, %-1.40
+2026-12-01 11:08:56 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.52
+2026-12-01 11:08:56 📂 NB: 2886 adet, giriş 2.86, şimdi 2.83, %-1.22
+2026-12-01 11:08:56 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.10, %-1.34
+2026-12-01 11:08:56 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.92, %-0.17
+2026-12-01 11:08:58 🌎 Tüm piyasa: 12692 hisse tarandı, 93 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 11:09:02 🔍 Tarama: 90 hisse, 6 AL sinyali, 27 izlemede.
+2026-12-01 11:09:04 ✅ ALINDI: LAES 3765 adet ~2.16 $ (≈8132.40 $)
+Hacim 7,7x · VWAP üstü · EMA 9 > 21 · 15 dk %2.84
+Hedef (gösterim) 2.2 (%+2) · Stop 2.1 (%-2.95) · takip eden stop
+2026-12-01 11:09:05 🎯 LAES: tepe 2.16 · stop 2.09 (girişe göre %-3.24)
+2026-12-01 11:09:06 📡 Finnhub: bağlı, 50 hisse, 8313 işlem alındı
+2026-12-01 11:09:16 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.18, %+0.88
+2026-12-01 11:09:16 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.22
+2026-12-01 11:09:16 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.26, %-1.09
+2026-12-01 11:09:16 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.61, %-0.09
+2026-12-01 11:09:16 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.96, %-1.26
+2026-12-01 11:09:16 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.40
+2026-12-01 11:09:16 📂 LAES: 3765 adet, giriş 2.16, şimdi 2.15, %-0.23
+2026-12-01 11:09:16 📂 NB: 2886 adet, giriş 2.86, şimdi 2.83, %-1.22
+2026-12-01 11:09:16 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.10, %-1.34
+2026-12-01 11:09:16 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.93, %+0.00
+2026-12-01 11:09:34 🔒 CLSK: stop kâra geçti (5.61, girişe göre %+0.05)
+2026-12-01 11:09:34 🎯 CLSK: tepe 5.66 · stop 5.62 (girişe göre %+0.18)
+2026-12-01 11:09:34 🔒 LAES: stop kâra geçti (2.16, girişe göre %+0.05)
+2026-12-01 11:09:34 🎯 LAES: tepe 2.17 · stop 2.17 (girişe göre %+0.46)
+2026-12-01 11:09:35 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.18, %+0.78
+2026-12-01 11:09:35 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.11
+2026-12-01 11:09:35 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.27, %-0.95
+2026-12-01 11:09:35 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.66, %+0.80
+2026-12-01 11:09:35 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.95, %-1.51
+2026-12-01 11:09:35 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.83, %-2.40
+2026-12-01 11:09:35 📂 LAES: 3765 adet, giriş 2.16, şimdi 2.17, %+0.69
+2026-12-01 11:09:35 📂 NB: 2886 adet, giriş 2.86, şimdi 2.83, %-1.22
+2026-12-01 11:09:35 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.10, %-1.79
+2026-12-01 11:09:35 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.92, %-0.16
+2026-12-01 11:09:53    Telegram okunamadı: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-01 11:09:54 💰 SATILDI: LAES 3765 adet @ 2.17 $ (%+0,46)
+Giriş: 2.16 $
+2026-12-01 11:09:54 🎯 CLSK: tepe 5.67 · stop 5.65 (girişe göre %+0.71)
+2026-12-01 11:09:55 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.18, %+0.78
+2026-12-01 11:09:55 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.46, %-1.00
+2026-12-01 11:09:55 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.26, %-1.02
+2026-12-01 11:09:55 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.67, %+1.07
+2026-12-01 11:09:55 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.98, %-0.25
+2026-12-01 11:09:55 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.84, %-1.39
+2026-12-01 11:09:55 📂 NB: 2886 adet, giriş 2.86, şimdi 2.83, %-1.22
+2026-12-01 11:09:55 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.10, %-1.34
+2026-12-01 11:09:55 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.92, %-0.20
+2026-12-01 11:10:16 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.17, %+0.59
+2026-12-01 11:10:16 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.45, %-1.33
+2026-12-01 11:10:16 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.26, %-1.02
+2026-12-01 11:10:16 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.67, %+1.07
+2026-12-01 11:10:16 📂 GLAS: 4115 adet, giriş 1.98, şimdi 1.98, %-0.25
+2026-12-01 11:10:16 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.84, %-1.39
+2026-12-01 11:10:16 📂 NB: 2886 adet, giriş 2.86, şimdi 2.83, %-1.05
+2026-12-01 11:10:16 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.10, %-1.34
+2026-12-01 11:10:16 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.92, %-0.17
+2026-12-01 11:10:34 🔒 GLAS: stop kâra geçti (1.99, girişe göre %+0.72)
+2026-12-01 11:10:34 🎯 GLAS: tepe 2.0 · stop 1.99 (girişe göre %+0.51)
+2026-12-01 11:10:35 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.16, %+0.39
+2026-12-01 11:10:35 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.45, %-1.44
+2026-12-01 11:10:35 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.26, %-1.08
+2026-12-01 11:10:35 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.67, %+0.98
+2026-12-01 11:10:35 📂 GLAS: 4115 adet, giriş 1.98, şimdi 2.00, %+0.76
+2026-12-01 11:10:35 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.84, %-1.39
+2026-12-01 11:10:35 📂 NB: 2886 adet, giriş 2.86, şimdi 2.83, %-1.05
+2026-12-01 11:10:35 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:10:35 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.92, %-0.25
+2026-12-01 11:10:53 🤖 BOT ÇALIŞTI  2026-12-01 11:10 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 11:10:53 💼 Hesap: 82,252 $   Bugün: %-1.65   Gün içi işlem: sınırsız
+2026-12-01 11:10:54 🔻 GLAS: fiyat stopun altında (1.99 ≤ 1.99) — piyasadan satıldı.
+2026-12-01 11:10:55 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.17, %+0.54
+2026-12-01 11:10:55 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.44, %-1.52
+2026-12-01 11:10:55 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.27, %-0.95
+2026-12-01 11:10:55 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.67, %+1.14
+2026-12-01 11:10:55 📂 GLAS: 3532 adet, giriş 1.98, şimdi 1.99, %+0.52
+2026-12-01 11:10:55 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.84, %-1.39
+2026-12-01 11:10:55 📂 NB: 2886 adet, giriş 2.86, şimdi 2.83, %-1.10
+2026-12-01 11:10:55 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:10:55 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.91, %-0.34
+2026-12-01 11:10:57 🌎 Tüm piyasa: 12692 hisse tarandı, 92 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 11:11:01 🔍 Tarama: 89 hisse, 10 AL sinyali, 27 izlemede.
+2026-12-01 11:11:06 ✅ ALINDI: ANVS 7030 adet ~1.16 $ (≈8154.80 $)
+Hacim 7,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %8.37
+Hedef (gösterim) 1.18 (%+2) · Stop 1.13 (%-2.95) · takip eden stop
+2026-12-01 11:11:06 🎯 ANVS: tepe 1.16 · stop 1.12 (girişe göre %-3.45)
+2026-12-01 11:11:07 📡 Finnhub: bağlı, 50 hisse, 8472 işlem alındı
+2026-12-01 11:11:13 💰 SATILDI: GLAS 4115 adet @ 1.98 $ (%+0,07)
+Giriş: 1.98 $
+📈 Alımdan bu yana en yüksek: 2.00 $ (%+1,01)
+2026-12-01 11:11:15 📂 ANVS: 7030 adet, giriş 1.16, şimdi 1.15, %-0.86
+2026-12-01 11:11:15 📂 BMNU: 1613 adet, giriş 5.14, şimdi 5.17, %+0.58
+2026-12-01 11:11:15 📂 BULL: 1856 adet, giriş 4.51, şimdi 4.44, %-1.52
+2026-12-01 11:11:15 📂 CIFR: 1125 adet, giriş 7.34, şimdi 7.28, %-0.82
+2026-12-01 11:11:15 📂 CLSK: 1467 adet, giriş 5.61, şimdi 5.68, %+1.25
+2026-12-01 11:11:15 📂 IREG: 9502 adet, giriş 0.85, şimdi 0.84, %-1.39
+2026-12-01 11:11:15 📂 NB: 2886 adet, giriş 2.86, şimdi 2.83, %-1.22
+2026-12-01 11:11:15 📂 PALI: 7372 adet, giriş 1.12, şimdi 1.11, %-0.45
+2026-12-01 11:11:15 📂 TSLG: 1381 adet, giriş 5.93, şimdi 5.91, %-0.34
