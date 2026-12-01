@@ -170,3 +170,16 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 10:19:07,NRGV,3.57,8.0,1.28,8.35,100,"Hacim 8,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
 2026-12-01 10:19:07,GLAS,1.79,41.3,2.57,53.42,90,"Hacim 41,3x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
 2026-12-01 10:19:07,KDK,1.6,3.0,0.63,11.89,69,"Hacim 3,0x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:21:07,GLAS,1.85,6.0,4.82,58.12,100,"Hacim 6,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 4462 adet @ 1.84
+2026-12-01 10:21:07,SNAP,5.78,5.2,1.31,8.14,100,"Hacim 5,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1428 adet @ 5.78
+2026-12-01 10:21:07,ABTC,5.88,3.9,4.63,45.54,95,"Hacim 3,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1403 adet @ 5.84
+2026-12-01 10:21:07,CBRG,0.9814,5.7,1.72,49.13,90,"Hacim 5,7x · VWAP üstü · EMA 9 > 21",ALINDI 8411 adet @ 0.9791
+2026-12-01 10:21:07,CIFR,7.08,10.3,1.87,11.94,90,"Hacim 10,3x · VWAP üstü · EMA 9 > 21",ALINDI 1165 adet @ 7.06
+2026-12-01 10:21:07,EOSE,1.68,15.1,0.9,6.01,87,"Hacim 15,1x · VWAP üstü · EMA 9 > 21",ALINDI 4913 adet @ 1.68
+2026-12-01 10:23:19,GLAS,1.85,6.0,4.82,58.12,100,"Hacim 6,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:23:19,SNAP,5.78,5.2,1.31,8.14,100,"Hacim 5,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:23:19,ABTC,5.88,3.9,4.63,45.54,95,"Hacim 3,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-01 10:23:19,CIFR,7.08,10.3,1.87,11.94,90,"Hacim 10,3x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:23:19,CBRG,0.9814,5.7,1.72,49.13,90,"Hacim 5,7x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-01 10:23:19,EOSE,1.68,15.1,0.9,6.01,87,"Hacim 15,1x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 10:23:19,HTZ,1.23,3.6,1.23,4.68,83,"Hacim 3,6x · VWAP üstü · EMA 9 > 21",ALINDI 6717 adet @ 1.26

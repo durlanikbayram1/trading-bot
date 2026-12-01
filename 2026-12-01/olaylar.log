@@ -1183,3 +1183,132 @@ Giriş: 4.41 $
 2026-12-01 10:19:11 🌎 Tüm piyasa: 12692 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
 2026-12-01 10:19:15 🔍 Tarama: 87 hisse, 6 AL sinyali, 14 izlemede.
 2026-12-01 10:19:15 📡 Finnhub: bağlı, 50 hisse, 4383 işlem alındı
+2026-12-01 10:19:28 📂 DJT: 1787 adet, giriş 4.59, şimdi 4.66, %+1.41
+2026-12-01 10:19:28 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.69, %-1.10
+2026-12-01 10:19:28 📂 NRGV: 2303 adet, giriş 3.57, şimdi 3.60, %+0.84
+2026-12-01 10:19:48 📂 DJT: 1787 adet, giriş 4.59, şimdi 4.65, %+1.28
+2026-12-01 10:19:48 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.69, %-1.12
+2026-12-01 10:19:48 📂 NRGV: 2303 adet, giriş 3.57, şimdi 3.60, %+0.98
+2026-12-01 10:20:08 🎯 DJT: tepe 4.69 · stop 4.66 (girişe göre %+1.50)
+2026-12-01 10:20:08 🎯 NRGV: tepe 3.65 · stop 3.62 (girişe göre %+1.40)
+2026-12-01 10:20:08 📂 DJT: 1787 adet, giriş 4.59, şimdi 4.67, %+1.61
+2026-12-01 10:20:08 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.70, %-0.88
+2026-12-01 10:20:08 📂 NRGV: 2303 adet, giriş 3.57, şimdi 3.65, %+2.24
+2026-12-01 10:20:28 📂 DJT: 1787 adet, giriş 4.59, şimdi 4.67, %+1.72
+2026-12-01 10:20:28 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.69, %-1.06
+2026-12-01 10:20:28 📂 NRGV: 2303 adet, giriş 3.57, şimdi 3.64, %+1.93
+2026-12-01 10:20:48 💰 SATILDI: DJT 1787 adet @ 4.66 $ (%+1,50)
+Giriş: 4.59 $
+📈 Alımdan bu yana en yüksek: 4.69 $ (%+2,15)
+2026-12-01 10:20:48 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.69, %-1.05
+2026-12-01 10:20:48 📂 NRGV: 2303 adet, giriş 3.57, şimdi 3.63, %+1.65
+2026-12-01 10:21:07 🤖 BOT ÇALIŞTI  2026-12-01 10:21 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 10:21:07 💼 Hesap: 82,548 $   Bugün: %-1.30   Gün içi işlem: sınırsız
+2026-12-01 10:21:08 🔻 NRGV: fiyat stopun altında (3.62 ≤ 3.63) — piyasadan satıldı.
+2026-12-01 10:21:08 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.70, %-0.88
+2026-12-01 10:21:08 📂 NRGV: 2303 adet, giriş 3.57, şimdi 3.62, %+1.54
+2026-12-01 10:21:11 🌎 Tüm piyasa: 12692 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 10:21:15 🔍 Tarama: 87 hisse, 6 AL sinyali, 22 izlemede.
+2026-12-01 10:21:17 ✅ ALINDI: GLAS 4462 adet ~1.84 $ (≈8210.08 $)
+Hacim 6,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %4.82
+Hedef (gösterim) 1.88 (%+2) · Stop 1.79 (%-2.95) · takip eden stop
+2026-12-01 10:21:19 ✅ ALINDI: SNAP 1428 adet ~5.78 $ (≈8253.84 $)
+Hacim 5,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.31
+Hedef (gösterim) 5.9 (%+2) · Stop 5.61 (%-2.95) · takip eden stop
+2026-12-01 10:21:23 ✅ ALINDI: ABTC 1403 adet ~5.84 $ (≈8193.52 $)
+Hacim 3,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %4.63
+Hedef (gösterim) 5.96 (%+2) · Stop 5.67 (%-2.95) · takip eden stop
+2026-12-01 10:21:25 ✅ ALINDI: CBRG 8411 adet ~0.9791 $ (≈8235.21 $)
+Hacim 5,7x · VWAP üstü · EMA 9 > 21 · 15 dk %1.72
+Hedef (gösterim) 0.9987 (%+2) · Stop 0.9502 (%-2.95) · takip eden stop
+2026-12-01 10:21:30 ✅ ALINDI: CIFR 1165 adet ~7.06 $ (≈8223.71 $)
+Hacim 10,3x · VWAP üstü · EMA 9 > 21 · 15 dk %1.87
+Hedef (gösterim) 7.2 (%+2) · Stop 6.85 (%-2.95) · takip eden stop
+2026-12-01 10:21:34 ✅ ALINDI: EOSE 4913 adet ~1.68 $ (≈8253.84 $)
+Hacim 15,1x · VWAP üstü · EMA 9 > 21 · 15 dk %0.9
+Hedef (gösterim) 1.71 (%+2) · Stop 1.63 (%-2.95) · takip eden stop
+2026-12-01 10:21:34 🎯 ABTC: tepe 5.84 · stop 5.66 (girişe göre %-3.08)
+2026-12-01 10:21:34 🎯 CBRG: tepe 0.9791 · stop 0.9502 (girişe göre %-2.95)
+2026-12-01 10:21:34 🎯 CIFR: tepe 7.06 · stop 6.85 (girişe göre %-2.96)
+2026-12-01 10:21:35 🎯 EOSE: tepe 1.68 · stop 1.63 (girişe göre %-2.98)
+2026-12-01 10:21:35 🎯 GLAS: tepe 1.84 · stop 1.78 (girişe göre %-3.26)
+2026-12-01 10:21:35 🎯 SNAP: tepe 5.78 · stop 5.61 (girişe göre %-2.94)
+2026-12-01 10:21:35 📡 Finnhub: bağlı, 50 hisse, 4579 işlem alındı
+2026-12-01 10:21:39 💰 SATILDI: NRGV 2303 adet @ 3.62 $ (%+1,40)
+Giriş: 3.57 $
+📈 Alımdan bu yana en yüksek: 3.64 $ (%+1,96)
+2026-12-01 10:21:40 🔒 SNAP: stop kâra geçti (5.78, girişe göre %+0.05)
+2026-12-01 10:21:40 🎯 SNAP: tepe 5.79 · stop 5.79 (girişe göre %+0.17)
+2026-12-01 10:21:40 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.83, %-0.26
+2026-12-01 10:21:40 📂 CBRG: 8411 adet, giriş 0.98, şimdi 0.98, %-0.27
+2026-12-01 10:21:40 📂 CIFR: 1165 adet, giriş 7.06, şimdi 7.05, %-0.07
+2026-12-01 10:21:40 📂 EOSE: 4913 adet, giriş 1.68, şimdi 1.68, %+0.00
+2026-12-01 10:21:40 📂 GLAS: 4462 adet, giriş 1.84, şimdi 1.84, %-0.02
+2026-12-01 10:21:40 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.70, %-0.88
+2026-12-01 10:21:40 📂 SNAP: 1428 adet, giriş 5.78, şimdi 5.79, %+0.16
+2026-12-01 10:21:59 💰 SATILDI: SNAP 1428 adet @ 5.79 $ (%+0,17)
+Giriş: 5.78 $
+2026-12-01 10:22:00 🔒 CBRG: stop kâra geçti (0.9796, girişe göre %+0.05)
+2026-12-01 10:22:00 🎯 CBRG: tepe 0.9858 · stop 0.9796 (girişe göre %+0.05)
+2026-12-01 10:22:00 🔒 CIFR: stop kâra geçti (7.06, girişe göre %+0.05)
+2026-12-01 10:22:00 🎯 CIFR: tepe 7.08 · stop 7.07 (girişe göre %+0.16)
+2026-12-01 10:22:01 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.81, %-0.51
+2026-12-01 10:22:01 📂 CBRG: 8411 adet, giriş 0.98, şimdi 0.99, %+0.68
+2026-12-01 10:22:01 📂 CIFR: 1165 adet, giriş 7.06, şimdi 7.08, %+0.37
+2026-12-01 10:22:01 📂 EOSE: 4913 adet, giriş 1.68, şimdi 1.68, %-0.27
+2026-12-01 10:22:01 📂 GLAS: 4462 adet, giriş 1.84, şimdi 1.84, %-0.04
+2026-12-01 10:22:01 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.71, %-0.29
+2026-12-01 10:22:20 ⏳ CBRG: maliyetin altına düştü (0.9785), maliyet fiyatına (0.9796) limit satış bekliyor
+2026-12-01 10:22:20 ⏳ CIFR: maliyetin altına düştü (7.05), maliyet fiyatına (7.07) limit satış bekliyor
+2026-12-01 10:22:20 🔒 GLAS: stop kâra geçti (1.84, girişe göre %+0.05)
+2026-12-01 10:22:20 🎯 GLAS: tepe 1.85 · stop 1.85 (girişe göre %+0.54)
+2026-12-01 10:22:20 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.72, %-1.97
+2026-12-01 10:22:20 📂 CBRG: 8411 adet, giriş 0.98, şimdi 0.98, %-0.06
+2026-12-01 10:22:20 📂 CIFR: 1165 adet, giriş 7.06, şimdi 7.07, %+0.08
+2026-12-01 10:22:20 📂 EOSE: 4913 adet, giriş 1.68, şimdi 1.67, %-0.60
+2026-12-01 10:22:20 📂 GLAS: 4462 adet, giriş 1.84, şimdi 1.85, %+0.53
+2026-12-01 10:22:20 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.69, %-1.17
+2026-12-01 10:22:39 💰 SATILDI: GLAS 4462 adet @ 1.85 $ (%+0,54)
+Giriş: 1.84 $
+2026-12-01 10:22:40 🔻 CIFR: fiyat stopun altında (7.07 ≤ 7.07) — piyasadan satıldı.
+2026-12-01 10:22:40 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.74, %-1.71
+2026-12-01 10:22:40 📂 CBRG: 8411 adet, giriş 0.98, şimdi 0.98, %-0.24
+2026-12-01 10:22:40 📂 CIFR: 174 adet, giriş 7.06, şimdi 7.07, %+0.08
+2026-12-01 10:22:40 📂 EOSE: 4913 adet, giriş 1.68, şimdi 1.67, %-0.60
+2026-12-01 10:22:40 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.70, %-0.88
+2026-12-01 10:22:59 💰 SATILDI: CIFR 174 adet @ 7.06 $ (%+0,01)
+Giriş: 7.06 $
+2026-12-01 10:22:59 💰 SATILDI: CBRG 8411 adet @ 0.98 $ (%+0,09)
+Giriş: 0.98 $
+2026-12-01 10:23:00 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.76, %-1.45
+2026-12-01 10:23:00 📂 EOSE: 4913 adet, giriş 1.68, şimdi 1.68, %+0.00
+2026-12-01 10:23:00 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.70, %-0.84
+2026-12-01 10:23:19 🤖 BOT ÇALIŞTI  2026-12-01 10:23 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 10:23:19 💼 Hesap: 82,621 $   Bugün: %-1.21   Gün içi işlem: sınırsız
+2026-12-01 10:23:19 🔒 EOSE: stop kâra geçti (1.68, girişe göre %+0.05)
+2026-12-01 10:23:20 🎯 EOSE: tepe 1.69 · stop 1.69 (girişe göre %+0.60)
+2026-12-01 10:23:20 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.78, %-1.03
+2026-12-01 10:23:20 📂 EOSE: 4913 adet, giriş 1.68, şimdi 1.69, %+0.58
+2026-12-01 10:23:20 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.71, %-0.29
+2026-12-01 10:23:23 🌎 Tüm piyasa: 12692 hisse tarandı, 90 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 10:23:26 🔍 Tarama: 85 hisse, 7 AL sinyali, 20 izlemede.
+2026-12-01 10:23:31 ✅ ALINDI: HTZ 6717 adet ~1.26 $ (≈8488.75 $)
+Hacim 3,6x · VWAP üstü · EMA 9 > 21 · 15 dk %1.23
+Hedef (gösterim) 1.29 (%+2) · Stop 1.23 (%-2.95) · takip eden stop
+2026-12-01 10:23:31 🔻 EOSE: fiyat stopun altında (1.69 ≤ 1.69) — piyasadan satıldı.
+2026-12-01 10:23:31 🎯 HTZ: tepe 1.26 · stop 1.22 (girişe göre %-3.46)
+2026-12-01 10:23:31 📡 Finnhub: bağlı, 50 hisse, 4722 işlem alındı
+2026-12-01 10:23:39 🔻 SATILDI: EOSE 4913 adet @ 1.68 $ (%+0,00)
+Giriş: 1.68 $
+📈 Alımdan bu yana en yüksek: 1.69 $ (%+0,30)
+2026-12-01 10:23:40 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.82, %-0.34
+2026-12-01 10:23:40 📂 HTZ: 6717 adet, giriş 1.26, şimdi 1.26, %-0.42
+2026-12-01 10:23:40 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.70, %-0.47
+2026-12-01 10:24:00 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.82, %-0.35
+2026-12-01 10:24:00 📂 HTZ: 6717 adet, giriş 1.26, şimdi 1.26, %+0.10
+2026-12-01 10:24:00 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.70, %-0.59
+2026-12-01 10:24:19 🔒 HTZ: stop kâra geçti (1.28, girişe göre %+0.91)
+2026-12-01 10:24:20 🎯 HTZ: tepe 1.28 · stop 1.27 (girişe göre %+0.49)
+2026-12-01 10:24:20 📂 ABTC: 1403 adet, giriş 5.84, şimdi 5.83, %-0.17
+2026-12-01 10:24:20 📂 HTZ: 6717 adet, giriş 1.26, şimdi 1.28, %+1.28
+2026-12-01 10:24:20 📂 KEEL: 4813 adet, giriş 1.71, şimdi 1.70, %-0.58
