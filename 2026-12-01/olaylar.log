@@ -216,3 +216,198 @@ Giriş: 1.01 $
 2026-12-01 09:53:03 📂 NB: 2963 adet, giriş 2.76, şimdi 2.75, %-0.36
 2026-12-01 09:53:03 📂 TSLG: 1439 adet, giriş 5.79, şimdi 5.78, %-0.17
 2026-12-01 09:53:03 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.57
+2026-12-01 09:53:20 🔻 BKKT: fiyat stopun altında (2.44 ≤ 2.44) — piyasadan satıldı.
+2026-12-01 09:53:21 🔒 TSLG: stop kâra geçti (5.79, girişe göre %+0.05)
+2026-12-01 09:53:21 🎯 TSLG: tepe 5.8 · stop 5.8 (girişe göre %+0.17)
+2026-12-01 09:53:21 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.29, %-2.58
+2026-12-01 09:53:21 📂 BKKT: 3427 adet, giriş 2.43, şimdi 2.44, %+0.41
+2026-12-01 09:53:21 📂 BW: 1767 adet, giriş 4.74, şimdi 4.69, %-1.05
+2026-12-01 09:53:21 📂 CBRX: 2909 adet, giriş 2.90, şimdi 2.89, %-0.34
+2026-12-01 09:53:21 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.71, %-0.59
+2026-12-01 09:53:21 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.09
+2026-12-01 09:53:21 📂 NB: 2963 adet, giriş 2.76, şimdi 2.75, %-0.18
+2026-12-01 09:53:21 📂 TSLG: 1439 adet, giriş 5.79, şimdi 5.80, %+0.17
+2026-12-01 09:53:21 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.75
+2026-12-01 09:53:40 🔻 SATILDI: BKKT 3427 adet @ 2.43 $ (%+0,00)
+Giriş: 2.43 $
+2026-12-01 09:53:40 💰 SATILDI: TSLG 1439 adet @ 5.80 $ (%+0,17)
+Giriş: 5.79 $
+2026-12-01 09:53:41 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.40, %-0.50
+2026-12-01 09:53:41 📂 BW: 1767 adet, giriş 4.74, şimdi 4.69, %-1.05
+2026-12-01 09:53:41 📂 CBRX: 2909 adet, giriş 2.90, şimdi 2.88, %-0.69
+2026-12-01 09:53:41 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.69, %-1.74
+2026-12-01 09:53:41 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.19
+2026-12-01 09:53:41 📂 NB: 2963 adet, giriş 2.76, şimdi 2.76, %+0.00
+2026-12-01 09:53:41 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.57
+2026-12-01 09:54:00 🔒 CBRX: stop kâra geçti (2.9, girişe göre %+0.05)
+2026-12-01 09:54:00 🎯 CBRX: tepe 2.91 · stop 2.91 (girişe göre %+0.34)
+2026-12-01 09:54:01 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.38, %-0.92
+2026-12-01 09:54:01 📂 BW: 1767 adet, giriş 4.74, şimdi 4.70, %-0.95
+2026-12-01 09:54:01 📂 CBRX: 2909 adet, giriş 2.90, şimdi 2.91, %+0.34
+2026-12-01 09:54:01 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.70, %-1.22
+2026-12-01 09:54:01 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.19
+2026-12-01 09:54:01 📂 NB: 2963 adet, giriş 2.76, şimdi 2.75, %-0.18
+2026-12-01 09:54:01 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.64
+2026-12-01 09:54:20 🤖 BOT ÇALIŞTI  2026-12-01 09:54 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 09:54:20 💼 Hesap: 83,448 $   Bugün: %-0.22   Gün içi işlem: sınırsız
+2026-12-01 09:54:20 🔻 CBRX: fiyat stopun altında (2.91 ≤ 2.91) — piyasadan satıldı.
+2026-12-01 09:54:21 🔒 NB: stop kâra geçti (2.76, girişe göre %+0.05)
+2026-12-01 09:54:21 🎯 NB: tepe 2.77 · stop 2.77 (girişe göre %+0.36)
+2026-12-01 09:54:21 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.38, %-0.92
+2026-12-01 09:54:21 📂 BW: 1767 adet, giriş 4.74, şimdi 4.71, %-0.63
+2026-12-01 09:54:21 📂 CBRX: 2597 adet, giriş 2.90, şimdi 2.90, %+0.00
+2026-12-01 09:54:21 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.71, %-0.87
+2026-12-01 09:54:21 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.19
+2026-12-01 09:54:21 📂 NB: 2963 adet, giriş 2.76, şimdi 2.77, %+0.18
+2026-12-01 09:54:21 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.76
+2026-12-01 09:54:24 🌎 Tüm piyasa: 12692 hisse tarandı, 90 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 09:54:28 🔍 Tarama: 86 hisse, 16 AL sinyali, 38 izlemede.
+2026-12-01 09:54:32 ✅ ALINDI: GLAS 4937 adet ~1.77 $ (≈8738.49 $)
+Hacim 14,6x · VWAP üstü · EMA 9 > 21 · 15 dk %5.62
+Hedef (gösterim) 1.81 (%+2) · Stop 1.72 (%-2.95) · takip eden stop
+2026-12-01 09:54:34 ✅ ALINDI: FCEL 898 adet ~9.25 $ (≈8306.50 $)
+Hacim 4,1x · VWAP üstü · EMA 9 > 21 · 15 dk %3.45
+Hedef (gösterim) 9.44 (%+2) · Stop 8.98 (%-2.95) · takip eden stop
+2026-12-01 09:54:36 ✅ ALINDI: CONL 4330 adet ~1.86 $ (≈8053.80 $)
+Hacim 4,1x · VWAP üstü · EMA 9 > 21 · 15 dk %0.54
+Hedef (gösterim) 1.9 (%+2) · Stop 1.81 (%-2.95) · takip eden stop
+2026-12-01 09:54:37 🎯 CONL: tepe 1.86 · stop 1.8 (girişe göre %-3.23)
+2026-12-01 09:54:37 🎯 FCEL: tepe 9.25 · stop 8.97 (girişe göre %-3.03)
+2026-12-01 09:54:37 🎯 GLAS: tepe 1.77 · stop 1.71 (girişe göre %-3.39)
+2026-12-01 09:54:37 ⏳ NB: maliyetin altına düştü (2.76), maliyet fiyatına (2.77) limit satış bekliyor
+2026-12-01 09:54:38 📡 Finnhub: bağlı, 50 hisse, 1828 işlem alındı
+2026-12-01 09:54:41 🔻 SATILDI: CBRX 2909 adet @ 2.90 $ (%-0,16)
+Giriş: 2.90 $
+📈 Alımdan bu yana en yüksek: 2.90 $ (%+0,17)
+2026-12-01 09:54:43 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.39, %-0.65
+2026-12-01 09:54:43 📂 BW: 1767 adet, giriş 4.74, şimdi 4.71, %-0.53
+2026-12-01 09:54:43 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.86, %-0.26
+2026-12-01 09:54:43 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.71, %-0.87
+2026-12-01 09:54:43 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.23, %-0.16
+2026-12-01 09:54:43 📂 GLAS: 4937 adet, giriş 1.77, şimdi 1.76, %-0.56
+2026-12-01 09:54:43 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.19
+2026-12-01 09:54:43 📂 NB: 2963 adet, giriş 2.76, şimdi 2.76, %+0.00
+2026-12-01 09:54:43 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.95
+2026-12-01 09:55:02 💰 SATILDI: NB 2963 adet @ 2.77 $ (%+0,36)
+Giriş: 2.76 $
+📈 Alımdan bu yana en yüksek: 2.77 $ (%+0,36)
+2026-12-01 09:55:02 🔒 FCEL: stop kâra geçti (9.25, girişe göre %+0.05)
+2026-12-01 09:55:02 🎯 FCEL: tepe 9.29 · stop 9.26 (girişe göre %+0.11)
+2026-12-01 09:55:03 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.42, %-0.18
+2026-12-01 09:55:03 📂 BW: 1767 adet, giriş 4.74, şimdi 4.72, %-0.42
+2026-12-01 09:55:03 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.86, %+0.00
+2026-12-01 09:55:03 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.71, %-0.87
+2026-12-01 09:55:03 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.30, %+0.60
+2026-12-01 09:55:03 📂 GLAS: 4937 adet, giriş 1.77, şimdi 1.75, %-0.85
+2026-12-01 09:55:03 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.19
+2026-12-01 09:55:03 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.95
+2026-12-01 09:55:22 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.41, %-0.39
+2026-12-01 09:55:22 📂 BW: 1767 adet, giriş 4.74, şimdi 4.71, %-0.53
+2026-12-01 09:55:22 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.86, %+0.00
+2026-12-01 09:55:22 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.71, %-0.87
+2026-12-01 09:55:22 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.29, %+0.49
+2026-12-01 09:55:22 📂 GLAS: 4937 adet, giriş 1.77, şimdi 1.75, %-1.13
+2026-12-01 09:55:22 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.19
+2026-12-01 09:55:22 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.95
+2026-12-01 09:55:43 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.43, %+0.00
+2026-12-01 09:55:43 📂 BW: 1767 adet, giriş 4.74, şimdi 4.71, %-0.53
+2026-12-01 09:55:43 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.86, %+0.01
+2026-12-01 09:55:43 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.71, %-0.58
+2026-12-01 09:55:43 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.33, %+0.84
+2026-12-01 09:55:43 📂 GLAS: 4937 adet, giriş 1.77, şimdi 1.74, %-1.62
+2026-12-01 09:55:43 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.04
+2026-12-01 09:55:43 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.61, %-1.06
+2026-12-01 09:56:01 🔒 ABTC: stop kâra geçti (5.47, girişe göre %+0.79)
+2026-12-01 09:56:02 🎯 ABTC: tepe 5.49 · stop 5.47 (girişe göre %+0.74)
+2026-12-01 09:56:02 🔒 CONL: stop kâra geçti (1.87, girişe göre %+0.77)
+2026-12-01 09:56:02 🎯 CONL: tepe 1.88 · stop 1.87 (girişe göre %+0.54)
+2026-12-01 09:56:03 ⏳ MBOT: maliyetin altına düştü (0.669), maliyet fiyatına (0.6691) limit satış bekliyor
+2026-12-01 09:56:03 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.49, %+1.10
+2026-12-01 09:56:03 📂 BW: 1767 adet, giriş 4.74, şimdi 4.72, %-0.32
+2026-12-01 09:56:03 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.88, %+0.84
+2026-12-01 09:56:03 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.71, %-0.87
+2026-12-01 09:56:03 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.33, %+0.87
+2026-12-01 09:56:03 📂 GLAS: 4937 adet, giriş 1.77, şimdi 1.75, %-1.15
+2026-12-01 09:56:03 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.04
+2026-12-01 09:56:03 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.76
+2026-12-01 09:56:21 🤖 BOT ÇALIŞTI  2026-12-01 09:56 (New York)  ·  otomatik işlem: AÇIK
+2026-12-01 09:56:21 💼 Hesap: 83,482 $   Bugün: %-0.18   Gün içi işlem: sınırsız
+2026-12-01 09:56:22 🎯 ABTC: tepe 5.51 · stop 5.48 (girişe göre %+0.92)
+2026-12-01 09:56:23 📂 ABTC: 1472 adet, giriş 5.43, şimdi 5.51, %+1.40
+2026-12-01 09:56:23 📂 BW: 1767 adet, giriş 4.74, şimdi 4.71, %-0.63
+2026-12-01 09:56:23 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.88, %+0.81
+2026-12-01 09:56:23 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.70, %-1.45
+2026-12-01 09:56:23 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.30, %+0.54
+2026-12-01 09:56:23 📂 GLAS: 4937 adet, giriş 1.77, şimdi 1.74, %-1.69
+2026-12-01 09:56:23 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.04
+2026-12-01 09:56:23 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.76
+2026-12-01 09:56:25 🌎 Tüm piyasa: 12692 hisse tarandı, 93 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-01 09:56:29 🔍 Tarama: 89 hisse, 13 AL sinyali, 48 izlemede.
+2026-12-01 09:56:35 ✅ ALINDI: GEMI 5217 adet ~1.59 $ (≈8295.03 $)
+Hacim 15,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %8.84
+Hedef (gösterim) 1.62 (%+2) · Stop 1.54 (%-2.95) · takip eden stop
+2026-12-01 09:56:40 ✅ ALINDI: IREX 5867 adet ~1.43 $ (≈8389.81 $)
+Hacim 7,7x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %8.4
+Hedef (gösterim) 1.46 (%+2) · Stop 1.39 (%-2.95) · takip eden stop
+2026-12-01 09:56:41 🎯 GEMI: tepe 1.59 · stop 1.54 (girişe göre %-3.14)
+2026-12-01 09:56:41 🎯 IREX: tepe 1.43 · stop 1.38 (girişe göre %-3.50)
+2026-12-01 09:56:41 📡 Finnhub: bağlı, 50 hisse, 2054 işlem alındı
+2026-12-01 09:56:45 💰 SATILDI: ABTC 1472 adet @ 5.47 $ (%+0,74)
+Giriş: 5.43 $
+📈 Alımdan bu yana en yüksek: 5.43 $ (%+0,00)
+2026-12-01 09:56:46 📂 BW: 1767 adet, giriş 4.74, şimdi 4.70, %-0.84
+2026-12-01 09:56:46 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.88, %+1.07
+2026-12-01 09:56:46 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.69, %-1.74
+2026-12-01 09:56:46 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.29, %+0.43
+2026-12-01 09:56:46 📂 GEMI: 5217 adet, giriş 1.59, şimdi 1.58, %-0.48
+2026-12-01 09:56:46 📂 GLAS: 4937 adet, giriş 1.77, şimdi 1.75, %-1.13
+2026-12-01 09:56:46 📂 IREX: 5867 adet, giriş 1.43, şimdi 1.43, %-0.22
+2026-12-01 09:56:46 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.66, %-0.57
+2026-12-01 09:56:46 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.95
+2026-12-01 09:57:06 📂 BW: 1767 adet, giriş 4.74, şimdi 4.70, %-0.84
+2026-12-01 09:57:06 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.88, %+1.08
+2026-12-01 09:57:06 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.70, %-1.24
+2026-12-01 09:57:06 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.27, %+0.22
+2026-12-01 09:57:06 📂 GEMI: 5217 adet, giriş 1.59, şimdi 1.58, %-0.31
+2026-12-01 09:57:06 📂 GLAS: 4937 adet, giriş 1.77, şimdi 1.76, %-0.56
+2026-12-01 09:57:06 📂 IREX: 5867 adet, giriş 1.43, şimdi 1.42, %-0.70
+2026-12-01 09:57:06 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %-0.21
+2026-12-01 09:57:06 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.62, %-0.95
+2026-12-01 09:57:26 🔒 GLAS: stop kâra geçti (1.78, girişe göre %+0.81)
+2026-12-01 09:57:26 🎯 GLAS: tepe 1.79 · stop 1.78 (girişe göre %+0.56)
+2026-12-01 09:57:26 📂 BW: 1767 adet, giriş 4.74, şimdi 4.70, %-0.86
+2026-12-01 09:57:26 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.89, %+1.34
+2026-12-01 09:57:26 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.70, %-1.17
+2026-12-01 09:57:26 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.29, %+0.43
+2026-12-01 09:57:26 📂 GEMI: 5217 adet, giriş 1.59, şimdi 1.59, %+0.00
+2026-12-01 09:57:26 📂 GLAS: 4937 adet, giriş 1.77, şimdi 1.79, %+1.12
+2026-12-01 09:57:26 📂 IREX: 5867 adet, giriş 1.43, şimdi 1.43, %+0.00
+2026-12-01 09:57:26 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %-0.21
+2026-12-01 09:57:26 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.63, %-0.38
+2026-12-01 09:57:46 🔒 GEMI: stop kâra geçti (1.59, girişe göre %+0.05)
+2026-12-01 09:57:46 🎯 GEMI: tepe 1.59 · stop 1.6 (girişe göre %+0.63)
+2026-12-01 09:57:46 ⏳ GLAS: maliyetin altına düştü (1.76), maliyet fiyatına (1.78) limit satış bekliyor
+2026-12-01 09:57:46 🎯 MBOT: tepe 0.67 · stop 0.6691 (girişe göre %+0.06)
+2026-12-01 09:57:47 📂 BW: 1767 adet, giriş 4.74, şimdi 4.71, %-0.74
+2026-12-01 09:57:47 📂 CONL: 4330 adet, giriş 1.86, şimdi 1.88, %+1.27
+2026-12-01 09:57:47 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.69, %-1.74
+2026-12-01 09:57:47 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.31, %+0.70
+2026-12-01 09:57:47 📂 GEMI: 5217 adet, giriş 1.59, şimdi 1.59, %+0.31
+2026-12-01 09:57:47 📂 GLAS: 3097 adet, giriş 1.77, şimdi 1.77, %-0.07
+2026-12-01 09:57:47 📂 IREX: 5867 adet, giriş 1.43, şimdi 1.43, %-0.35
+2026-12-01 09:57:47 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.06
+2026-12-01 09:57:47 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.64, %-0.05
+2026-12-01 09:58:05 💰 SATILDI: CONL 4330 adet @ 1.87 $ (%+0,54)
+Giriş: 1.86 $
+📈 Alımdan bu yana en yüksek: 1.88 $ (%+1,08)
+2026-12-01 09:58:06 🔻 GEMI: fiyat stopun altında (1.59 ≤ 1.6) — piyasadan satıldı.
+2026-12-01 09:58:06 🔒 IREX: stop kâra geçti (1.43, girişe göre %+0.05)
+2026-12-01 09:58:06 🎯 IREX: tepe 1.44 · stop 1.44 (girişe göre %+0.70)
+2026-12-01 09:58:07 📂 BW: 1767 adet, giriş 4.74, şimdi 4.70, %-0.84
+2026-12-01 09:58:07 📂 EOSE: 4861 adet, giriş 1.72, şimdi 1.70, %-1.16
+2026-12-01 09:58:07 📂 FCEL: 898 adet, giriş 9.25, şimdi 9.32, %+0.76
+2026-12-01 09:58:07 📂 GEMI: 1091 adet, giriş 1.59, şimdi 1.59, %+0.14
+2026-12-01 09:58:07 📂 GLAS: 3097 adet, giriş 1.77, şimdi 1.77, %-0.13
+2026-12-01 09:58:07 📂 IREX: 5867 adet, giriş 1.43, şimdi 1.44, %+0.37
+2026-12-01 09:58:07 📂 MBOT: 12982 adet, giriş 0.67, şimdi 0.67, %+0.06
+2026-12-01 09:58:07 📂 UAMY: 3167 adet, giriş 2.64, şimdi 2.63, %-0.32
