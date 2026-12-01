@@ -659,3 +659,5 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 12:14:31,ABTC,6.02,8.9,1.18,49.01,90,"Hacim 8,9x · VWAP üstü · EMA 9 > 21",ALINDI 1306 adet @ 6.06
 2026-12-01 12:14:31,EOSE,1.82,8.5,1.96,15.51,90,"Hacim 8,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-01 12:14:31,SMR,3.9,3.6,1.43,4.7,82,"Hacim 3,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 12:16:38,SMR,3.94,4.1,1.55,5.64,87,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",ALINDI 2048 adet @ 3.94
+2026-12-01 12:18:38,SMR,3.94,4.1,1.55,5.64,87,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
