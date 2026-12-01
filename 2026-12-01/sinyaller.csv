@@ -834,3 +834,20 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-01 14:35:02,AIRJ,2.02,3.3,3.07,19.58,80,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-01 14:35:02,CRWG,4.62,5.1,1.43,15.95,75,"Hacim 5,1x · VWAP üstü",pozisyon yeri dolu
 2026-12-01 14:35:02,NIO,2.58,4.3,0.78,-10.71,52,"Hacim 4,3x",pozisyon yeri dolu
+2026-12-01 14:37:02,GLAS,2.37,4.7,1.72,102.56,90,"Hacim 4,7x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-01 14:37:02,FAC,4.11,3.7,0.86,15.96,80,"Hacim 3,7x · VWAP üstü · EMA 9 > 21",ALINDI 1911 adet @ 4.07
+2026-12-01 14:37:02,AIRJ,2.02,3.3,3.07,19.58,80,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:37:02,CRWG,4.62,5.1,1.43,15.95,75,"Hacim 5,1x · VWAP üstü",pozisyon yeri dolu
+2026-12-01 14:37:02,NIO,2.58,4.3,0.78,-10.71,52,"Hacim 4,3x",pozisyon yeri dolu
+2026-12-01 14:39:02,GLAS,2.37,4.7,1.72,102.56,90,"Hacim 4,7x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:39:02,FAC,4.11,3.7,0.86,15.96,80,"Hacim 3,7x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:39:02,AIRJ,2.02,3.3,3.07,19.58,80,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:39:02,CRWG,4.62,5.1,1.43,15.95,75,"Hacim 5,1x · VWAP üstü",pozisyon yeri dolu
+2026-12-01 14:39:02,NIO,2.58,4.3,0.78,-10.71,52,"Hacim 4,3x",pozisyon yeri dolu
+2026-12-01 14:41:02,DGXX,2.48,10.3,0.81,14.58,85,"Hacim 10,3x · VWAP üstü · EMA 9 > 21",ALINDI 3169 adet @ 2.48
+2026-12-01 14:41:02,TE,1.5,3.5,1.01,16.67,81,"Hacim 3,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:41:02,NB,2.87,13.4,0.53,15.06,78,"Hacim 13,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-01 14:41:02,CRWG,4.62,5.1,1.43,15.95,75,"Hacim 5,1x · VWAP üstü",pozisyon yeri dolu
+2026-12-01 14:41:02,ABTC,5.71,3.8,1.69,41.21,69,"Hacim 3,8x · VWAP üstü",pozisyon yeri dolu
+2026-12-01 14:41:02,NIO,2.6,3.6,1.17,-10.36,53,"Hacim 3,6x",pozisyon yeri dolu
+2026-12-01 14:41:02,CLSK,5.58,3.3,0.9,9.74,48,"Hacim 3,3x",pozisyon yeri dolu
