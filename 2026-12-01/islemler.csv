@@ -1,0 +1,4 @@
+tarih,hisse,adet,islem_id,giris_zaman,giris,cikis_zaman,cikis,sonuc_yuzde,sonuc_usd,en_yuksek_yuzde,en_dusuk_yuzde,son_stop,ilk_stop,maliyet_kilidi,emir_turu,cikis_sebebi,sinyal_fiyat,puan,hacimx,degisim_15dk,gun_yuzde,gerekce,kayma_yuzde
+2026-12-01,HIVE,5326.0,HIVE-20261201095048,09:50:48,1.57,09:51:25,1.57,0.0,0.0,0.318,0.0,1.58,1.5236618309154577,True,market,KAPANIS/PIYASA,1.57,96,4.1,2.61,8.65,"Hacim 4,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",0.0
+2026-12-01,AAOX,6968.0,AAOX-20261201095023,09:50:23,1.2,09:51:41,1.2,0.0,0.0,0.417,0.0,1.21,1.1645822911455725,True,market,KAPANIS/PIYASA,1.2,100,6.2,8.64,8.64,"Hacim 6,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",0.0
+2026-12-01,QSI,8279.0,QSI-20261201095043,09:50:43,1.01,09:52:27,1.01,0.0,0.0,0.495,,,,False,market,KAPANIS/PIYASA,1.01,100,13.6,1.7,9.1,"Hacim 13,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",0.0
