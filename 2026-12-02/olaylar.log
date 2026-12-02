@@ -1760,3 +1760,203 @@ Giriş: 2.71 $
 2026-12-02 11:51:27 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
 2026-12-02 11:51:27 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
 2026-12-02 11:51:27 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:51:47 🔒 ENTX: stop kâra geçti (3.85, girişe göre %+0.05)
+2026-12-02 11:51:49 🎯 ENTX: tepe 3.86 · stop 3.86 (girişe göre %+0.26)
+2026-12-02 11:51:49 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.55
+2026-12-02 11:51:49 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.86, %+0.26
+2026-12-02 11:51:49 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.58, %+0.70
+2026-12-02 11:51:49 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:51:49 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:51:49 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:52:07 🤖 BOT ÇALIŞTI  2026-12-02 11:52 (New York)  ·  otomatik işlem: AÇIK
+2026-12-02 11:52:07 💼 Hesap: 76,432 $   Bugün: %-1.57   Gün içi işlem: sınırsız
+2026-12-02 11:52:07 🔻 JMIA: fiyat stopun altında (3.57 ≤ 3.58) — piyasadan satıldı.
+2026-12-02 11:52:07 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.53
+2026-12-02 11:52:07 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.87, %+0.52
+2026-12-02 11:52:07 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.57, %+0.58
+2026-12-02 11:52:07 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:52:07 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:52:07 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:52:08 🌎 Tüm piyasa: 12701 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-02 11:52:11 🔍 Tarama: 93 hisse, 6 AL sinyali, 30 izlemede.
+2026-12-02 11:52:15 ✅ ALINDI: ACDC 2038 adet ~3.75 $ (≈7642.50 $)
+Hacim 4,1x · VWAP üstü · EMA 9 > 21 · 15 dk %1.62
+Hedef (gösterim) 3.83 (%+2) · Stop 3.64 (%-2.95) · takip eden stop
+2026-12-02 11:52:17 ✅ ALINDI: AESI 1158 adet ~6.6 $ (≈7642.80 $)
+Hacim 9,8x · VWAP üstü · EMA 9 > 21 · 15 dk %0.53
+Hedef (gösterim) 6.73 (%+2) · Stop 6.41 (%-2.95) · takip eden stop
+2026-12-02 11:52:19 ✅ ALINDI: BSIN 5746 adet ~1.34 $ (≈7699.64 $)
+Hacim 10,2x · EMA 9 > 21 · 15 dk %1.14
+Hedef (gösterim) 1.37 (%+2) · Stop 1.3 (%-2.95) · takip eden stop
+2026-12-02 11:52:21 ✅ ALINDI: ORBS 12616 adet ~0.595 $ (≈7506.52 $)
+Hacim 3,6x · VWAP üstü · EMA 9 > 21 · 15 dk %0.58
+Hedef (gösterim) 0.6069 (%+2) · Stop 0.5774 (%-2.95) · takip eden stop
+2026-12-02 11:52:21 🎯 ACDC: tepe 3.75 · stop 3.63 (girişe göre %-3.20)
+2026-12-02 11:52:21 🎯 AESI: tepe 6.6 · stop 6.4 (girişe göre %-3.03)
+2026-12-02 11:52:21 🎯 BSIN: tepe 1.34 · stop 1.3 (girişe göre %-2.99)
+2026-12-02 11:52:21 🎯 ORBS: tepe 0.595 · stop 0.5774 (girişe göre %-2.96)
+2026-12-02 11:52:21 📡 Finnhub: bağlı, 50 hisse, 1824 işlem alındı
+2026-12-02 11:52:27 💰 SATILDI: JMIA 2174 adet @ 3.57 $ (%+0,56)
+Giriş: 3.55 $
+📈 Alımdan bu yana en yüksek: 3.59 $ (%+1,13)
+2026-12-02 11:52:28 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.74, %-0.27
+2026-12-02 11:52:28 📂 AESI: 1158 adet, giriş 6.60, şimdi 6.59, %-0.08
+2026-12-02 11:52:28 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.34, %+0.00
+2026-12-02 11:52:28 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.49
+2026-12-02 11:52:28 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.87, %+0.52
+2026-12-02 11:52:28 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:52:28 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.77
+2026-12-02 11:52:28 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:52:28 📂 VITL: 866 adet, giriş 8.84, şimdi 8.94, %+1.13
+2026-12-02 11:52:47 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %-0.13
+2026-12-02 11:52:47 📂 AESI: 1158 adet, giriş 6.60, şimdi 6.59, %-0.08
+2026-12-02 11:52:47 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.34, %+0.00
+2026-12-02 11:52:47 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.23
+2026-12-02 11:52:47 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.87, %+0.52
+2026-12-02 11:52:47 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:52:47 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.72
+2026-12-02 11:52:47 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:52:47 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:53:07 🔒 AESI: stop kâra geçti (6.6, girişe göre %+0.05)
+2026-12-02 11:53:08 🎯 AESI: tepe 6.61 · stop 6.61 (girişe göre %+0.15)
+2026-12-02 11:53:08 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %-0.13
+2026-12-02 11:53:08 📂 AESI: 1158 adet, giriş 6.60, şimdi 6.61, %+0.08
+2026-12-02 11:53:08 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.33, %-0.37
+2026-12-02 11:53:08 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.50
+2026-12-02 11:53:08 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.87, %+0.52
+2026-12-02 11:53:08 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:53:08 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-1.43
+2026-12-02 11:53:08 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:53:08 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:53:27 ⏳ AESI: maliyetin altına düştü (6.59), maliyet fiyatına (6.61) limit satış bekliyor
+2026-12-02 11:53:27 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %-0.06
+2026-12-02 11:53:27 📂 AESI: 1158 adet, giriş 6.60, şimdi 6.59, %-0.08
+2026-12-02 11:53:27 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.33, %-0.37
+2026-12-02 11:53:27 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.52
+2026-12-02 11:53:27 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.87, %+0.52
+2026-12-02 11:53:27 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:53:27 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.89
+2026-12-02 11:53:27 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:53:27 📂 VITL: 866 adet, giriş 8.84, şimdi 8.94, %+1.13
+2026-12-02 11:53:47 🔻 AESI: fiyat stopun altında (6.61 ≤ 6.61) — piyasadan satıldı.
+2026-12-02 11:53:47 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %-0.13
+2026-12-02 11:53:47 📂 AESI: 1158 adet, giriş 6.60, şimdi 6.61, %+0.08
+2026-12-02 11:53:47 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.32, %-1.49
+2026-12-02 11:53:47 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.55
+2026-12-02 11:53:47 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.87, %+0.52
+2026-12-02 11:53:47 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:53:47 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.89
+2026-12-02 11:53:47 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.45, %-2.17
+2026-12-02 11:53:47 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:54:08    Telegram okunamadı: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-02 11:54:08 🤖 BOT ÇALIŞTI  2026-12-02 11:54 (New York)  ·  otomatik işlem: AÇIK
+2026-12-02 11:54:08 💼 Hesap: 76,299 $   Bugün: %-1.75   Gün içi işlem: sınırsız
+2026-12-02 11:54:08 🔻 SATILDI: AESI 1158 adet @ 6.60 $ (%+0,00)
+Giriş: 6.60 $
+📈 Alımdan bu yana en yüksek: 6.61 $ (%+0,08)
+2026-12-02 11:54:09 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %+0.00
+2026-12-02 11:54:09 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.33, %-0.88
+2026-12-02 11:54:09 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.58
+2026-12-02 11:54:09 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.86, %+0.31
+2026-12-02 11:54:09 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:54:09 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.79
+2026-12-02 11:54:09 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.45, %-2.02
+2026-12-02 11:54:09 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:54:10 🌎 Tüm piyasa: 12701 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-02 11:54:12 🔍 Tarama: 93 hisse, 6 AL sinyali, 28 izlemede.
+2026-12-02 11:54:12 📡 Finnhub: bağlı, 50 hisse, 1867 işlem alındı
+2026-12-02 11:54:28 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %+0.00
+2026-12-02 11:54:28 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.32, %-1.49
+2026-12-02 11:54:28 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.58
+2026-12-02 11:54:28 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.88, %+0.65
+2026-12-02 11:54:28 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:54:28 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.77
+2026-12-02 11:54:28 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.45, %-2.02
+2026-12-02 11:54:28 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:54:48 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %+0.00
+2026-12-02 11:54:48 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.33, %-0.75
+2026-12-02 11:54:48 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.56
+2026-12-02 11:54:48 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.88, %+0.65
+2026-12-02 11:54:48 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:54:48 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.74
+2026-12-02 11:54:48 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.45, %-2.02
+2026-12-02 11:54:48 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:55:07 🎯 ENTX: tepe 3.9 · stop 3.88 (girişe göre %+0.78)
+2026-12-02 11:55:08 🔻 VITL: fiyat stopun altında (8.91 ≤ 8.92) — piyasadan satıldı.
+2026-12-02 11:55:08 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %+0.00
+2026-12-02 11:55:08 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.33, %-0.75
+2026-12-02 11:55:08 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-1.22
+2026-12-02 11:55:08 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.90, %+1.30
+2026-12-02 11:55:08 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:55:08 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-1.04
+2026-12-02 11:55:08 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:55:08 📂 VITL: 866 adet, giriş 8.84, şimdi 8.91, %+0.85
+2026-12-02 11:55:27 💰 SATILDI: VITL 866 adet @ 8.91 $ (%+0,80)
+Giriş: 8.84 $
+📈 Alımdan bu yana en yüksek: 8.95 $ (%+1,24)
+2026-12-02 11:55:27 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %+0.00
+2026-12-02 11:55:27 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.33, %-0.37
+2026-12-02 11:55:27 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.64, %-1.62
+2026-12-02 11:55:27 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.90, %+1.36
+2026-12-02 11:55:27 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:55:27 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.71
+2026-12-02 11:55:27 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:55:47 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %+0.00
+2026-12-02 11:55:47 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.33, %-0.37
+2026-12-02 11:55:47 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-1.22
+2026-12-02 11:55:47 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.90, %+1.36
+2026-12-02 11:55:47 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:55:47 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-1.09
+2026-12-02 11:55:47 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:56:07 🤖 BOT ÇALIŞTI  2026-12-02 11:56 (New York)  ·  otomatik işlem: AÇIK
+2026-12-02 11:56:07 💼 Hesap: 76,348 $   Bugün: %-1.68   Gün içi işlem: sınırsız
+2026-12-02 11:56:07 🔒 ACDC: stop kâra geçti (3.75, girişe göre %+0.05)
+2026-12-02 11:56:07 🎯 ACDC: tepe 3.75 · stop 3.76 (girişe göre %+0.27)
+2026-12-02 11:56:08 📂 ACDC: 2038 adet, giriş 3.75, şimdi 3.75, %+0.13
+2026-12-02 11:56:08 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.34, %+0.00
+2026-12-02 11:56:08 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.64, %-1.62
+2026-12-02 11:56:08 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.90, %+1.36
+2026-12-02 11:56:08 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:56:08 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.81
+2026-12-02 11:56:08 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:56:09 🌎 Tüm piyasa: 12701 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-02 11:56:11 🔍 Tarama: 94 hisse, 4 AL sinyali, 34 izlemede.
+2026-12-02 11:56:13 ✅ ALINDI: JMIA 2132 adet ~3.58 $ (≈7632.56 $)
+Hacim 4,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.56
+Hedef (gösterim) 3.65 (%+2) · Stop 3.47 (%-2.95) · takip eden stop
+2026-12-02 11:56:15 ✅ ALINDI: OCGN 8725 adet ~0.8859 $ (≈7729.48 $)
+Hacim 6,7x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %0.91
+Hedef (gösterim) 0.9036 (%+2) · Stop 0.8598 (%-2.95) · takip eden stop
+2026-12-02 11:56:19 ✅ ALINDI: BYND 1153 adet ~6.75 $ (≈7782.75 $)
+Hacim 3,4x · VWAP üstü · EMA 9 > 21 · 15 dk %2.0
+Hedef (gösterim) 6.88 (%+2) · Stop 6.55 (%-2.95) · takip eden stop
+2026-12-02 11:56:19 🔻 ACDC: fiyat stopun altında (3.75 ≤ 3.76) — piyasadan satıldı.
+2026-12-02 11:56:19 🔒 BSIN: stop kâra geçti (1.34, girişe göre %+0.05)
+2026-12-02 11:56:19 🎯 BSIN: tepe 1.34 · stop 1.35 (girişe göre %+0.75)
+2026-12-02 11:56:19 🎯 BYND: tepe 6.75 · stop 6.55 (girişe göre %-2.96)
+2026-12-02 11:56:19 🎯 ENTX: tepe 3.91 · stop 3.89 (girişe göre %+1.04)
+2026-12-02 11:56:19 🎯 JMIA: tepe 3.58 · stop 3.47 (girişe göre %-3.07)
+2026-12-02 11:56:19 🎯 OCGN: tepe 0.8859 · stop 0.8597 (girişe göre %-2.96)
+2026-12-02 11:56:19 📡 Finnhub: bağlı, 50 hisse, 1916 işlem alındı
+2026-12-02 11:56:27 🔻 SATILDI: ACDC 2038 adet @ 3.75 $ (%+0,00)
+Giriş: 3.75 $
+📈 Alımdan bu yana en yüksek: 3.75 $ (%+0,00)
+2026-12-02 11:56:29 ⏳ BSIN: maliyetin altına düştü (1.33), maliyet fiyatına (1.35) limit satış bekliyor
+2026-12-02 11:56:29 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.33, %-0.75
+2026-12-02 11:56:29 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.64, %-1.63
+2026-12-02 11:56:29 📂 BYND: 1153 adet, giriş 6.75, şimdi 6.72, %-0.46
+2026-12-02 11:56:29 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.91, %+1.56
+2026-12-02 11:56:29 📂 JMIA: 2132 adet, giriş 3.58, şimdi 3.58, %-0.01
+2026-12-02 11:56:29 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:56:29 📂 OCGN: 8725 adet, giriş 0.89, şimdi 0.89, %-0.09
+2026-12-02 11:56:29 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.96
+2026-12-02 11:56:29 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.40
+2026-12-02 11:56:47 📂 BSIN: 5746 adet, giriş 1.34, şimdi 1.34, %+0.00
+2026-12-02 11:56:47 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.64, %-1.63
+2026-12-02 11:56:47 📂 BYND: 1153 adet, giriş 6.75, şimdi 6.71, %-0.57
+2026-12-02 11:56:47 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.91, %+1.56
+2026-12-02 11:56:47 📂 JMIA: 2132 adet, giriş 3.58, şimdi 3.58, %-0.01
+2026-12-02 11:56:47 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.47
+2026-12-02 11:56:47 📂 OCGN: 8725 adet, giriş 0.89, şimdi 0.88, %-0.29
+2026-12-02 11:56:47 📂 ORBS: 12616 adet, giriş 0.59, şimdi 0.59, %-0.96
+2026-12-02 11:56:47 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
