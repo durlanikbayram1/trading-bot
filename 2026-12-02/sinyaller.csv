@@ -370,3 +370,8 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-02 13:16:07,JMIA,3.65,9.2,1.81,15.87,100,"Hacim 9,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 2029 adet @ 3.6
 2026-12-02 13:16:07,NUVB,4.72,13.5,1.39,7.88,100,"Hacim 13,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
 2026-12-02 13:16:07,PLTD,4.66,4.5,0.65,-1.27,51,"Hacim 4,5x",pozisyon yeri dolu
+2026-12-02 13:18:07,JMIA,3.65,9.2,1.81,15.87,100,"Hacim 9,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-02 13:18:07,NUVB,4.72,13.5,1.39,7.88,100,"Hacim 13,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1569 adet @ 4.74
+2026-12-02 13:18:07,PLTD,4.66,4.5,0.65,-1.27,51,"Hacim 4,5x",ALINDI 1589 adet @ 4.66
+2026-12-02 13:20:07,NUVB,4.7,4.9,0.75,7.31,83,"Hacim 4,9x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 13:22:07,NUVB,4.7,4.9,0.75,7.31,83,"Hacim 4,9x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
