@@ -563,3 +563,18 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-02 14:30:08,LUCD,0.5625,3.3,1.9,17.19,80,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-02 14:30:08,CHRS,0.5361,15.5,0.56,17.03,79,"Hacim 15,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-02 14:30:08,ALT,1.69,3.2,0.6,9.74,79,"Hacim 3,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-02 14:32:07,PLUG,1.19,6.6,0.85,2.59,86,"Hacim 6,6x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-02 14:32:07,WEST,8.15,12.9,0.74,11.95,83,"Hacim 12,9x · VWAP üstü · EMA 9 > 21",ALINDI 909 adet @ 8.16
+2026-12-02 14:32:07,LUCD,0.5625,3.3,1.9,17.19,80,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",ALINDI 13173 adet @ 0.5602
+2026-12-02 14:32:07,CHRS,0.5361,15.5,0.56,17.03,79,"Hacim 15,5x · VWAP üstü · EMA 9 > 21",ALINDI 13821 adet @ 0.5304
+2026-12-02 14:32:07,ALT,1.69,3.2,0.6,9.74,79,"Hacim 3,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-02 14:34:07,PLUG,1.19,6.6,0.85,2.59,86,"Hacim 6,6x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-02 14:34:07,WEST,8.15,12.9,0.74,11.95,83,"Hacim 12,9x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-02 14:34:07,LUCD,0.5625,3.3,1.9,17.19,80,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-02 14:34:07,CHRS,0.5361,15.5,0.56,17.03,79,"Hacim 15,5x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-02 14:34:07,ALT,1.69,3.2,0.6,9.74,79,"Hacim 3,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 4371 adet @ 1.7
+2026-12-02 14:36:08,BTQ,2.58,7.4,3.83,24.7,90,"Hacim 7,4x · VWAP üstü · EMA 9 > 21",ALINDI 2861 adet @ 2.65
+2026-12-02 14:36:08,LAES,2.97,21.6,1.37,34.39,90,"Hacim 21,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 14:36:08,RXST,6.83,3.2,4.6,14.9,89,"Hacim 3,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-02 14:36:08,CHRS,0.5361,15.5,0.56,17.03,79,"Hacim 15,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 14:36:08,RC,0.6221,7.7,0.58,16.74,79,"Hacim 7,7x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
