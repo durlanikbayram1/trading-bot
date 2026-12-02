@@ -3,3 +3,226 @@
 2026-12-02 08:46:53 💼 Hesap: 77,655 $   Bugün: %+0.00   Gün içi işlem: sınırsız
 2026-12-02 08:46:53 🔒 Piyasa kapalı. Sonraki açılış: 2026-12-02 09:30 (NY)
 2026-12-02 08:46:57 🌎 Tüm piyasa: 12701 hisse tarandı, 99 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-02 11:03:49 📡 Finnhub anlık veri akışı başlatıldı (sadece kayıt).
+2026-12-02 11:03:49    Telegram okunamadı: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-02 11:03:49 🤖 BOT ÇALIŞTI  2026-12-02 11:03 (New York)  ·  otomatik işlem: AÇIK
+2026-12-02 11:03:49 💼 Hesap: 77,655 $   Bugün: %+0.00   Gün içi işlem: sınırsız
+2026-12-02 11:03:51 🌎 Tüm piyasa: 12701 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-02 11:03:53 🔍 Tarama: 88 hisse, 8 AL sinyali, 30 izlemede.
+2026-12-02 11:03:55 ✅ ALINDI: ASPI 3733 adet ~2.11 $ (≈7876.63 $)
+Hacim 22,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %4.51
+Hedef (gösterim) 2.15 (%+2) · Stop 2.05 (%-2.95) · takip eden stop
+2026-12-02 11:03:57 ✅ ALINDI: WYFI 816 adet ~9.58 $ (≈7817.28 $)
+Hacim 3,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.98
+Hedef (gösterim) 9.77 (%+2) · Stop 9.3 (%-2.95) · takip eden stop
+2026-12-02 11:03:59 ✅ ALINDI: OCGN 9174 adet ~0.8556 $ (≈7849.27 $)
+Hacim 10,3x · VWAP üstü · EMA 9 > 21 · 15 dk %1.23
+Hedef (gösterim) 0.8727 (%+2) · Stop 0.8303 (%-2.95) · takip eden stop
+2026-12-02 11:04:02 ✅ ALINDI: RBBN 5795 adet ~1.37 $ (≈7939.15 $)
+Hacim 9,8x · VWAP üstü · EMA 9 > 21 · 15 dk %1.89
+Hedef (gösterim) 1.4 (%+2) · Stop 1.33 (%-2.95) · takip eden stop
+2026-12-02 11:04:08 ✅ ALINDI: SANA 2715 adet ~2.93 $ (≈7954.95 $)
+Hacim 5,3x · VWAP üstü · EMA 9 > 21 · 15 dk %1.42
+Hedef (gösterim) 2.99 (%+2) · Stop 2.84 (%-2.95) · takip eden stop
+2026-12-02 11:04:10 ✅ ALINDI: NWL 1109 adet ~7.0 $ (≈7763.00 $)
+Hacim 4,2x · VWAP üstü · EMA 9 > 21 · 15 dk %1.38
+Hedef (gösterim) 7.14 (%+2) · Stop 6.79 (%-2.95) · takip eden stop
+2026-12-02 11:04:12 ✅ ALINDI: TLRY 3645 adet ~2.16 $ (≈7873.20 $)
+Hacim 4,0x · VWAP üstü · EMA 9 > 21 · 15 dk %1.91
+Hedef (gösterim) 2.2 (%+2) · Stop 2.1 (%-2.95) · takip eden stop
+2026-12-02 11:04:16 ✅ ALINDI: RLMD 2115 adet ~3.67 $ (≈7762.05 $)
+Hacim 3,1x · VWAP üstü · EMA 9 > 21 · 15 dk %1.38
+Hedef (gösterim) 3.74 (%+2) · Stop 3.56 (%-2.95) · takip eden stop
+2026-12-02 11:04:16 🎯 ASPI: tepe 2.11 · stop 2.04 (girişe göre %-3.32)
+2026-12-02 11:04:16 🎯 NWL: tepe 7.0 · stop 6.79 (girişe göre %-3.00)
+2026-12-02 11:04:16 🎯 OCGN: tepe 0.8556 · stop 0.8303 (girişe göre %-2.96)
+2026-12-02 11:04:16 🎯 RBBN: tepe 1.37 · stop 1.32 (girişe göre %-3.65)
+2026-12-02 11:04:16 🎯 RLMD: tepe 3.67 · stop 3.56 (girişe göre %-3.00)
+2026-12-02 11:04:16 🎯 SANA: tepe 2.93 · stop 2.84 (girişe göre %-3.07)
+2026-12-02 11:04:16 🎯 TLRY: tepe 2.16 · stop 2.09 (girişe göre %-3.24)
+2026-12-02 11:04:16 🎯 WYFI: tepe 9.58 · stop 9.29 (girişe göre %-3.03)
+2026-12-02 11:04:16 📡 Finnhub: bağlı, 50 hisse, 0 işlem alındı
+2026-12-02 11:04:19 📂 ASPI: 3733 adet, giriş 2.11, şimdi 2.10, %-0.24
+2026-12-02 11:04:19 📂 NWL: 1109 adet, giriş 7.00, şimdi 6.96, %-0.55
+2026-12-02 11:04:19 📂 OCGN: 9174 adet, giriş 0.86, şimdi 0.85, %-0.50
+2026-12-02 11:04:19 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.37, %-0.20
+2026-12-02 11:04:19 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:04:19 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.92, %-0.17
+2026-12-02 11:04:19 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.46
+2026-12-02 11:04:19 📂 WYFI: 816 adet, giriş 9.58, şimdi 9.54, %-0.47
+2026-12-02 11:04:39 📂 ASPI: 3733 adet, giriş 2.11, şimdi 2.10, %-0.47
+2026-12-02 11:04:39 📂 NWL: 1109 adet, giriş 7.00, şimdi 6.97, %-0.36
+2026-12-02 11:04:39 📂 OCGN: 9174 adet, giriş 0.86, şimdi 0.85, %-0.46
+2026-12-02 11:04:39 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.37, %-0.20
+2026-12-02 11:04:39 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:04:39 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.92, %-0.30
+2026-12-02 11:04:39 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.16, %+0.00
+2026-12-02 11:04:39 📂 WYFI: 816 adet, giriş 9.58, şimdi 9.57, %-0.11
+2026-12-02 11:04:59 🎯 OCGN: tepe 0.8557 · stop 0.8304 (girişe göre %-2.95)
+2026-12-02 11:04:59 📂 ASPI: 3733 adet, giriş 2.11, şimdi 2.10, %-0.71
+2026-12-02 11:04:59 📂 NWL: 1109 adet, giriş 7.00, şimdi 6.97, %-0.36
+2026-12-02 11:04:59 📂 OCGN: 9174 adet, giriş 0.86, şimdi 0.86, %+0.01
+2026-12-02 11:04:59 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.37, %-0.20
+2026-12-02 11:04:59 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.66, %-0.27
+2026-12-02 11:04:59 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.92, %-0.17
+2026-12-02 11:04:59 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.16, %+0.00
+2026-12-02 11:04:59 📂 WYFI: 816 adet, giriş 9.58, şimdi 9.57, %-0.10
+2026-12-02 11:05:19 🎯 OCGN: tepe 0.8558 · stop 0.8305 (girişe göre %-2.93)
+2026-12-02 11:05:19 🔒 WYFI: stop kâra geçti (9.58, girişe göre %+0.05)
+2026-12-02 11:05:19 🎯 WYFI: tepe 9.59 · stop 9.59 (girişe göre %+0.10)
+2026-12-02 11:05:19 📂 ASPI: 3733 adet, giriş 2.11, şimdi 2.10, %-0.71
+2026-12-02 11:05:19 📂 NWL: 1109 adet, giriş 7.00, şimdi 6.97, %-0.36
+2026-12-02 11:05:19 📂 OCGN: 9174 adet, giriş 0.86, şimdi 0.86, %+0.02
+2026-12-02 11:05:19 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.37, %-0.20
+2026-12-02 11:05:19 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:05:19 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.92, %-0.17
+2026-12-02 11:05:19 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.23
+2026-12-02 11:05:19 📂 WYFI: 816 adet, giriş 9.58, şimdi 9.59, %+0.05
+2026-12-02 11:05:39 🔒 OCGN: stop kâra geçti (0.856, girişe göre %+0.05)
+2026-12-02 11:05:40 🎯 OCGN: tepe 0.8574 · stop 0.8561 (girişe göre %+0.06)
+2026-12-02 11:05:40 📂 ASPI: 3733 adet, giriş 2.11, şimdi 2.10, %-0.71
+2026-12-02 11:05:40 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.00, %-0.07
+2026-12-02 11:05:40 📂 OCGN: 9174 adet, giriş 0.86, şimdi 0.86, %+0.21
+2026-12-02 11:05:40 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.37, %-0.20
+2026-12-02 11:05:40 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:05:40 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.92, %-0.34
+2026-12-02 11:05:40 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.23
+2026-12-02 11:05:40 📂 WYFI: 816 adet, giriş 9.58, şimdi 9.60, %+0.21
+2026-12-02 11:05:59 🤖 BOT ÇALIŞTI  2026-12-02 11:05 (New York)  ·  otomatik işlem: AÇIK
+2026-12-02 11:05:59 💼 Hesap: 77,526 $   Bugün: %-0.17   Gün içi işlem: sınırsız
+2026-12-02 11:05:59 💰 SATILDI: WYFI 816 adet @ 9.60 $ (%+0,21)
+Giriş: 9.58 $
+2026-12-02 11:05:59 💰 SATILDI: OCGN 9174 adet @ 0.86 $ (%+0,07)
+Giriş: 0.86 $
+📈 Alımdan bu yana en yüksek: 0.86 $ (%+0,00)
+2026-12-02 11:05:59 🔒 NWL: stop kâra geçti (7.0, girişe göre %+0.05)
+2026-12-02 11:06:00 🎯 NWL: tepe 7.03 · stop 7.01 (girişe göre %+0.14)
+2026-12-02 11:06:00 📂 ASPI: 3733 adet, giriş 2.11, şimdi 2.11, %+0.00
+2026-12-02 11:06:00 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.03, %+0.43
+2026-12-02 11:06:00 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.37, %-0.20
+2026-12-02 11:06:00 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:06:00 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.91, %-0.68
+2026-12-02 11:06:00 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.46
+2026-12-02 11:06:02 🌎 Tüm piyasa: 12701 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-02 11:06:04 🔍 Tarama: 88 hisse, 6 AL sinyali, 29 izlemede.
+2026-12-02 11:06:08 ✅ ALINDI: SECZ 1037 adet ~7.5 $ (≈7777.50 $)
+Hacim 4,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.54
+Hedef (gösterim) 7.65 (%+2) · Stop 7.28 (%-2.95) · takip eden stop
+2026-12-02 11:06:10 ✅ ALINDI: LAES 3151 adet ~2.48 $ (≈7814.48 $)
+Hacim 9,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %5.57
+Hedef (gösterim) 2.53 (%+2) · Stop 2.41 (%-2.95) · takip eden stop
+2026-12-02 11:06:12 ✅ ALINDI: IRWD 1224 adet ~6.33 $ (≈7746.28 $)
+Hacim 32,4x · VWAP üstü · EMA 9 > 21 · 15 dk %1.52
+Hedef (gösterim) 6.46 (%+2) · Stop 6.14 (%-2.95) · takip eden stop
+2026-12-02 11:06:14 ✅ ALINDI: MARA 1106 adet ~6.34 $ (≈7012.04 $)
+Hacim 3,8x · VWAP üstü · EMA 9 > 21 · 15 dk %0.87
+Hedef (gösterim) 6.47 (%+2) · Stop 6.15 (%-2.95) · takip eden stop
+2026-12-02 11:06:14 🎯 IRWD: tepe 6.33 · stop 6.14 (girişe göre %-2.98)
+2026-12-02 11:06:14 🎯 LAES: tepe 2.48 · stop 2.4 (girişe göre %-3.23)
+2026-12-02 11:06:14 🎯 MARA: tepe 6.34 · stop 6.15 (girişe göre %-3.00)
+2026-12-02 11:06:14 🎯 SECZ: tepe 7.5 · stop 7.27 (girişe göre %-3.07)
+2026-12-02 11:06:14 📡 Finnhub: bağlı, 50 hisse, 76 işlem alındı
+2026-12-02 11:06:19 📂 ASPI: 3733 adet, giriş 2.11, şimdi 2.11, %-0.01
+2026-12-02 11:06:19 📂 IRWD: 1224 adet, giriş 6.33, şimdi 6.32, %-0.22
+2026-12-02 11:06:19 📂 LAES: 3151 adet, giriş 2.48, şimdi 2.48, %-0.13
+2026-12-02 11:06:19 📂 MARA: 1106 adet, giriş 6.34, şimdi 6.33, %-0.08
+2026-12-02 11:06:19 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.02, %+0.32
+2026-12-02 11:06:19 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.37, %-0.20
+2026-12-02 11:06:19 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:06:19 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.92, %-0.51
+2026-12-02 11:06:19 📂 SECZ: 1037 adet, giriş 7.50, şimdi 7.47, %-0.40
+2026-12-02 11:06:19 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.23
+2026-12-02 11:06:39 📂 ASPI: 3733 adet, giriş 2.11, şimdi 2.11, %+0.00
+2026-12-02 11:06:39 📂 IRWD: 1224 adet, giriş 6.33, şimdi 6.33, %-0.06
+2026-12-02 11:06:39 📂 LAES: 3151 adet, giriş 2.48, şimdi 2.46, %-0.60
+2026-12-02 11:06:39 📂 MARA: 1106 adet, giriş 6.34, şimdi 6.32, %-0.29
+2026-12-02 11:06:39 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.03, %+0.36
+2026-12-02 11:06:39 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.37, %-0.20
+2026-12-02 11:06:39 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:06:39 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.91, %-0.68
+2026-12-02 11:06:39 📂 SECZ: 1037 adet, giriş 7.50, şimdi 7.46, %-0.60
+2026-12-02 11:06:39 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.46
+2026-12-02 11:06:59 🔒 ASPI: stop kâra geçti (2.11, girişe göre %+0.05)
+2026-12-02 11:06:59 🎯 ASPI: tepe 2.12 · stop 2.12 (girişe göre %+0.47)
+2026-12-02 11:06:59 📂 ASPI: 3733 adet, giriş 2.11, şimdi 2.13, %+0.95
+2026-12-02 11:06:59 📂 IRWD: 1224 adet, giriş 6.33, şimdi 6.33, %-0.06
+2026-12-02 11:06:59 📂 LAES: 3151 adet, giriş 2.48, şimdi 2.47, %-0.27
+2026-12-02 11:06:59 📂 MARA: 1106 adet, giriş 6.34, şimdi 6.34, %-0.00
+2026-12-02 11:06:59 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.03, %+0.36
+2026-12-02 11:06:59 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.36, %-0.36
+2026-12-02 11:06:59 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:06:59 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.90, %-1.20
+2026-12-02 11:06:59 📂 SECZ: 1037 adet, giriş 7.50, şimdi 7.46, %-0.60
+2026-12-02 11:06:59 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.23
+2026-12-02 11:07:26 💰 SATILDI: ASPI 3733 adet @ 2.12 $ (%+0,47)
+Giriş: 2.11 $
+📈 Alımdan bu yana en yüksek: 2.12 $ (%+0,47)
+2026-12-02 11:07:26 🔒 MARA: stop kâra geçti (6.34, girişe göre %+0.05)
+2026-12-02 11:07:26 🎯 MARA: tepe 6.36 · stop 6.35 (girişe göre %+0.16)
+2026-12-02 11:07:26 📂 IRWD: 1224 adet, giriş 6.33, şimdi 6.33, %-0.06
+2026-12-02 11:07:26 📂 LAES: 3151 adet, giriş 2.48, şimdi 2.47, %-0.29
+2026-12-02 11:07:26 📂 MARA: 1106 adet, giriş 6.34, şimdi 6.36, %+0.24
+2026-12-02 11:07:26 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.04, %+0.64
+2026-12-02 11:07:26 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.36, %-0.73
+2026-12-02 11:07:26 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:07:26 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.90, %-1.06
+2026-12-02 11:07:26 📂 SECZ: 1037 adet, giriş 7.50, şimdi 7.49, %-0.20
+2026-12-02 11:07:26 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.46
+2026-12-02 11:07:39 🔒 IRWD: stop kâra geçti (6.33, girişe göre %+0.05)
+2026-12-02 11:07:39 🎯 IRWD: tepe 6.33 · stop 6.34 (girişe göre %+0.18)
+2026-12-02 11:07:39 📂 IRWD: 1224 adet, giriş 6.33, şimdi 6.33, %+0.10
+2026-12-02 11:07:39 📂 LAES: 3151 adet, giriş 2.48, şimdi 2.47, %-0.33
+2026-12-02 11:07:39 📂 MARA: 1106 adet, giriş 6.34, şimdi 6.36, %+0.24
+2026-12-02 11:07:39 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.05, %+0.79
+2026-12-02 11:07:39 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.36, %-0.36
+2026-12-02 11:07:39 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:07:39 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.90, %-1.02
+2026-12-02 11:07:39 📂 SECZ: 1037 adet, giriş 7.50, şimdi 7.49, %-0.20
+2026-12-02 11:07:39 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.46
+2026-12-02 11:07:59 🤖 BOT ÇALIŞTI  2026-12-02 11:07 (New York)  ·  otomatik işlem: AÇIK
+2026-12-02 11:07:59 💼 Hesap: 77,510 $   Bugün: %-0.19   Gün içi işlem: sınırsız
+2026-12-02 11:07:59 💰 SATILDI: MARA 1106 adet @ 6.35 $ (%+0,16)
+Giriş: 6.34 $
+2026-12-02 11:07:59 🔻 IRWD: fiyat stopun altında (6.33 ≤ 6.34) — piyasadan satıldı.
+2026-12-02 11:07:59 📂 IRWD: 1224 adet, giriş 6.33, şimdi 6.33, %+0.10
+2026-12-02 11:07:59 📂 LAES: 3151 adet, giriş 2.48, şimdi 2.44, %-1.48
+2026-12-02 11:07:59 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.05, %+0.79
+2026-12-02 11:07:59 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.36, %-0.36
+2026-12-02 11:07:59 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:07:59 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.90, %-1.20
+2026-12-02 11:07:59 📂 SECZ: 1037 adet, giriş 7.50, şimdi 7.49, %-0.20
+2026-12-02 11:07:59 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.23
+2026-12-02 11:08:00 🌎 Tüm piyasa: 12701 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-02 11:08:02 🔍 Tarama: 88 hisse, 6 AL sinyali, 30 izlemede.
+2026-12-02 11:08:04 ✅ ALINDI: METC 1069 adet ~7.28 $ (≈7782.32 $)
+Hacim 5,8x · VWAP üstü · EMA 9 > 21 · 15 dk %0.55
+Hedef (gösterim) 7.43 (%+2) · Stop 7.07 (%-2.95) · takip eden stop
+2026-12-02 11:08:04 🎯 METC: tepe 7.28 · stop 7.06 (girişe göre %-3.02)
+2026-12-02 11:08:04 📡 Finnhub: bağlı, 50 hisse, 146 işlem alındı
+2026-12-02 11:08:19 💰 SATILDI: IRWD 1224 adet @ 6.33 $ (%+0,02)
+Giriş: 6.33 $
+📈 Alımdan bu yana en yüksek: 6.33 $ (%+0,10)
+2026-12-02 11:08:19 📂 LAES: 3151 adet, giriş 2.48, şimdi 2.44, %-1.41
+2026-12-02 11:08:19 📂 METC: 1069 adet, giriş 7.28, şimdi 7.27, %-0.14
+2026-12-02 11:08:19 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.05, %+0.79
+2026-12-02 11:08:19 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.36, %-0.36
+2026-12-02 11:08:19 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:08:19 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.90, %-1.20
+2026-12-02 11:08:19 📂 SECZ: 1037 adet, giriş 7.50, şimdi 7.49, %-0.20
+2026-12-02 11:08:19 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.16, %+0.00
+2026-12-02 11:08:39 📂 LAES: 3151 adet, giriş 2.48, şimdi 2.45, %-1.23
+2026-12-02 11:08:39 📂 METC: 1069 adet, giriş 7.28, şimdi 7.28, %+0.00
+2026-12-02 11:08:39 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.05, %+0.73
+2026-12-02 11:08:39 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.36, %-0.36
+2026-12-02 11:08:39 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:08:39 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.90, %-1.20
+2026-12-02 11:08:39 📂 SECZ: 1037 adet, giriş 7.50, şimdi 7.49, %-0.13
+2026-12-02 11:08:39 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.23
+2026-12-02 11:08:59 📂 LAES: 3151 adet, giriş 2.48, şimdi 2.44, %-1.41
+2026-12-02 11:08:59 📂 METC: 1069 adet, giriş 7.28, şimdi 7.28, %+0.00
+2026-12-02 11:08:59 📂 NWL: 1109 adet, giriş 7.00, şimdi 7.06, %+0.84
+2026-12-02 11:08:59 📂 RBBN: 5795 adet, giriş 1.37, şimdi 1.36, %-0.61
+2026-12-02 11:08:59 📂 RLMD: 2115 adet, giriş 3.67, şimdi 3.67, %-0.14
+2026-12-02 11:08:59 📂 SANA: 2715 adet, giriş 2.93, şimdi 2.89, %-1.36
+2026-12-02 11:08:59 📂 SECZ: 1037 adet, giriş 7.50, şimdi 7.49, %-0.13
+2026-12-02 11:08:59 📂 TLRY: 3645 adet, giriş 2.16, şimdi 2.15, %-0.23
