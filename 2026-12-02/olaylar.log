@@ -1542,3 +1542,221 @@ Hedef (gösterim) 0.5412 (%+2) · Stop 0.5149 (%-2.95) · takip eden stop
 2026-12-02 11:46:23 🎯 AESI: tepe 6.59 · stop 6.39 (girişe göre %-3.03)
 2026-12-02 11:46:23 🎯 CHRS: tepe 0.5306 · stop 0.5149 (girişe göre %-2.96)
 2026-12-02 11:46:23 📡 Finnhub: bağlı, 50 hisse, 1703 işlem alındı
+2026-12-02 11:46:28 📂 AESI: 1154 adet, giriş 6.59, şimdi 6.59, %-0.06
+2026-12-02 11:46:28 📂 ASPI: 3587 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:46:28 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %-0.09
+2026-12-02 11:46:28 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.16, %-2.26
+2026-12-02 11:46:28 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.54, %-0.29
+2026-12-02 11:46:28 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.72, %+0.00
+2026-12-02 11:46:28 📂 POET: 1699 adet, giriş 4.53, şimdi 4.51, %-0.33
+2026-12-02 11:46:28 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.46, %-1.60
+2026-12-02 11:46:28 📂 VITL: 866 adet, giriş 8.84, şimdi 8.91, %+0.79
+2026-12-02 11:46:28 📂 XNDU: 2844 adet, giriş 2.70, şimdi 2.70, %-0.00
+2026-12-02 11:46:47 🔒 AESI: stop kâra geçti (6.59, girişe göre %+0.05)
+2026-12-02 11:46:49 🎯 AESI: tepe 6.6 · stop 6.6 (girişe göre %+0.15)
+2026-12-02 11:46:49 🔒 XNDU: stop kâra geçti (2.7, girişe göre %+0.05)
+2026-12-02 11:46:49 🎯 XNDU: tepe 2.71 · stop 2.71 (girişe göre %+0.37)
+2026-12-02 11:46:49 📂 AESI: 1154 adet, giriş 6.59, şimdi 6.61, %+0.24
+2026-12-02 11:46:49 📂 ASPI: 3587 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:46:49 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %-0.06
+2026-12-02 11:46:49 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.17, %-1.81
+2026-12-02 11:46:49 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.54, %-0.29
+2026-12-02 11:46:49 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.72, %+0.00
+2026-12-02 11:46:49 📂 POET: 1699 adet, giriş 4.53, şimdi 4.51, %-0.40
+2026-12-02 11:46:49 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.46, %-1.60
+2026-12-02 11:46:49 📂 VITL: 866 adet, giriş 8.84, şimdi 8.91, %+0.79
+2026-12-02 11:46:49 📂 XNDU: 2844 adet, giriş 2.70, şimdi 2.71, %+0.18
+2026-12-02 11:47:09 ⏳ XNDU: maliyetin altına düştü (2.7), maliyet fiyatına (2.71) limit satış bekliyor
+2026-12-02 11:47:09 📂 AESI: 1154 adet, giriş 6.59, şimdi 6.60, %+0.17
+2026-12-02 11:47:09 📂 ASPI: 3587 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:47:09 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %-0.06
+2026-12-02 11:47:09 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.17, %-2.04
+2026-12-02 11:47:09 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.54, %-0.42
+2026-12-02 11:47:09 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.72, %-0.29
+2026-12-02 11:47:09 📂 POET: 1699 adet, giriş 4.53, şimdi 4.51, %-0.33
+2026-12-02 11:47:09 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.45, %-2.00
+2026-12-02 11:47:09 📂 VITL: 866 adet, giriş 8.84, şimdi 8.91, %+0.79
+2026-12-02 11:47:09 📂 XNDU: 2844 adet, giriş 2.70, şimdi 2.70, %+0.00
+2026-12-02 11:47:29 ⏳ AESI: maliyetin altına düştü (6.59), maliyet fiyatına (6.6) limit satış bekliyor
+2026-12-02 11:47:29 🔒 ASPI: stop kâra geçti (2.13, girişe göre %+0.05)
+2026-12-02 11:47:29 🎯 ASPI: tepe 2.14 · stop 2.14 (girişe göre %+0.47)
+2026-12-02 11:47:29 🔻 XNDU: fiyat stopun altında (2.71 ≤ 2.71) — piyasadan satıldı.
+2026-12-02 11:47:29 📂 AESI: 1154 adet, giriş 6.59, şimdi 6.59, %+0.00
+2026-12-02 11:47:29 📂 ASPI: 3587 adet, giriş 2.13, şimdi 2.14, %+0.47
+2026-12-02 11:47:29 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %-0.04
+2026-12-02 11:47:29 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.17, %-1.58
+2026-12-02 11:47:29 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.54, %-0.42
+2026-12-02 11:47:29 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.72, %-0.29
+2026-12-02 11:47:29 📂 POET: 1699 adet, giriş 4.53, şimdi 4.52, %-0.22
+2026-12-02 11:47:29 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.46, %-1.80
+2026-12-02 11:47:29 📂 VITL: 866 adet, giriş 8.84, şimdi 8.91, %+0.79
+2026-12-02 11:47:29 📂 XNDU: 2844 adet, giriş 2.70, şimdi 2.71, %+0.37
+2026-12-02 11:47:47 🔻 SATILDI: XNDU 2844 adet @ 2.70 $ (%+0,00)
+Giriş: 2.70 $
+📈 Alımdan bu yana en yüksek: 2.70 $ (%+0,00)
+2026-12-02 11:47:47 🔻 ASPI: fiyat stopun altında (2.14 ≤ 2.14) — piyasadan satıldı.
+2026-12-02 11:47:48 📂 AESI: 1154 adet, giriş 6.59, şimdi 6.58, %-0.15
+2026-12-02 11:47:48 📂 ASPI: 3587 adet, giriş 2.13, şimdi 2.14, %+0.47
+2026-12-02 11:47:48 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %-0.04
+2026-12-02 11:47:48 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.18, %-1.36
+2026-12-02 11:47:48 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.54, %-0.42
+2026-12-02 11:47:48 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.72, %-0.07
+2026-12-02 11:47:48 📂 POET: 1699 adet, giriş 4.53, şimdi 4.52, %-0.22
+2026-12-02 11:47:48 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.46, %-1.80
+2026-12-02 11:47:48 📂 VITL: 866 adet, giriş 8.84, şimdi 8.91, %+0.79
+2026-12-02 11:48:07 🤖 BOT ÇALIŞTI  2026-12-02 11:48 (New York)  ·  otomatik işlem: AÇIK
+2026-12-02 11:48:07 💼 Hesap: 76,484 $   Bugün: %-1.51   Gün içi işlem: sınırsız
+2026-12-02 11:48:07 🔻 SATILDI: ASPI 3587 adet @ 2.13 $ (%+0,00)
+Giriş: 2.13 $
+📈 Alımdan bu yana en yüksek: 2.14 $ (%+0,47)
+2026-12-02 11:48:07 📂 AESI: 1154 adet, giriş 6.59, şimdi 6.59, %+0.00
+2026-12-02 11:48:07 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %-0.04
+2026-12-02 11:48:07 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.18, %-1.36
+2026-12-02 11:48:07 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.54, %-0.32
+2026-12-02 11:48:07 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.72, %-0.14
+2026-12-02 11:48:07 📂 POET: 1699 adet, giriş 4.53, şimdi 4.51, %-0.33
+2026-12-02 11:48:07 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.45, %-2.00
+2026-12-02 11:48:07 📂 VITL: 866 adet, giriş 8.84, şimdi 8.91, %+0.79
+2026-12-02 11:48:09 🌎 Tüm piyasa: 12701 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-02 11:48:11 🔍 Tarama: 93 hisse, 7 AL sinyali, 24 izlemede.
+2026-12-02 11:48:15 ✅ ALINDI: XNDU 2843 adet ~2.71 $ (≈7704.53 $)
+Hacim 5,3x · VWAP üstü · EMA 9 > 21 · 15 dk %0.75
+Hedef (gösterim) 2.76 (%+2) · Stop 2.63 (%-2.95) · takip eden stop
+2026-12-02 11:48:19 ✅ ALINDI: ENTX 1991 adet ~3.85 $ (≈7665.35 $)
+Hacim 3,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %0.66
+Hedef (gösterim) 3.93 (%+2) · Stop 3.74 (%-2.95) · takip eden stop
+2026-12-02 11:48:19 🎯 ENTX: tepe 3.85 · stop 3.73 (girişe göre %-3.12)
+2026-12-02 11:48:19 🎯 XNDU: tepe 2.71 · stop 2.63 (girişe göre %-2.95)
+2026-12-02 11:48:19 📡 Finnhub: bağlı, 50 hisse, 1734 işlem alındı
+2026-12-02 11:48:27 💰 SATILDI: AESI 1154 adet @ 6.61 $ (%+0,34)
+Giriş: 6.59 $
+📈 Alımdan bu yana en yüksek: 6.59 $ (%+0,00)
+2026-12-02 11:48:28 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %-0.07
+2026-12-02 11:48:28 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.84, %-0.26
+2026-12-02 11:48:28 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.19, %-1.13
+2026-12-02 11:48:28 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.54, %-0.28
+2026-12-02 11:48:28 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.72, %+0.00
+2026-12-02 11:48:28 📂 POET: 1699 adet, giriş 4.53, şimdi 4.51, %-0.33
+2026-12-02 11:48:28 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.45, %-2.00
+2026-12-02 11:48:28 📂 VITL: 866 adet, giriş 8.84, şimdi 8.91, %+0.79
+2026-12-02 11:48:28 📂 XNDU: 2843 adet, giriş 2.71, şimdi 2.70, %-0.37
+2026-12-02 11:48:47    Telegram okunamadı: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-02 11:48:48 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %-0.07
+2026-12-02 11:48:48 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.84, %-0.26
+2026-12-02 11:48:48 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.19, %-0.91
+2026-12-02 11:48:48 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.55, %-0.02
+2026-12-02 11:48:48 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.72, %+0.00
+2026-12-02 11:48:48 📂 POET: 1699 adet, giriş 4.53, şimdi 4.51, %-0.33
+2026-12-02 11:48:48 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.40
+2026-12-02 11:48:48 📂 VITL: 866 adet, giriş 8.84, şimdi 8.91, %+0.79
+2026-12-02 11:48:48 📂 XNDU: 2843 adet, giriş 2.71, şimdi 2.70, %-0.37
+2026-12-02 11:49:07 🔒 CHRS: stop kâra geçti (0.5309, girişe göre %+0.05)
+2026-12-02 11:49:07 🎯 CHRS: tepe 0.5321 · stop 0.5309 (girişe göre %+0.06)
+2026-12-02 11:49:07 🎯 VITL: tepe 8.93 · stop 8.9 (girişe göre %+0.68)
+2026-12-02 11:49:07 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %+0.28
+2026-12-02 11:49:07 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.83, %-0.52
+2026-12-02 11:49:07 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.19, %-0.91
+2026-12-02 11:49:07 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.54, %-0.14
+2026-12-02 11:49:07 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.72, %-0.12
+2026-12-02 11:49:07 📂 POET: 1699 adet, giriş 4.53, şimdi 4.52, %-0.22
+2026-12-02 11:49:07 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.40
+2026-12-02 11:49:07 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
+2026-12-02 11:49:07 📂 XNDU: 2843 adet, giriş 2.71, şimdi 2.70, %-0.37
+2026-12-02 11:49:27 🔒 KEEL: stop kâra geçti (1.72, girişe göre %+0.05)
+2026-12-02 11:49:29 🎯 KEEL: tepe 1.73 · stop 1.73 (girişe göre %+0.58)
+2026-12-02 11:49:29 🎯 VITL: tepe 8.95 · stop 8.91 (girişe göre %+0.79)
+2026-12-02 11:49:29 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %+0.13
+2026-12-02 11:49:29 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.83, %-0.52
+2026-12-02 11:49:29 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.19, %-1.13
+2026-12-02 11:49:29 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.54, %-0.14
+2026-12-02 11:49:29 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.73, %+0.29
+2026-12-02 11:49:29 📂 POET: 1699 adet, giriş 4.53, şimdi 4.53, %-0.02
+2026-12-02 11:49:29 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.40
+2026-12-02 11:49:29 📂 VITL: 866 adet, giriş 8.84, şimdi 8.95, %+1.19
+2026-12-02 11:49:29 📂 XNDU: 2843 adet, giriş 2.71, şimdi 2.70, %-0.37
+2026-12-02 11:49:47 🔻 KEEL: fiyat stopun altında (1.73 ≤ 1.73) — piyasadan satıldı.
+2026-12-02 11:49:47 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %+0.06
+2026-12-02 11:49:47 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.84, %-0.26
+2026-12-02 11:49:47 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.16, %-2.26
+2026-12-02 11:49:47 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.55, %+0.00
+2026-12-02 11:49:47 📂 KEEL: 4338 adet, giriş 1.72, şimdi 1.73, %+0.29
+2026-12-02 11:49:47 📂 POET: 1699 adet, giriş 4.53, şimdi 4.52, %-0.22
+2026-12-02 11:49:47 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.40
+2026-12-02 11:49:47 📂 VITL: 866 adet, giriş 8.84, şimdi 8.94, %+1.13
+2026-12-02 11:49:47 📂 XNDU: 2843 adet, giriş 2.71, şimdi 2.71, %-0.18
+2026-12-02 11:50:07 🤖 BOT ÇALIŞTI  2026-12-02 11:50 (New York)  ·  otomatik işlem: AÇIK
+2026-12-02 11:50:07 💼 Hesap: 76,430 $   Bugün: %-1.58   Gün içi işlem: sınırsız
+2026-12-02 11:50:07 🔻 SATILDI: KEEL 4338 adet @ 1.72 $ (%+0,00)
+Giriş: 1.72 $
+📈 Alımdan bu yana en yüksek: 1.72 $ (%+0,00)
+2026-12-02 11:50:09 ⏳ CHRS: maliyetin altına düştü (0.5308), maliyet fiyatına (0.5309) limit satış bekliyor
+2026-12-02 11:50:09 🛑 IPSC: son çare stop (2.14) — piyasadan satıldı.
+2026-12-02 11:50:09 🔒 JMIA: stop kâra geçti (3.55, girişe göre %+0.05)
+2026-12-02 11:50:09 🎯 JMIA: tepe 3.57 · stop 3.56 (girişe göre %+0.28)
+2026-12-02 11:50:09 📂 CHRS: 14419 adet, giriş 0.53, şimdi 0.53, %+0.04
+2026-12-02 11:50:09 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.84, %-0.26
+2026-12-02 11:50:09 📂 IPSC: 3465 adet, giriş 2.21, şimdi 2.13, %-3.39
+2026-12-02 11:50:09 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.57, %+0.56
+2026-12-02 11:50:09 📂 POET: 1699 adet, giriş 4.53, şimdi 4.53, %-0.11
+2026-12-02 11:50:09 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:50:09 📂 VITL: 866 adet, giriş 8.84, şimdi 8.94, %+1.13
+2026-12-02 11:50:09 📂 XNDU: 2843 adet, giriş 2.71, şimdi 2.71, %-0.18
+2026-12-02 11:50:10 🌎 Tüm piyasa: 12701 hisse tarandı, 94 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-02 11:50:13 🔍 Tarama: 93 hisse, 6 AL sinyali, 29 izlemede.
+2026-12-02 11:50:15 ✅ ALINDI: LXRX 3605 adet ~2.13 $ (≈7678.65 $)
+Hacim 12,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.43
+Hedef (gösterim) 2.17 (%+2) · Stop 2.07 (%-2.95) · takip eden stop
+2026-12-02 11:50:19 ✅ ALINDI: BTBT 11429 adet ~0.6552 $ (≈7488.28 $)
+Hacim 33,7x · VWAP üstü · EMA 9 > 21 · 15 dk %1.12
+Hedef (gösterim) 0.6683 (%+2) · Stop 0.6359 (%-2.95) · takip eden stop
+2026-12-02 11:50:19 🎯 BTBT: tepe 0.6552 · stop 0.6358 (girişe göre %-2.96)
+2026-12-02 11:50:19 🎯 LXRX: tepe 2.13 · stop 2.06 (girişe göre %-3.29)
+2026-12-02 11:50:19 📡 Finnhub: bağlı, 50 hisse, 1772 işlem alındı
+2026-12-02 11:50:27 🔻 SATILDI: IPSC 3465 adet @ 2.13 $ (%-3,62)
+Giriş: 2.21 $
+📈 Alımdan bu yana en yüksek: 2.21 $ (%+0,23)
+2026-12-02 11:50:27 💰 SATILDI: CHRS 14419 adet @ 0.53 $ (%+0,06)
+Giriş: 0.53 $
+📈 Alımdan bu yana en yüksek: 0.53 $ (%+0,06)
+2026-12-02 11:50:27 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.49
+2026-12-02 11:50:27 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.84, %-0.26
+2026-12-02 11:50:27 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.57, %+0.56
+2026-12-02 11:50:27 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:50:27 📂 POET: 1699 adet, giriş 4.53, şimdi 4.53, %-0.11
+2026-12-02 11:50:27 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:50:27 📂 VITL: 866 adet, giriş 8.84, şimdi 8.94, %+1.13
+2026-12-02 11:50:27 📂 XNDU: 2843 adet, giriş 2.71, şimdi 2.71, %-0.18
+2026-12-02 11:50:47 🔒 POET: stop kâra geçti (4.53, girişe göre %+0.05)
+2026-12-02 11:50:47 🎯 POET: tepe 4.54 · stop 4.54 (girişe göre %+0.22)
+2026-12-02 11:50:47 🔒 XNDU: stop kâra geçti (2.71, girişe göre %+0.05)
+2026-12-02 11:50:47 🎯 XNDU: tepe 2.71 · stop 2.72 (girişe göre %+0.37)
+2026-12-02 11:50:48 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.52
+2026-12-02 11:50:48 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.84, %-0.26
+2026-12-02 11:50:48 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.57, %+0.56
+2026-12-02 11:50:48 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:50:48 📂 POET: 1699 adet, giriş 4.53, şimdi 4.54, %+0.11
+2026-12-02 11:50:48 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:50:48 📂 VITL: 866 adet, giriş 8.84, şimdi 8.94, %+1.13
+2026-12-02 11:50:48 📂 XNDU: 2843 adet, giriş 2.71, şimdi 2.71, %+0.18
+2026-12-02 11:51:07 🔻 POET: fiyat stopun altında (4.54 ≤ 4.54) — piyasadan satıldı.
+2026-12-02 11:51:07 🔻 XNDU: fiyat stopun altında (2.72 ≤ 2.72) — piyasadan satıldı.
+2026-12-02 11:51:07 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.53
+2026-12-02 11:51:07 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.84, %-0.26
+2026-12-02 11:51:07 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.57, %+0.56
+2026-12-02 11:51:07 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.13, %+0.00
+2026-12-02 11:51:07 📂 POET: 1699 adet, giriş 4.53, şimdi 4.54, %+0.22
+2026-12-02 11:51:07 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:51:07 📂 VITL: 866 adet, giriş 8.84, şimdi 8.94, %+1.07
+2026-12-02 11:51:07 📂 XNDU: 2843 adet, giriş 2.71, şimdi 2.72, %+0.37
+2026-12-02 11:51:27 🔻 SATILDI: POET 1699 adet @ 4.53 $ (%+0,00)
+Giriş: 4.53 $
+📈 Alımdan bu yana en yüksek: 4.54 $ (%+0,22)
+2026-12-02 11:51:27 🔻 SATILDI: XNDU 2843 adet @ 2.71 $ (%+0,00)
+Giriş: 2.71 $
+📈 Alımdan bu yana en yüksek: 2.71 $ (%+0,18)
+2026-12-02 11:51:27 📂 BTBT: 11429 adet, giriş 0.66, şimdi 0.65, %-0.58
+2026-12-02 11:51:27 📂 ENTX: 1991 adet, giriş 3.85, şimdi 3.84, %-0.26
+2026-12-02 11:51:27 📂 JMIA: 2174 adet, giriş 3.55, şimdi 3.57, %+0.56
+2026-12-02 11:51:27 📂 LXRX: 3605 adet, giriş 2.13, şimdi 2.12, %-0.24
+2026-12-02 11:51:27 📂 SHMD: 3093 adet, giriş 2.50, şimdi 2.44, %-2.20
+2026-12-02 11:51:27 📂 VITL: 866 adet, giriş 8.84, şimdi 8.93, %+1.02
