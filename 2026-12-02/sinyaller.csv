@@ -339,3 +339,14 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-02 13:00:08,TWG,3.6,12.3,3.75,132.26,90,"Hacim 12,3x · VWAP üstü · EMA 9 > 21",ALINDI 2068 adet @ 3.72
 2026-12-02 13:00:08,ZURA,1.06,3.7,0.95,8.17,82,"Hacim 3,7x · VWAP üstü · EMA 9 > 21",ALINDI 6488 adet @ 1.07
 2026-12-02 13:00:08,BBD,2.69,3.3,0.56,-1.65,54,"Hacim 3,3x · VWAP üstü",pozisyon yeri dolu
+2026-12-02 13:02:07,TWG,3.6,12.3,3.75,132.26,90,"Hacim 12,3x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-02 13:02:07,ZURA,1.06,3.7,0.95,8.17,82,"Hacim 3,7x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-02 13:02:07,BBD,2.69,3.3,0.56,-1.65,54,"Hacim 3,3x · VWAP üstü",ALINDI 2761 adet @ 2.69
+2026-12-02 13:04:07,TWG,3.6,12.3,3.75,132.26,90,"Hacim 12,3x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-02 13:04:07,ZURA,1.06,3.7,0.95,8.17,82,"Hacim 3,7x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-02 13:04:07,BBD,2.69,3.3,0.56,-1.65,54,"Hacim 3,3x · VWAP üstü",zaten elde / emri var
+2026-12-02 13:06:07,JMIA,3.6,4.1,1.12,14.44,87,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",ALINDI 2062 adet @ 3.62
+2026-12-02 13:06:07,BLDP,1.3,6.4,0.78,7.44,84,"Hacim 6,4x · VWAP üstü · EMA 9 > 21",ALINDI 5396 adet @ 1.3
+2026-12-02 13:06:07,ASPI,2.21,6.6,0.68,38.24,82,"Hacim 6,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 13:06:07,NWL,6.99,4.1,0.58,19.08,76,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 13:06:07,IRWD,6.24,3.7,0.73,15.25,61,"Hacim 3,7x · VWAP üstü",pozisyon yeri dolu
