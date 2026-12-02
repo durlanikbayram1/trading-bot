@@ -359,3 +359,14 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-02 13:10:07,LAES,2.54,3.4,1.19,15.16,81,"Hacim 3,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-02 13:10:07,GRAB,2.83,3.6,0.71,-0.18,75,"Hacim 3,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-02 13:10:07,CORD,3.04,6.8,2.01,-5.0,60,"Hacim 6,8x",pozisyon yeri dolu
+2026-12-02 13:12:07,NUVB,4.71,6.1,1.51,7.65,100,"Hacim 6,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-02 13:12:07,LAES,2.54,3.4,1.19,15.16,81,"Hacim 3,4x · VWAP üstü · EMA 9 > 21",ALINDI 2921 adet @ 2.58
+2026-12-02 13:12:07,GRAB,2.83,3.6,0.71,-0.18,75,"Hacim 3,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 13:12:07,CORD,3.04,6.8,2.01,-5.0,60,"Hacim 6,8x",pozisyon yeri dolu
+2026-12-02 13:14:07,NUVB,4.71,6.1,1.51,7.65,100,"Hacim 6,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-02 13:14:07,LAES,2.54,3.4,1.19,15.16,81,"Hacim 3,4x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-02 13:14:07,GRAB,2.83,3.6,0.71,-0.18,75,"Hacim 3,6x · VWAP üstü · EMA 9 > 21",ALINDI 2620 adet @ 2.84
+2026-12-02 13:14:07,CORD,3.04,6.8,2.01,-5.0,60,"Hacim 6,8x",ALINDI 2421 adet @ 3.06
+2026-12-02 13:16:07,JMIA,3.65,9.2,1.81,15.87,100,"Hacim 9,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 2029 adet @ 3.6
+2026-12-02 13:16:07,NUVB,4.72,13.5,1.39,7.88,100,"Hacim 13,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-02 13:16:07,PLTD,4.66,4.5,0.65,-1.27,51,"Hacim 4,5x",pozisyon yeri dolu
