@@ -51,3 +51,23 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-02 11:18:06,POET,4.53,4.1,1.23,-0.22,86,"Hacim 4,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-02 11:18:06,JMIA,3.54,3.2,1.72,12.54,80,"Hacim 3,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-02 11:18:06,TLRY,2.15,3.5,0.94,6.7,80,"Hacim 3,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:20:07,NWL,7.17,20.5,2.72,22.06,100,"Hacim 20,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-02 11:20:07,IPSC,2.2,9.4,1.85,11.39,90,"Hacim 9,4x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:20:07,PALI,1.32,4.5,1.15,8.61,90,"Hacim 4,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:20:07,BYND,6.12,10.6,5.79,10.96,90,"Hacim 10,6x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:20:07,SHMD,2.5,4.0,0.6,14.91,76,"Hacim 4,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:20:07,BSIN,1.31,21.6,1.55,24.17,75,"Hacim 21,6x · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:22:06,NWL,7.17,20.5,2.72,22.06,100,"Hacim 20,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1063 adet @ 7.07
+2026-12-02 11:22:06,IPSC,2.2,9.4,1.85,11.39,90,"Hacim 9,4x · VWAP üstü · EMA 9 > 21",ALINDI 3465 adet @ 2.21
+2026-12-02 11:22:06,BYND,6.12,10.6,5.79,10.96,90,"Hacim 10,6x · VWAP üstü · EMA 9 > 21",ALINDI 1245 adet @ 6.25
+2026-12-02 11:22:06,TE,1.5,5.0,1.35,4.51,90,"Hacim 5,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:22:06,PALI,1.32,4.5,1.15,8.61,90,"Hacim 4,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:22:06,SHMD,2.5,4.0,0.6,14.91,76,"Hacim 4,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:22:06,BSIN,1.31,21.6,1.55,24.17,75,"Hacim 21,6x · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:24:06,NWL,7.17,20.5,2.72,22.06,100,"Hacim 20,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-02 11:24:06,BYND,6.12,10.6,5.79,10.96,90,"Hacim 10,6x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-02 11:24:06,IPSC,2.2,9.4,1.85,11.39,90,"Hacim 9,4x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-02 11:24:06,PALI,1.32,4.5,1.15,8.61,90,"Hacim 4,5x · VWAP üstü · EMA 9 > 21",ALINDI 5773 adet @ 1.32
+2026-12-02 11:24:06,TE,1.5,5.0,1.35,4.51,90,"Hacim 5,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:24:06,SHMD,2.5,4.0,0.6,14.91,76,"Hacim 4,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-02 11:24:06,BSIN,1.31,21.6,1.55,24.17,75,"Hacim 21,6x · EMA 9 > 21",pozisyon yeri dolu
