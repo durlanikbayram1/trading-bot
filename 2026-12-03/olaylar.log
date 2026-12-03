@@ -2613,3 +2613,219 @@ Hedef (gösterim) 9.56 (%+2) · Stop 9.09 (%-2.95) · takip eden stop
 2026-12-03 11:02:12 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.86
 2026-12-03 11:02:12 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.46
 2026-12-03 11:02:12 📂 VITL: 785 adet, giriş 9.23, şimdi 9.10, %-1.41
+2026-12-03 11:02:32 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.63, %-1.49
+2026-12-03 11:02:32 📂 AUR: 1777 adet, giriş 4.04, şimdi 4.04, %-0.12
+2026-12-03 11:02:32 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.36, %-0.11
+2026-12-03 11:02:32 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.42
+2026-12-03 11:02:32 📂 CYPH: 3356 adet, giriş 2.17, şimdi 2.17, %+0.23
+2026-12-03 11:02:32 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.50, %-0.09
+2026-12-03 11:02:32 📂 NOK: 870 adet, giriş 8.34, şimdi 8.34, %-0.06
+2026-12-03 11:02:32 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.86
+2026-12-03 11:02:32 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.39
+2026-12-03 11:02:32 📂 VITL: 785 adet, giriş 9.23, şimdi 9.10, %-1.41
+2026-12-03 11:02:51 🔒 CYPH: stop kâra geçti (2.17, girişe göre %+0.05)
+2026-12-03 11:02:52 🎯 CYPH: tepe 2.17 · stop 2.18 (girişe göre %+0.46)
+2026-12-03 11:02:52 🔒 NOK: stop kâra geçti (8.34, girişe göre %+0.05)
+2026-12-03 11:02:52 🎯 NOK: tepe 8.35 · stop 8.35 (girişe göre %+0.12)
+2026-12-03 11:02:52 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.63, %-1.63
+2026-12-03 11:02:52 📂 AUR: 1777 adet, giriş 4.04, şimdi 4.04, %-0.00
+2026-12-03 11:02:52 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.36, %-0.11
+2026-12-03 11:02:52 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.48
+2026-12-03 11:02:52 📂 CYPH: 3356 adet, giriş 2.17, şimdi 2.18, %+0.45
+2026-12-03 11:02:52 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.49, %-0.18
+2026-12-03 11:02:52 📂 NOK: 870 adet, giriş 8.34, şimdi 8.34, %+0.01
+2026-12-03 11:02:52 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.93
+2026-12-03 11:02:52 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.33
+2026-12-03 11:02:52 📂 VITL: 785 adet, giriş 9.23, şimdi 9.10, %-1.41
+2026-12-03 11:03:11 🔒 BLZE: stop kâra geçti (9.37, girişe göre %+0.05)
+2026-12-03 11:03:11 🎯 BLZE: tepe 9.4 · stop 9.38 (girişe göre %+0.11)
+2026-12-03 11:03:12 🔻 CYPH: fiyat stopun altında (2.18 ≤ 2.18) — piyasadan satıldı.
+2026-12-03 11:03:12 🔻 NOK: fiyat stopun altında (8.35 ≤ 8.35) — piyasadan satıldı.
+2026-12-03 11:03:13 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.63, %-1.49
+2026-12-03 11:03:13 📂 AUR: 1777 adet, giriş 4.04, şimdi 4.04, %+0.00
+2026-12-03 11:03:13 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.40, %+0.32
+2026-12-03 11:03:13 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.30, %-0.61
+2026-12-03 11:03:13 📂 CYPH: 56 adet, giriş 2.17, şimdi 2.19, %+0.69
+2026-12-03 11:03:13 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.49, %-0.18
+2026-12-03 11:03:13 📂 NOK: 870 adet, giriş 8.34, şimdi 8.35, %+0.12
+2026-12-03 11:03:13 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-1.16
+2026-12-03 11:03:13 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.31
+2026-12-03 11:03:13 📂 VITL: 785 adet, giriş 9.23, şimdi 9.10, %-1.41
+2026-12-03 11:03:31 🤖 BOT ÇALIŞTI  2026-12-03 11:03 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 11:03:31 💼 Hesap: 71,806 $   Bugün: %-2.59   Gün içi işlem: sınırsız
+2026-12-03 11:03:31 💰 SATILDI: CYPH 3206 adet @ 2.18 $ (%+0,46)
+Giriş: 2.17 $
+📈 Alımdan bu yana en yüksek: 2.17 $ (%+0,23)
+2026-12-03 11:03:31 💰 SATILDI: NOK 870 adet @ 8.35 $ (%+0,12)
+Giriş: 8.34 $
+📈 Alımdan bu yana en yüksek: 8.34 $ (%+0,00)
+2026-12-03 11:03:31 💰 SATILDI: CYPH 150 adet @ 2.18 $ (%+0,46)
+Giriş: 2.17 $
+📈 Alımdan bu yana en yüksek: 2.17 $ (%+0,23)
+2026-12-03 11:03:31 🔒 AUR: stop kâra geçti (4.04, girişe göre %+0.05)
+2026-12-03 11:03:31 🎯 AUR: tepe 4.05 · stop 4.05 (girişe göre %+0.25)
+2026-12-03 11:03:32 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.63, %-1.49
+2026-12-03 11:03:32 📂 AUR: 1777 adet, giriş 4.04, şimdi 4.05, %+0.24
+2026-12-03 11:03:32 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.40, %+0.37
+2026-12-03 11:03:32 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.55
+2026-12-03 11:03:32 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.49, %-0.27
+2026-12-03 11:03:32 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.91
+2026-12-03 11:03:32 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.25
+2026-12-03 11:03:32 📂 VITL: 785 adet, giriş 9.23, şimdi 9.10, %-1.41
+2026-12-03 11:03:35 🌎 Tüm piyasa: 12723 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 11:03:39 🔍 Tarama: 90 hisse, 6 AL sinyali, 43 izlemede.
+2026-12-03 11:03:42 ✅ ALINDI: INLF 3452 adet ~2.11 $ (≈7283.72 $)
+Hacim 14,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %8.9
+Hedef (gösterim) 2.15 (%+2) · Stop 2.05 (%-2.95) · takip eden stop
+2026-12-03 11:03:44 ✅ ALINDI: FRMI 2493 adet ~2.9 $ (≈7229.70 $)
+Hacim 7,7x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %5.29
+Hedef (gösterim) 2.96 (%+2) · Stop 2.81 (%-2.95) · takip eden stop
+2026-12-03 11:03:44 🔻 AUR: fiyat stopun altında (4.04 ≤ 4.05) — piyasadan satıldı.
+2026-12-03 11:03:44 🎯 FRMI: tepe 2.9 · stop 2.81 (girişe göre %-3.10)
+2026-12-03 11:03:45 🎯 INLF: tepe 2.11 · stop 2.04 (girişe göre %-3.32)
+2026-12-03 11:03:45 📡 Finnhub: bağlı, 50 hisse, 4846 işlem alındı
+2026-12-03 11:03:51 🔻 SATILDI: AUR 1777 adet @ 4.04 $ (%+0,00)
+Giriş: 4.04 $
+📈 Alımdan bu yana en yüksek: 4.04 $ (%-0,12)
+2026-12-03 11:03:51 🔒 FRMI: stop kâra geçti (2.9, girişe göre %+0.05)
+2026-12-03 11:03:51 🎯 FRMI: tepe 2.9 · stop 2.91 (girişe göre %+0.34)
+2026-12-03 11:03:52 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.63, %-1.49
+2026-12-03 11:03:52 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.40, %+0.37
+2026-12-03 11:03:52 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.55
+2026-12-03 11:03:52 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.90, %+0.17
+2026-12-03 11:03:52 📂 INLF: 3452 adet, giriş 2.11, şimdi 2.10, %-0.46
+2026-12-03 11:03:52 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.48, %-0.36
+2026-12-03 11:03:52 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-2.23
+2026-12-03 11:03:52 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.25
+2026-12-03 11:03:52 📂 VITL: 785 adet, giriş 9.23, şimdi 9.10, %-1.41
+2026-12-03 11:04:12 ⏳ FRMI: maliyetin altına düştü (2.9), maliyet fiyatına (2.91) limit satış bekliyor
+2026-12-03 11:04:12 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.64, %-1.35
+2026-12-03 11:04:12 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.40, %+0.37
+2026-12-03 11:04:12 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.30, %-0.61
+2026-12-03 11:04:12 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.90, %+0.13
+2026-12-03 11:04:12 📂 INLF: 3452 adet, giriş 2.11, şimdi 2.10, %-0.24
+2026-12-03 11:04:12 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.49, %-0.27
+2026-12-03 11:04:12 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-2.21
+2026-12-03 11:04:12 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.25
+2026-12-03 11:04:12 📂 VITL: 785 adet, giriş 9.23, şimdi 9.14, %-0.92
+2026-12-03 11:04:32 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.65, %-1.22
+2026-12-03 11:04:32 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.49, %+1.33
+2026-12-03 11:04:32 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.30, %-0.61
+2026-12-03 11:04:32 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.89, %-0.34
+2026-12-03 11:04:32 📂 INLF: 3452 adet, giriş 2.11, şimdi 2.10, %-0.43
+2026-12-03 11:04:32 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.49, %-0.27
+2026-12-03 11:04:32 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-2.14
+2026-12-03 11:04:32 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.25
+2026-12-03 11:04:32 📂 VITL: 785 adet, giriş 9.23, şimdi 9.12, %-1.19
+2026-12-03 11:04:51 🎯 BLZE: tepe 9.49 · stop 9.45 (girişe göre %+0.85)
+2026-12-03 11:04:52 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.65, %-1.22
+2026-12-03 11:04:52 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.49, %+1.27
+2026-12-03 11:04:52 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.30, %-0.61
+2026-12-03 11:04:52 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.88, %-0.52
+2026-12-03 11:04:52 📂 INLF: 3452 adet, giriş 2.11, şimdi 2.10, %-0.47
+2026-12-03 11:04:52 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.47, %-0.46
+2026-12-03 11:04:52 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-2.14
+2026-12-03 11:04:52 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.25
+2026-12-03 11:04:52 📂 VITL: 785 adet, giriş 9.23, şimdi 9.12, %-1.19
+2026-12-03 11:05:11 🎯 BLZE: tepe 9.5 · stop 9.46 (girişe göre %+0.96)
+2026-12-03 11:05:12 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.64, %-1.35
+2026-12-03 11:05:12 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.50, %+1.39
+2026-12-03 11:05:12 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.55
+2026-12-03 11:05:12 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.89, %-0.42
+2026-12-03 11:05:12 📂 INLF: 3452 adet, giriş 2.11, şimdi 2.10, %-0.47
+2026-12-03 11:05:12 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.47, %-0.46
+2026-12-03 11:05:12 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-2.23
+2026-12-03 11:05:12 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.25
+2026-12-03 11:05:12 📂 VITL: 785 adet, giriş 9.23, şimdi 9.13, %-1.08
+2026-12-03 11:05:31 🤖 BOT ÇALIŞTI  2026-12-03 11:05 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 11:05:31 💼 Hesap: 71,761 $   Bugün: %-2.66   Gün içi işlem: sınırsız
+2026-12-03 11:05:32 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.65, %-1.22
+2026-12-03 11:05:32 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.51, %+1.49
+2026-12-03 11:05:32 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.30, %-0.61
+2026-12-03 11:05:32 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.88, %-0.52
+2026-12-03 11:05:32 📂 INLF: 3452 adet, giriş 2.11, şimdi 2.10, %-0.29
+2026-12-03 11:05:32 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.47, %-0.46
+2026-12-03 11:05:32 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-2.23
+2026-12-03 11:05:32 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.11
+2026-12-03 11:05:32 📂 VITL: 785 adet, giriş 9.23, şimdi 9.13, %-1.03
+2026-12-03 11:05:35 🌎 Tüm piyasa: 12723 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 11:05:39 🔍 Tarama: 90 hisse, 9 AL sinyali, 49 izlemede.
+2026-12-03 11:05:42 ✅ ALINDI: PLUG 5606 adet ~1.29 $ (≈7231.74 $)
+Hacim 4,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.58
+Hedef (gösterim) 1.32 (%+2) · Stop 1.25 (%-2.95) · takip eden stop
+2026-12-03 11:05:42 🎯 BLZE: tepe 9.52 · stop 9.47 (girişe göre %+1.07)
+2026-12-03 11:05:43 🎯 PLUG: tepe 1.29 · stop 1.25 (girişe göre %-3.10)
+2026-12-03 11:05:43 📡 Finnhub: bağlı, 50 hisse, 4954 işlem alındı
+2026-12-03 11:05:52 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.64, %-1.35
+2026-12-03 11:05:52 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.50, %+1.39
+2026-12-03 11:05:52 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.30, %-0.61
+2026-12-03 11:05:52 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.88, %-0.52
+2026-12-03 11:05:52 📂 INLF: 3452 adet, giriş 2.11, şimdi 2.11, %+0.00
+2026-12-03 11:05:52 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.47, %-0.46
+2026-12-03 11:05:52 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-2.23
+2026-12-03 11:05:52 📂 PLUG: 5606 adet, giriş 1.29, şimdi 1.29, %+0.00
+2026-12-03 11:05:52 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.02
+2026-12-03 11:05:52 📂 VITL: 785 adet, giriş 9.23, şimdi 9.15, %-0.87
+2026-12-03 11:06:11 🔒 INLF: stop kâra geçti (2.14, girişe göre %+1.34)
+2026-12-03 11:06:13 🔻 INLF: fiyat stopun altında (2.12 ≤ 2.14) — piyasadan satıldı.
+2026-12-03 11:06:14 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.64, %-1.35
+2026-12-03 11:06:14 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.52, %+1.55
+2026-12-03 11:06:14 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.30, %-0.61
+2026-12-03 11:06:14 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.88, %-0.52
+2026-12-03 11:06:14 📂 INLF: 3452 adet, giriş 2.11, şimdi 2.15, %+1.90
+2026-12-03 11:06:14 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.47, %-0.55
+2026-12-03 11:06:14 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-1.87
+2026-12-03 11:06:14 📂 PLUG: 5606 adet, giriş 1.29, şimdi 1.28, %-0.39
+2026-12-03 11:06:14 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.02
+2026-12-03 11:06:14 📂 VITL: 785 adet, giriş 9.23, şimdi 9.14, %-0.97
+2026-12-03 11:06:31 🔻 SATILDI: INLF 3452 adet @ 2.11 $ (%+0,00)
+Giriş: 2.11 $
+📈 Alımdan bu yana en yüksek: 2.15 $ (%+1,90)
+2026-12-03 11:06:32 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.63, %-1.49
+2026-12-03 11:06:32 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.48, %+1.17
+2026-12-03 11:06:32 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.42
+2026-12-03 11:06:32 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.88, %-0.65
+2026-12-03 11:06:32 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.46, %-0.64
+2026-12-03 11:06:32 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-2.21
+2026-12-03 11:06:32 📂 PLUG: 5606 adet, giriş 1.29, şimdi 1.29, %+0.00
+2026-12-03 11:06:32 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.02
+2026-12-03 11:06:32 📂 VITL: 785 adet, giriş 9.23, şimdi 9.13, %-1.08
+2026-12-03 11:06:52 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.63, %-1.49
+2026-12-03 11:06:52 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.48, %+1.17
+2026-12-03 11:06:52 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.28, %-0.36
+2026-12-03 11:06:52 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.89, %-0.35
+2026-12-03 11:06:52 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.46, %-0.64
+2026-12-03 11:06:52 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-1.96
+2026-12-03 11:06:52 📂 PLUG: 5606 adet, giriş 1.29, şimdi 1.29, %+0.00
+2026-12-03 11:06:52 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.02
+2026-12-03 11:06:52 📂 VITL: 785 adet, giriş 9.23, şimdi 9.13, %-1.08
+2026-12-03 11:07:12 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.63, %-1.63
+2026-12-03 11:07:12 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.48, %+1.17
+2026-12-03 11:07:12 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.42
+2026-12-03 11:07:12 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.89, %-0.42
+2026-12-03 11:07:12 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.46, %-0.64
+2026-12-03 11:07:12 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-1.96
+2026-12-03 11:07:12 📂 PLUG: 5606 adet, giriş 1.29, şimdi 1.28, %-0.39
+2026-12-03 11:07:12 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.02
+2026-12-03 11:07:12 📂 VITL: 785 adet, giriş 9.23, şimdi 9.13, %-1.08
+2026-12-03 11:07:31 🤖 BOT ÇALIŞTI  2026-12-03 11:07 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 11:07:31 💼 Hesap: 71,807 $   Bugün: %-2.59   Gün içi işlem: sınırsız
+2026-12-03 11:07:32 🔒 PLUG: stop kâra geçti (1.29, girişe göre %+0.05)
+2026-12-03 11:07:32 🎯 PLUG: tepe 1.29 · stop 1.3 (girişe göre %+0.78)
+2026-12-03 11:07:32 📂 ARDX: 1949 adet, giriş 3.69, şimdi 3.63, %-1.49
+2026-12-03 11:07:32 📂 BLZE: 769 adet, giriş 9.37, şimdi 9.49, %+1.28
+2026-12-03 11:07:32 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.28, %-0.30
+2026-12-03 11:07:32 📂 FRMI: 2493 adet, giriş 2.90, şimdi 2.88, %-0.69
+2026-12-03 11:07:32 📂 NABL: 1309 adet, giriş 5.50, şimdi 5.50, %-0.09
+2026-12-03 11:07:32 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.58, %-2.21
+2026-12-03 11:07:32 📂 PLUG: 5606 adet, giriş 1.29, şimdi 1.29, %+0.39
+2026-12-03 11:07:32 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.02
+2026-12-03 11:07:32 📂 VITL: 785 adet, giriş 9.23, şimdi 9.10, %-1.41
+2026-12-03 11:07:35 🌎 Tüm piyasa: 12723 hisse tarandı, 91 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 11:07:39 🔍 Tarama: 90 hisse, 7 AL sinyali, 51 izlemede.
+2026-12-03 11:07:42 ✅ ALINDI: RAM 1210 adet ~5.94 $ (≈7187.40 $)
+Hacim 5,2x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.49
+Hedef (gösterim) 6.06 (%+2) · Stop 5.76 (%-2.95) · takip eden stop
+2026-12-03 11:07:43 🔻 PLUG: fiyat stopun altında (1.29 ≤ 1.3) — piyasadan satıldı.
+2026-12-03 11:07:43 🎯 RAM: tepe 5.94 · stop 5.76 (girişe göre %-3.03)
+2026-12-03 11:07:43 📡 Finnhub: bağlı, 50 hisse, 5115 işlem alındı
