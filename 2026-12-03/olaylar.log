@@ -1512,3 +1512,188 @@ Giriş: 1.83 $
 2026-12-03 10:30:44 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.49, %+0.18
 2026-12-03 10:30:44 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.10
 2026-12-03 10:30:44 📂 VITL: 785 adet, giriş 9.23, şimdi 9.19, %-0.43
+2026-12-03 10:31:03 🔒 ACRS: stop kâra geçti (4.3, girişe göre %+0.05)
+2026-12-03 10:31:03 ⏳ ACRS: maliyetin altına düştü (4.3), maliyet fiyatına (4.31) limit satış bekliyor
+2026-12-03 10:31:03 🔒 ADTN: stop kâra geçti (5.66, girişe göre %+0.05)
+2026-12-03 10:31:03 🎯 ADTN: tepe 5.67 · stop 5.67 (girişe göre %+0.18)
+2026-12-03 10:31:04 ⏳ PSQL: maliyetin altına düştü (5.33), maliyet fiyatına (5.49) limit satış bekliyor
+2026-12-03 10:31:04 📂 ACRS: 1720 adet, giriş 4.30, şimdi 4.29, %-0.12
+2026-12-03 10:31:04 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.66, %+0.00
+2026-12-03 10:31:04 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.66, %-1.38
+2026-12-03 10:31:04 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.12
+2026-12-03 10:31:04 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.91, %+0.82
+2026-12-03 10:31:04 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.18
+2026-12-03 10:31:04 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.33, %-2.74
+2026-12-03 10:31:04 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.10
+2026-12-03 10:31:04 📂 VITL: 785 adet, giriş 9.23, şimdi 9.19, %-0.43
+2026-12-03 10:31:22 🤖 BOT ÇALIŞTI  2026-12-03 10:31 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 10:31:22 💼 Hesap: 72,382 $   Bugün: %-1.81   Gün içi işlem: sınırsız
+2026-12-03 10:31:23 ⏳ ADTN: maliyetin altına düştü (5.65), maliyet fiyatına (5.67) limit satış bekliyor
+2026-12-03 10:31:24 📂 ACRS: 1720 adet, giriş 4.30, şimdi 4.32, %+0.35
+2026-12-03 10:31:24 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.65, %-0.18
+2026-12-03 10:31:24 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.68, %-0.81
+2026-12-03 10:31:24 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.06
+2026-12-03 10:31:24 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.89, %+0.56
+2026-12-03 10:31:24 📂 NOK: 870 adet, giriş 8.34, şimdi 8.31, %-0.36
+2026-12-03 10:31:24 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.34, %-2.56
+2026-12-03 10:31:24 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.39
+2026-12-03 10:31:24 📂 VITL: 785 adet, giriş 9.23, şimdi 9.19, %-0.43
+2026-12-03 10:31:26 🌎 Tüm piyasa: 12723 hisse tarandı, 90 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 10:31:31 🔍 Tarama: 89 hisse, 15 AL sinyali, 36 izlemede.
+2026-12-03 10:31:35 ✅ ALINDI: OTLK 12173 adet ~0.5932 $ (≈7221.02 $)
+Hacim 7,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.59
+Hedef (gösterim) 0.6051 (%+2) · Stop 0.5757 (%-2.95) · takip eden stop
+2026-12-03 10:31:36 🎯 OTLK: tepe 0.5932 · stop 0.5756 (girişe göre %-2.97)
+2026-12-03 10:31:36 🛑 PSQL: son çare stop (5.32) — piyasadan satıldı.
+2026-12-03 10:31:36 📡 Finnhub: bağlı, 50 hisse, 3274 işlem alındı
+2026-12-03 10:31:42 💰 SATILDI: ACRS 1720 adet @ 4.31 $ (%+0,23)
+Giriş: 4.30 $
+📈 Alımdan bu yana en yüksek: 4.30 $ (%+0,12)
+2026-12-03 10:31:43 🔻 SATILDI: PSQL 1323 adet @ 5.23 $ (%-4,56)
+Giriş: 5.48 $
+📈 Alımdan bu yana en yüksek: 5.50 $ (%+0,36)
+2026-12-03 10:31:43 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.65, %-0.18
+2026-12-03 10:31:43 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.70, %-0.36
+2026-12-03 10:31:43 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.06
+2026-12-03 10:31:43 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.88, %+0.51
+2026-12-03 10:31:43 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.24
+2026-12-03 10:31:43 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %+0.00
+2026-12-03 10:31:43 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.42
+2026-12-03 10:31:43 📂 VITL: 785 adet, giriş 9.23, şimdi 9.19, %-0.43
+2026-12-03 10:32:04 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.66, %-0.09
+2026-12-03 10:32:04 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.71, %-0.14
+2026-12-03 10:32:04 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.28, %-0.30
+2026-12-03 10:32:04 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.91, %+0.82
+2026-12-03 10:32:04 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.24
+2026-12-03 10:32:04 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.02
+2026-12-03 10:32:04 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.56
+2026-12-03 10:32:04 📂 VITL: 785 adet, giriş 9.23, şimdi 9.19, %-0.43
+2026-12-03 10:32:23 🔻 ADTN: fiyat stopun altında (5.67 ≤ 5.67) — piyasadan satıldı.
+2026-12-03 10:32:24 📂 ADTN: 5 adet, giriş 5.66, şimdi 5.67, %+0.18
+2026-12-03 10:32:24 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.71, %-0.14
+2026-12-03 10:32:24 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.28, %-0.30
+2026-12-03 10:32:24 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.90, %+0.66
+2026-12-03 10:32:24 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.18
+2026-12-03 10:32:24 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.02
+2026-12-03 10:32:24 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.42
+2026-12-03 10:32:24 📂 VITL: 785 adet, giriş 9.23, şimdi 9.19, %-0.49
+2026-12-03 10:32:46 💰 SATILDI: ADTN 5 adet @ 5.67 $ (%+0,14)
+Giriş: 5.66 $
+📈 Alımdan bu yana en yüksek: 5.67 $ (%+0,18)
+2026-12-03 10:32:46 🎯 OTLK: tepe 0.5934 · stop 0.5758 (girişe göre %-2.93)
+2026-12-03 10:32:47 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.71, %-0.00
+2026-12-03 10:32:47 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.27, %-0.18
+2026-12-03 10:32:47 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.89, %+0.55
+2026-12-03 10:32:47 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.18
+2026-12-03 10:32:47 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %+0.03
+2026-12-03 10:32:47 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.42
+2026-12-03 10:32:47 📂 VITL: 785 adet, giriş 9.23, şimdi 9.18, %-0.54
+2026-12-03 10:33:04 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.71, %+0.00
+2026-12-03 10:33:04 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.28, %-0.36
+2026-12-03 10:33:04 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.96, %+1.27
+2026-12-03 10:33:04 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.24
+2026-12-03 10:33:04 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %+0.02
+2026-12-03 10:33:04 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.56
+2026-12-03 10:33:04 📂 VITL: 785 adet, giriş 9.23, şimdi 9.18, %-0.54
+2026-12-03 10:33:22 🤖 BOT ÇALIŞTI  2026-12-03 10:33 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 10:33:22 💼 Hesap: 72,303 $   Bugün: %-1.92   Gün içi işlem: sınırsız
+2026-12-03 10:33:23 🔻 ARDX: fiyat stopun altında (3.71 ≤ 3.72) — piyasadan satıldı.
+2026-12-03 10:33:24 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.71, %+0.14
+2026-12-03 10:33:24 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.55
+2026-12-03 10:33:24 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.92, %+0.87
+2026-12-03 10:33:24 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.24
+2026-12-03 10:33:24 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.67
+2026-12-03 10:33:24 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.44
+2026-12-03 10:33:24 📂 VITL: 785 adet, giriş 9.23, şimdi 9.18, %-0.54
+2026-12-03 10:33:26 🌎 Tüm piyasa: 12723 hisse tarandı, 88 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 10:33:30 🔍 Tarama: 87 hisse, 14 AL sinyali, 35 izlemede.
+2026-12-03 10:33:33 ✅ ALINDI: SLI 5784 adet ~1.26 $ (≈7287.84 $)
+Hacim 5,3x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %2.46
+Hedef (gösterim) 1.29 (%+2) · Stop 1.22 (%-2.95) · takip eden stop
+2026-12-03 10:33:37 ✅ ALINDI: QUBT 1164 adet ~6.26 $ (≈7286.64 $)
+Hacim 14,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %5.08
+Hedef (gösterim) 6.39 (%+2) · Stop 6.08 (%-2.95) · takip eden stop
+2026-12-03 10:33:39 ✅ ALINDI: XNDU 2273 adet ~3.15 $ (≈7159.95 $)
+Hacim 3,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %7.07
+Hedef (gösterim) 3.21 (%+2) · Stop 3.06 (%-2.95) · takip eden stop
+2026-12-03 10:33:40 🎯 QUBT: tepe 6.26 · stop 6.07 (girişe göre %-3.04)
+2026-12-03 10:33:40 🎯 SLI: tepe 1.26 · stop 1.22 (girişe göre %-3.17)
+2026-12-03 10:33:40 🎯 XNDU: tepe 3.15 · stop 3.05 (girişe göre %-3.17)
+2026-12-03 10:33:40 📡 Finnhub: bağlı, 50 hisse, 3411 işlem alındı
+2026-12-03 10:33:45    Telegram okunamadı: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 10:33:46 🔻 SATILDI: ARDX 1930 adet @ 3.71 $ (%+0,00)
+Giriş: 3.71 $
+📈 Alımdan bu yana en yüksek: 3.73 $ (%+0,40)
+2026-12-03 10:33:46 🔒 QUBT: stop kâra geçti (6.26, girişe göre %+0.05)
+2026-12-03 10:33:46 🎯 QUBT: tepe 6.27 · stop 6.27 (girişe göre %+0.16)
+2026-12-03 10:33:47 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.55
+2026-12-03 10:33:47 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.89, %+0.58
+2026-12-03 10:33:47 📂 NOK: 870 adet, giriş 8.34, şimdi 8.31, %-0.30
+2026-12-03 10:33:47 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.69
+2026-12-03 10:33:47 📂 QUBT: 1164 adet, giriş 6.26, şimdi 6.27, %+0.15
+2026-12-03 10:33:47 📂 SLI: 5784 adet, giriş 1.26, şimdi 1.26, %-0.39
+2026-12-03 10:33:47 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.46
+2026-12-03 10:33:47 📂 VITL: 785 adet, giriş 9.23, şimdi 9.16, %-0.70
+2026-12-03 10:33:47 📂 XNDU: 2273 adet, giriş 3.15, şimdi 3.15, %-0.16
+2026-12-03 10:34:06 💰 SATILDI: QUBT 1164 adet @ 6.27 $ (%+0,16)
+Giriş: 6.26 $
+2026-12-03 10:34:06 🎯 ETHU: tepe 9.97 · stop 9.93 (girişe göre %+0.97)
+2026-12-03 10:34:07 🔒 XNDU: stop kâra geçti (3.15, girişe göre %+0.05)
+2026-12-03 10:34:07 🎯 XNDU: tepe 3.16 · stop 3.16 (girişe göre %+0.32)
+2026-12-03 10:34:07 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.29, %-0.55
+2026-12-03 10:34:07 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.95, %+1.17
+2026-12-03 10:34:07 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.18
+2026-12-03 10:34:07 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.69
+2026-12-03 10:34:07 📂 SLI: 5784 adet, giriş 1.26, şimdi 1.25, %-0.40
+2026-12-03 10:34:07 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.46
+2026-12-03 10:34:07 📂 VITL: 785 adet, giriş 9.23, şimdi 9.16, %-0.70
+2026-12-03 10:34:07 📂 XNDU: 2273 adet, giriş 3.15, şimdi 3.16, %+0.28
+2026-12-03 10:34:26 💰 SATILDI: XNDU 2273 adet @ 3.16 $ (%+0,32)
+Giriş: 3.15 $
+2026-12-03 10:34:26 🎯 ETHU: tepe 9.98 · stop 9.94 (girişe göre %+1.07)
+2026-12-03 10:34:27 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.32, %-0.85
+2026-12-03 10:34:27 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.99, %+1.56
+2026-12-03 10:34:27 📂 NOK: 870 adet, giriş 8.34, şimdi 8.33, %-0.12
+2026-12-03 10:34:27 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.54
+2026-12-03 10:34:27 📂 SLI: 5784 adet, giriş 1.26, şimdi 1.25, %-0.40
+2026-12-03 10:34:27 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.36
+2026-12-03 10:34:27 📂 VITL: 785 adet, giriş 9.23, şimdi 9.16, %-0.70
+2026-12-03 10:34:46 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.31, %-0.79
+2026-12-03 10:34:46 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.99, %+1.63
+2026-12-03 10:34:46 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.18
+2026-12-03 10:34:46 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.54
+2026-12-03 10:34:46 📂 SLI: 5784 adet, giriş 1.26, şimdi 1.25, %-0.40
+2026-12-03 10:34:46 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.36
+2026-12-03 10:34:46 📂 VITL: 785 adet, giriş 9.23, şimdi 9.16, %-0.70
+2026-12-03 10:35:07 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.32, %-0.85
+2026-12-03 10:35:07 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.98, %+1.47
+2026-12-03 10:35:07 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.18
+2026-12-03 10:35:07 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.34
+2026-12-03 10:35:07 📂 SLI: 5784 adet, giriş 1.26, şimdi 1.25, %-0.40
+2026-12-03 10:35:07 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.44
+2026-12-03 10:35:07 📂 VITL: 785 adet, giriş 9.23, şimdi 9.16, %-0.76
+2026-12-03 10:35:24 🤖 BOT ÇALIŞTI  2026-12-03 10:35 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 10:35:24 💼 Hesap: 72,334 $   Bugün: %-1.88   Gün içi işlem: sınırsız
+2026-12-03 10:35:26 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.30, %-0.67
+2026-12-03 10:35:26 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.99, %+1.63
+2026-12-03 10:35:26 📂 NOK: 870 adet, giriş 8.34, şimdi 8.31, %-0.30
+2026-12-03 10:35:26 📂 OTLK: 12173 adet, giriş 0.59, şimdi 0.59, %-0.15
+2026-12-03 10:35:26 📂 SLI: 5784 adet, giriş 1.26, şimdi 1.25, %-0.40
+2026-12-03 10:35:26 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.40
+2026-12-03 10:35:26 📂 VITL: 785 adet, giriş 9.23, şimdi 9.16, %-0.76
+2026-12-03 10:35:28 🌎 Tüm piyasa: 12723 hisse tarandı, 90 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 10:35:33 🔍 Tarama: 89 hisse, 7 AL sinyali, 48 izlemede.
+2026-12-03 10:35:36 ✅ ALINDI: QUBT 1149 adet ~6.29 $ (≈7227.21 $)
+Hacim 7,3x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %4.66
+Hedef (gösterim) 6.42 (%+2) · Stop 6.1 (%-2.95) · takip eden stop
+2026-12-03 10:35:38 ✅ ALINDI: AGLT 807 adet ~8.9 $ (≈7182.30 $)
+Hacim 3,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %6.67
+Hedef (gösterim) 9.08 (%+2) · Stop 8.64 (%-2.95) · takip eden stop
+2026-12-03 10:35:44 ✅ ALINDI: ADTN 1277 adet ~5.67 $ (≈7240.59 $)
+Hacim 8,8x · VWAP üstü · EMA 9 > 21 · 15 dk %1.62
+Hedef (gösterim) 5.78 (%+2) · Stop 5.5 (%-2.95) · takip eden stop
+2026-12-03 10:35:44 🎯 ADTN: tepe 5.67 · stop 5.5 (girişe göre %-3.00)
+2026-12-03 10:35:44 🎯 AGLT: tepe 8.9 · stop 8.63 (girişe göre %-3.03)
+2026-12-03 10:35:45 🔻 ETHU: fiyat stopun altında (9.95 ≤ 9.95) — piyasadan satıldı.
+2026-12-03 10:35:45 🎯 QUBT: tepe 6.29 · stop 6.1 (girişe göre %-3.02)
+2026-12-03 10:35:45 📡 Finnhub: bağlı, 50 hisse, 3509 işlem alındı
