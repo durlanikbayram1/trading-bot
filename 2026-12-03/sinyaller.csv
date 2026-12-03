@@ -671,3 +671,11 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-03 13:50:38,QNC,1.89,5.2,2.72,31.25,90,"Hacim 5,2x · VWAP üstü · EMA 9 > 21",ALINDI 3722 adet @ 1.88
 2026-12-03 13:50:38,QUBT,6.29,5.5,2.2,13.65,90,"Hacim 5,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-03 13:50:38,SMR,3.92,3.2,0.64,2.75,55,"Hacim 3,2x · VWAP üstü",pozisyon yeri dolu
+2026-12-03 13:52:39,BTQ,3.17,5.0,5.84,15.9,90,"Hacim 5,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 13:52:39,QUBT,6.29,5.5,2.2,13.65,90,"Hacim 5,5x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 13:52:39,QNC,1.89,5.2,2.72,31.25,90,"Hacim 5,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 13:52:39,SMR,3.92,3.2,0.64,2.75,55,"Hacim 3,2x · VWAP üstü",pozisyon yeri dolu
+2026-12-03 13:54:39,BTQ,3.17,5.0,5.84,15.9,90,"Hacim 5,0x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-03 13:54:39,QUBT,6.29,5.5,2.2,13.65,90,"Hacim 5,5x · VWAP üstü · EMA 9 > 21",ALINDI 1121 adet @ 6.33
+2026-12-03 13:54:39,QNC,1.89,5.2,2.72,31.25,90,"Hacim 5,2x · VWAP üstü · EMA 9 > 21",bu mumun sinyaliyle zaten alındı
+2026-12-03 13:54:39,SMR,3.92,3.2,0.64,2.75,55,"Hacim 3,2x · VWAP üstü",ALINDI 1800 adet @ 3.93
