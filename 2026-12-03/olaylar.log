@@ -330,3 +330,216 @@ Giriş: 5.97 $
 2026-12-03 09:59:28 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.48, %-1.42
 2026-12-03 09:59:28 📂 EROC: 939 adet, giriş 7.91, şimdi 7.82, %-1.14
 2026-12-03 09:59:28 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.69, %-0.85
+2026-12-03 09:59:50    Telegram okunamadı: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-03 09:59:51 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.59, %-1.24
+2026-12-03 09:59:51 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.61, %-1.78
+2026-12-03 09:59:51 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.50, %-0.99
+2026-12-03 09:59:51 📂 EROC: 939 adet, giriş 7.91, şimdi 7.86, %-0.69
+2026-12-03 09:59:51 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.67, %-1.27
+2026-12-03 10:00:11 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.61, %-0.88
+2026-12-03 10:00:11 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.64, %-1.34
+2026-12-03 10:00:11 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.50, %-0.99
+2026-12-03 10:00:11 📂 EROC: 939 adet, giriş 7.91, şimdi 7.87, %-0.57
+2026-12-03 10:00:11 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.67, %-1.27
+2026-12-03 10:00:28 🤖 BOT ÇALIŞTI  2026-12-03 10:00 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 10:00:28 💼 Hesap: 73,055 $   Bugün: %-0.90   Gün içi işlem: sınırsız
+2026-12-03 10:00:29 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.59, %-1.24
+2026-12-03 10:00:29 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.61, %-1.78
+2026-12-03 10:00:29 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.50, %-0.99
+2026-12-03 10:00:29 📂 EROC: 939 adet, giriş 7.91, şimdi 7.85, %-0.76
+2026-12-03 10:00:29 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.67, %-1.27
+2026-12-03 10:00:32 🌎 Tüm piyasa: 12723 hisse tarandı, 87 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 10:00:39 🔍 Tarama: 85 hisse, 10 AL sinyali, 30 izlemede.
+2026-12-03 10:00:45 ✅ ALINDI: SLDP 4127 adet ~1.77 $ (≈7313.51 $)
+Hacim 4,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %3.51
+Hedef (gösterim) 1.81 (%+2) · Stop 1.72 (%-2.95) · takip eden stop
+2026-12-03 10:00:47 ✅ ALINDI: FRMI 2809 adet ~2.59 $ (≈7275.31 $)
+Hacim 4,4x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %6.98
+Hedef (gösterim) 2.64 (%+2) · Stop 2.51 (%-2.95) · takip eden stop
+2026-12-03 10:00:49 ✅ ALINDI: QSI 6297 adet ~1.17 $ (≈7367.49 $)
+Hacim 13,3x · VWAP üstü · EMA 9 > 21 · 15 dk %1.75
+Hedef (gösterim) 1.19 (%+2) · Stop 1.14 (%-2.95) · takip eden stop
+2026-12-03 10:00:58 ✅ ALINDI: ITRG 4594 adet ~1.59 $ (≈7304.46 $)
+Hacim 9,3x · VWAP üstü · EMA 9 > 21 · 15 dk %2.25
+Hedef (gösterim) 1.62 (%+2) · Stop 1.54 (%-2.95) · takip eden stop
+2026-12-03 10:01:02 ✅ ALINDI: ARDX 1973 adet ~3.63 $ (≈7169.82 $)
+Hacim 10,9x · VWAP üstü · EMA 9 > 21 · 15 dk %2.4
+Hedef (gösterim) 3.71 (%+2) · Stop 3.53 (%-2.95) · takip eden stop
+2026-12-03 10:01:02 🎯 ARDX: tepe 3.63 · stop 3.52 (girişe göre %-3.14)
+2026-12-03 10:01:03 🎯 FRMI: tepe 2.59 · stop 2.51 (girişe göre %-3.09)
+2026-12-03 10:01:03 🎯 ITRG: tepe 1.59 · stop 1.54 (girişe göre %-3.14)
+2026-12-03 10:01:04 🎯 QSI: tepe 1.17 · stop 1.13 (girişe göre %-3.42)
+2026-12-03 10:01:04 🔒 SLDP: stop kâra geçti (1.77, girişe göre %+0.05)
+2026-12-03 10:01:04 🎯 SLDP: tepe 1.78 · stop 1.78 (girişe göre %+0.45)
+2026-12-03 10:01:04 📡 Finnhub: bağlı, 50 hisse, 1579 işlem alındı
+2026-12-03 10:01:12 🔻 SLDP: fiyat stopun altında (1.78 ≤ 1.78) — piyasadan satıldı.
+2026-12-03 10:01:12 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.56, %-1.73
+2026-12-03 10:01:12 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.62, %-0.25
+2026-12-03 10:01:12 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.66, %-1.11
+2026-12-03 10:01:12 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.49, %-1.13
+2026-12-03 10:01:12 📂 EROC: 939 adet, giriş 7.91, şimdi 7.90, %-0.13
+2026-12-03 10:01:12 📂 FRMI: 2809 adet, giriş 2.59, şimdi 2.59, %+0.00
+2026-12-03 10:01:12 📂 ITRG: 4594 adet, giriş 1.59, şimdi 1.59, %+0.00
+2026-12-03 10:01:12 📂 QSI: 6297 adet, giriş 1.17, şimdi 1.17, %-0.43
+2026-12-03 10:01:12 📂 SLDP: 4127 adet, giriş 1.77, şimdi 1.77, %+0.16
+2026-12-03 10:01:12 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.65, %-1.62
+2026-12-03 10:01:31 🔻 SATILDI: SLDP 4127 adet @ 1.77 $ (%-0,12)
+Giriş: 1.77 $
+2026-12-03 10:01:32 🔒 FRMI: stop kâra geçti (2.59, girişe göre %+0.05)
+2026-12-03 10:01:32 🎯 FRMI: tepe 2.6 · stop 2.6 (girişe göre %+0.39)
+2026-12-03 10:01:32 🔒 ITRG: stop kâra geçti (1.59, girişe göre %+0.05)
+2026-12-03 10:01:33 🎯 ITRG: tepe 1.59 · stop 1.6 (girişe göre %+0.63)
+2026-12-03 10:01:33 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.56, %-1.73
+2026-12-03 10:01:33 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.67, %+0.99
+2026-12-03 10:01:33 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.65, %-1.19
+2026-12-03 10:01:33 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.50, %-0.85
+2026-12-03 10:01:33 📂 EROC: 939 adet, giriş 7.91, şimdi 7.87, %-0.51
+2026-12-03 10:01:33 📂 FRMI: 2809 adet, giriş 2.59, şimdi 2.60, %+0.19
+2026-12-03 10:01:33 📂 ITRG: 4594 adet, giriş 1.59, şimdi 1.59, %+0.31
+2026-12-03 10:01:33 📂 QSI: 6297 adet, giriş 1.17, şimdi 1.16, %-1.28
+2026-12-03 10:01:33 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.66, %-1.48
+2026-12-03 10:01:48 🔒 ARDX: stop kâra geçti (3.69, girişe göre %+1.58)
+2026-12-03 10:01:48 🎯 ARDX: tepe 3.71 · stop 3.69 (girişe göre %+1.54)
+2026-12-03 10:01:49 🔻 FRMI: fiyat stopun altında (2.6 ≤ 2.6) — piyasadan satıldı.
+2026-12-03 10:01:49 🔻 ITRG: fiyat stopun altında (1.59 ≤ 1.6) — piyasadan satıldı.
+2026-12-03 10:01:50 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.59, %-1.24
+2026-12-03 10:01:50 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.72, %+2.37
+2026-12-03 10:01:50 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.63, %-1.49
+2026-12-03 10:01:50 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.50, %-0.85
+2026-12-03 10:01:50 📂 FRMI: 516 adet, giriş 2.59, şimdi 2.60, %+0.19
+2026-12-03 10:01:50 📂 ITRG: 4594 adet, giriş 1.59, şimdi 1.59, %+0.31
+2026-12-03 10:01:50 📂 QSI: 6297 adet, giriş 1.17, şimdi 1.16, %-0.85
+2026-12-03 10:01:50 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.67, %-1.27
+2026-12-03 10:02:08 🔻 SATILDI: FRMI 2809 adet @ 2.59 $ (%+0,00)
+Giriş: 2.59 $
+📈 Alımdan bu yana en yüksek: 2.59 $ (%+0,00)
+2026-12-03 10:02:08 🔻 SATILDI: ITRG 4594 adet @ 1.59 $ (%+0,00)
+Giriş: 1.59 $
+2026-12-03 10:02:09 🎯 ARDX: tepe 3.74 · stop 3.7 (girişe göre %+1.82)
+2026-12-03 10:02:09 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.61, %-0.88
+2026-12-03 10:02:09 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.73, %+2.78
+2026-12-03 10:02:09 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.64, %-1.34
+2026-12-03 10:02:09 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.50, %-0.85
+2026-12-03 10:02:09 📂 QSI: 6297 adet, giriş 1.17, şimdi 1.17, %-0.12
+2026-12-03 10:02:09 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.68, %-1.06
+2026-12-03 10:02:30 🤖 BOT ÇALIŞTI  2026-12-03 10:02 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 10:02:30 💼 Hesap: 73,534 $   Bugün: %-0.25   Gün içi işlem: sınırsız
+2026-12-03 10:02:31 🎯 ARDX: tepe 3.75 · stop 3.71 (girişe göre %+2.09)
+2026-12-03 10:02:31 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.63, %-0.53
+2026-12-03 10:02:31 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.75, %+3.33
+2026-12-03 10:02:31 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.62, %-1.56
+2026-12-03 10:02:31 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.53, %+0.00
+2026-12-03 10:02:31 📂 QSI: 6297 adet, giriş 1.17, şimdi 1.17, %+0.00
+2026-12-03 10:02:31 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.71, %-0.42
+2026-12-03 10:02:34 🌎 Tüm piyasa: 12723 hisse tarandı, 87 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 10:02:39 🔍 Tarama: 85 hisse, 10 AL sinyali, 29 izlemede.
+2026-12-03 10:02:43 ✅ ALINDI: QUBT 1267 adet ~5.86 $ (≈7425.57 $)
+Hacim 16,2x · VWAP üstü · EMA 9 > 21 · 15 dk %3.02
+Hedef (gösterim) 5.98 (%+2) · Stop 5.69 (%-2.95) · takip eden stop
+2026-12-03 10:02:45 ✅ ALINDI: CTVA 895 adet ~8.22 $ (≈7356.90 $)
+Hacim 3,1x · VWAP üstü · EMA 9 > 21 · 15 dk %1.17
+Hedef (gösterim) 8.38 (%+2) · Stop 7.98 (%-2.95) · takip eden stop
+2026-12-03 10:02:53 ✅ ALINDI: AI 907 adet ~8.17 $ (≈7410.72 $)
+Hacim 8,1x · VWAP üstü · 15 dk %0.81
+Hedef (gösterim) 8.33 (%+2) · Stop 7.93 (%-2.95) · takip eden stop
+2026-12-03 10:02:58 ✅ ALINDI: NUAI 1345 adet ~5.27 $ (≈7088.15 $)
+Hacim 3,1x · EMA 9 > 21 · 15 dk %0.57
+Hedef (gösterim) 5.38 (%+2) · Stop 5.11 (%-2.95) · takip eden stop
+2026-12-03 10:02:58 🎯 AI: tepe 8.17 · stop 7.92 (girişe göre %-3.07)
+2026-12-03 10:02:58 🎯 ARDX: tepe 3.77 · stop 3.72 (girişe göre %+2.37)
+2026-12-03 10:02:58 🎯 CTVA: tepe 8.22 · stop 7.97 (girişe göre %-3.04)
+2026-12-03 10:02:59 🎯 NUAI: tepe 5.27 · stop 5.11 (girişe göre %-3.04)
+2026-12-03 10:02:59 🔒 QSI: stop kâra geçti (1.17, girişe göre %+0.05)
+2026-12-03 10:02:59 🎯 QSI: tepe 1.18 · stop 1.18 (girişe göre %+0.85)
+2026-12-03 10:02:59 🎯 QUBT: tepe 5.86 · stop 5.68 (girişe göre %-3.08)
+2026-12-03 10:02:59 📡 Finnhub: bağlı, 50 hisse, 1675 işlem alındı
+2026-12-03 10:03:05 🔻 QSI: fiyat stopun altında (1.18 ≤ 1.18) — piyasadan satıldı.
+2026-12-03 10:03:06 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.64, %-0.35
+2026-12-03 10:03:06 📂 AI: 907 adet, giriş 8.17, şimdi 8.07, %-1.17
+2026-12-03 10:03:06 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.76, %+3.47
+2026-12-03 10:03:06 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.65, %-1.19
+2026-12-03 10:03:06 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.52, %-0.28
+2026-12-03 10:03:06 📂 CTVA: 895 adet, giriş 8.22, şimdi 8.21, %-0.06
+2026-12-03 10:03:06 📂 NUAI: 1345 adet, giriş 5.27, şimdi 5.23, %-0.76
+2026-12-03 10:03:06 📂 QSI: 6297 adet, giriş 1.17, şimdi 1.18, %+0.85
+2026-12-03 10:03:06 📂 QUBT: 1267 adet, giriş 5.86, şimdi 5.84, %-0.27
+2026-12-03 10:03:06 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.68, %-1.06
+2026-12-03 10:03:23 🔻 SATILDI: QSI 6297 adet @ 1.17 $ (%+0,00)
+Giriş: 1.17 $
+📈 Alımdan bu yana en yüksek: 1.17 $ (%+0,00)
+2026-12-03 10:03:24 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.64, %-0.35
+2026-12-03 10:03:24 📂 AI: 907 adet, giriş 8.17, şimdi 8.13, %-0.50
+2026-12-03 10:03:24 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.75, %+3.33
+2026-12-03 10:03:24 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.67, %-0.89
+2026-12-03 10:03:24 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.52, %-0.28
+2026-12-03 10:03:24 📂 CTVA: 895 adet, giriş 8.22, şimdi 8.21, %-0.06
+2026-12-03 10:03:24 📂 NUAI: 1345 adet, giriş 5.27, şimdi 5.23, %-0.79
+2026-12-03 10:03:24 📂 QUBT: 1267 adet, giriş 5.86, şimdi 5.84, %-0.36
+2026-12-03 10:03:24 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.67, %-1.26
+2026-12-03 10:03:44 🔒 COHH: stop kâra geçti (3.53, girişe göre %+0.05)
+2026-12-03 10:03:44 🎯 COHH: tepe 3.54 · stop 3.54 (girişe göre %+0.28)
+2026-12-03 10:03:44 🔒 CTVA: stop kâra geçti (8.22, girişe göre %+0.05)
+2026-12-03 10:03:44 🎯 CTVA: tepe 8.22 · stop 8.23 (girişe göre %+0.12)
+2026-12-03 10:03:45 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.64, %-0.35
+2026-12-03 10:03:45 📂 AI: 907 adet, giriş 8.17, şimdi 8.15, %-0.25
+2026-12-03 10:03:45 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.76, %+3.45
+2026-12-03 10:03:45 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.66, %-1.11
+2026-12-03 10:03:45 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.54, %+0.28
+2026-12-03 10:03:45 📂 CTVA: 895 adet, giriş 8.22, şimdi 8.22, %+0.06
+2026-12-03 10:03:45 📂 NUAI: 1345 adet, giriş 5.27, şimdi 5.23, %-0.76
+2026-12-03 10:03:45 📂 QUBT: 1267 adet, giriş 5.86, şimdi 5.84, %-0.27
+2026-12-03 10:03:45 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.70, %-0.74
+2026-12-03 10:04:03 🔒 AI: stop kâra geçti (8.17, girişe göre %+0.05)
+2026-12-03 10:04:04 ⏳ AI: maliyetin altına düştü (8.16), maliyet fiyatına (8.18) limit satış bekliyor
+2026-12-03 10:04:04 ⏳ COHH: maliyetin altına düştü (3.53), maliyet fiyatına (3.54) limit satış bekliyor
+2026-12-03 10:04:06 ⏳ CTVA: maliyetin altına düştü (8.22), maliyet fiyatına (8.23) limit satış bekliyor
+2026-12-03 10:04:06 🔒 QUBT: stop kâra geçti (5.86, girişe göre %+0.05)
+2026-12-03 10:04:06 ⏳ QUBT: maliyetin altına düştü (5.86), maliyet fiyatına (5.87) limit satış bekliyor
+2026-12-03 10:04:07 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.62, %-0.71
+2026-12-03 10:04:07 📂 AI: 907 adet, giriş 8.17, şimdi 8.15, %-0.25
+2026-12-03 10:04:07 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.76, %+3.46
+2026-12-03 10:04:07 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.67, %-0.89
+2026-12-03 10:04:07 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.53, %+0.00
+2026-12-03 10:04:07 📂 CTVA: 895 adet, giriş 8.22, şimdi 8.21, %-0.06
+2026-12-03 10:04:07 📂 NUAI: 1345 adet, giriş 5.27, şimdi 5.24, %-0.57
+2026-12-03 10:04:07 📂 QUBT: 1267 adet, giriş 5.86, şimdi 5.85, %-0.18
+2026-12-03 10:04:07 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.68, %-1.06
+2026-12-03 10:04:25 💰 SATILDI: AI 907 adet @ 8.18 $ (%+0,12)
+Giriş: 8.17 $
+📈 Alımdan bu yana en yüksek: 8.18 $ (%+0,05)
+2026-12-03 10:04:26 🔻 CTVA: fiyat stopun altında (8.23 ≤ 8.23) — piyasadan satıldı.
+2026-12-03 10:04:27 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.65, %-0.18
+2026-12-03 10:04:27 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.73, %+2.69
+2026-12-03 10:04:27 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.63, %-1.49
+2026-12-03 10:04:27 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.53, %+0.00
+2026-12-03 10:04:27 📂 NUAI: 1345 adet, giriş 5.27, şimdi 5.24, %-0.57
+2026-12-03 10:04:27 📂 QUBT: 1267 adet, giriş 5.86, şimdi 5.86, %-0.10
+2026-12-03 10:04:27 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.67, %-1.16
+2026-12-03 10:04:44 🤖 BOT ÇALIŞTI  2026-12-03 10:04 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 10:04:44 💼 Hesap: 73,458 $   Bugün: %-0.35   Gün içi işlem: sınırsız
+2026-12-03 10:04:44 💰 SATILDI: CTVA 895 adet @ 8.24 $ (%+0,24)
+Giriş: 8.22 $
+📈 Alımdan bu yana en yüksek: 8.22 $ (%+0,00)
+2026-12-03 10:04:44 💰 SATILDI: CTVA 895 adet @ 8.25 $ (%+0,36)
+Giriş: 8.22 $
+📈 Alımdan bu yana en yüksek: 8.22 $ (%+0,00)
+2026-12-03 10:04:45 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.66, %-0.09
+2026-12-03 10:04:45 📂 ARDX: 1973 adet, giriş 3.63, şimdi 3.73, %+2.78
+2026-12-03 10:04:45 📂 BTCZ: 1094 adet, giriş 6.73, şimdi 6.64, %-1.33
+2026-12-03 10:04:45 📂 COHH: 2099 adet, giriş 3.53, şimdi 3.53, %+0.00
+2026-12-03 10:04:45 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.12
+2026-12-03 10:04:45 📂 NUAI: 1345 adet, giriş 5.27, şimdi 5.25, %-0.38
+2026-12-03 10:04:45 📂 QUBT: 1267 adet, giriş 5.86, şimdi 5.86, %-0.10
+2026-12-03 10:04:45 📂 SMCX: 1562 adet, giriş 4.73, şimdi 4.67, %-1.27
+2026-12-03 10:04:48 🌎 Tüm piyasa: 12723 hisse tarandı, 87 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 10:04:52 🔍 Tarama: 85 hisse, 11 AL sinyali, 29 izlemede.
+2026-12-03 10:04:56 ✅ ALINDI: BLZE 807 adet ~9.1 $ (≈7343.70 $)
+Hacim 4,0x · VWAP üstü · EMA 9 > 21 · 15 dk %1.73
+Hedef (gösterim) 9.28 (%+2) · Stop 8.83 (%-2.95) · takip eden stop
+2026-12-03 10:04:58 ✅ ALINDI: LXRX 3308 adet ~2.26 $ (≈7476.08 $)
+Hacim 3,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %0.68
+Hedef (gösterim) 2.31 (%+2) · Stop 2.19 (%-2.95) · takip eden stop
+2026-12-03 10:04:59 🎯 BLZE: tepe 9.1 · stop 8.83 (girişe göre %-2.97)
+2026-12-03 10:04:59 🎯 LXRX: tepe 2.26 · stop 2.19 (girişe göre %-3.10)
+2026-12-03 10:04:59 🎯 QUBT: tepe 5.87 · stop 5.87 (girişe göre %+0.16)
+2026-12-03 10:05:00 📡 Finnhub: bağlı, 50 hisse, 1813 işlem alındı
