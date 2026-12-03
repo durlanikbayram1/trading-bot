@@ -1322,3 +1322,193 @@ Hedef (gösterim) 2.11 (%+2) · Stop 2.01 (%-2.95) · takip eden stop
 2026-12-03 10:25:32 🔒 XNDU: stop kâra geçti (3.12, girişe göre %+0.05)
 2026-12-03 10:25:33 🎯 XNDU: tepe 3.12 · stop 3.13 (girişe göre %+0.32)
 2026-12-03 10:25:33 📡 Finnhub: bağlı, 50 hisse, 2993 işlem alındı
+2026-12-03 10:25:39 🔒 LICN: stop kâra geçti (2.07, girişe göre %+0.05)
+2026-12-03 10:25:39 🎯 LICN: tepe 2.08 · stop 2.08 (girişe göre %+0.38)
+2026-12-03 10:25:39 🔒 QUBT: stop kâra geçti (6.04, girişe göre %+0.05)
+2026-12-03 10:25:39 🎯 QUBT: tepe 6.05 · stop 6.05 (girişe göre %+0.17)
+2026-12-03 10:25:40 🔻 XNDU: fiyat stopun altında (3.12 ≤ 3.13) — piyasadan satıldı.
+2026-12-03 10:25:40 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.54, %-2.03
+2026-12-03 10:25:40 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.66, %-1.35
+2026-12-03 10:25:40 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.28, %-0.30
+2026-12-03 10:25:40 📂 CYPH: 3596 adet, giriş 2.04, şimdi 2.02, %-1.03
+2026-12-03 10:25:40 📂 LICN: 3537 adet, giriş 2.07, şimdi 2.08, %+0.38
+2026-12-03 10:25:40 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.43, %-0.91
+2026-12-03 10:25:40 📂 QUBT: 1194 adet, giriş 6.04, şimdi 6.05, %+0.17
+2026-12-03 10:25:40 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.82, %-0.27
+2026-12-03 10:25:40 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.29
+2026-12-03 10:25:40 📂 XNDU: 2335 adet, giriş 3.12, şimdi 3.12, %+0.16
+2026-12-03 10:25:58 💰 SATILDI: QUBT 1194 adet @ 6.05 $ (%+0,17)
+Giriş: 6.04 $
+2026-12-03 10:25:58 💰 SATILDI: XNDU 2335 adet @ 3.12 $ (%+0,05)
+Giriş: 3.12 $
+2026-12-03 10:25:58 💰 SATILDI: LICN 3537 adet @ 2.08 $ (%+0,38)
+Giriş: 2.07 $
+2026-12-03 10:25:59 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.54, %-2.03
+2026-12-03 10:25:59 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.65, %-1.48
+2026-12-03 10:25:59 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.28, %-0.30
+2026-12-03 10:25:59 📂 CYPH: 3596 adet, giriş 2.04, şimdi 2.03, %-0.49
+2026-12-03 10:25:59 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.45, %-0.55
+2026-12-03 10:25:59 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.82, %-0.27
+2026-12-03 10:25:59 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.29
+2026-12-03 10:26:19 🔒 PSQL: stop kâra geçti (5.48, girişe göre %+0.05)
+2026-12-03 10:26:19 ⏳ PSQL: maliyetin altına düştü (5.46), maliyet fiyatına (5.49) limit satış bekliyor
+2026-12-03 10:26:19 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.56, %-1.77
+2026-12-03 10:26:19 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.66, %-1.35
+2026-12-03 10:26:19 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.28, %-0.30
+2026-12-03 10:26:19 📂 CYPH: 3596 adet, giriş 2.04, şimdi 2.02, %-1.23
+2026-12-03 10:26:19 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.46, %-0.36
+2026-12-03 10:26:19 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.82, %-0.27
+2026-12-03 10:26:19 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.29
+2026-12-03 10:26:39 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.57, %-1.68
+2026-12-03 10:26:39 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.65, %-1.48
+2026-12-03 10:26:39 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.27, %-0.24
+2026-12-03 10:26:39 📂 CYPH: 3596 adet, giriş 2.04, şimdi 2.02, %-0.98
+2026-12-03 10:26:39 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.46, %-0.36
+2026-12-03 10:26:39 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.82, %-0.27
+2026-12-03 10:26:39 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.27
+2026-12-03 10:26:59 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.56, %-1.79
+2026-12-03 10:26:59 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.08
+2026-12-03 10:26:59 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.27, %-0.18
+2026-12-03 10:26:59 📂 CYPH: 3596 adet, giriş 2.04, şimdi 2.01, %-1.47
+2026-12-03 10:26:59 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.46, %-0.36
+2026-12-03 10:26:59 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.82, %-0.27
+2026-12-03 10:26:59 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.61
+2026-12-03 10:27:18 🤖 BOT ÇALIŞTI  2026-12-03 10:27 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 10:27:18 💼 Hesap: 72,385 $   Bugün: %-1.81   Gün içi işlem: sınırsız
+2026-12-03 10:27:19 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.58, %-1.41
+2026-12-03 10:27:19 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-0.94
+2026-12-03 10:27:19 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.27, %-0.18
+2026-12-03 10:27:19 📂 CYPH: 3596 adet, giriş 2.04, şimdi 2.02, %-0.98
+2026-12-03 10:27:19 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.46, %-0.36
+2026-12-03 10:27:19 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.83, %-0.11
+2026-12-03 10:27:19 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.27
+2026-12-03 10:27:22 🌎 Tüm piyasa: 12723 hisse tarandı, 89 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 10:27:26 🔍 Tarama: 88 hisse, 12 AL sinyali, 39 izlemede.
+2026-12-03 10:27:31 ✅ ALINDI: ETHU 726 adet ~9.83 $ (≈7139.97 $)
+Hacim 12,3x · VWAP üstü · Gün içi zirve kırılımı · 15 dk %4.4
+Hedef (gösterim) 10.03 (%+2) · Stop 9.54 (%-2.95) · takip eden stop
+2026-12-03 10:27:35 ✅ ALINDI: NOK 870 adet ~8.34 $ (≈7255.80 $)
+Hacim 3,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %0.79
+Hedef (gösterim) 8.51 (%+2) · Stop 8.09 (%-2.95) · takip eden stop
+2026-12-03 10:27:37 ✅ ALINDI: VITL 785 adet ~9.23 $ (≈7245.55 $)
+Hacim 3,3x · VWAP üstü · EMA 9 > 21 · 15 dk %1.1
+Hedef (gösterim) 9.41 (%+2) · Stop 8.96 (%-2.95) · takip eden stop
+2026-12-03 10:27:37 🔒 ETHU: stop kâra geçti (9.84, girişe göre %+0.05)
+2026-12-03 10:27:38 🎯 ETHU: tepe 9.86 · stop 9.84 (girişe göre %+0.05)
+2026-12-03 10:27:38 🎯 NOK: tepe 8.34 · stop 8.09 (girişe göre %-3.00)
+2026-12-03 10:27:38 🎯 VITL: tepe 9.23 · stop 8.95 (girişe göre %-3.03)
+2026-12-03 10:27:38 📡 Finnhub: bağlı, 50 hisse, 3114 işlem alındı
+2026-12-03 10:27:44 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.60, %-1.06
+2026-12-03 10:27:44 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.08
+2026-12-03 10:27:44 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.25, %+0.00
+2026-12-03 10:27:44 📂 CYPH: 3596 adet, giriş 2.04, şimdi 2.02, %-1.23
+2026-12-03 10:27:44 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.86, %+0.26
+2026-12-03 10:27:44 📂 NOK: 870 adet, giriş 8.34, şimdi 8.33, %-0.09
+2026-12-03 10:27:44 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.40, %-1.46
+2026-12-03 10:27:44 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.82, %-0.27
+2026-12-03 10:27:44 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.06
+2026-12-03 10:27:44 📂 VITL: 785 adet, giriş 9.23, şimdi 9.21, %-0.22
+2026-12-03 10:28:04 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.60, %-1.06
+2026-12-03 10:28:04 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.21
+2026-12-03 10:28:04 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.06
+2026-12-03 10:28:04 📂 CYPH: 3596 adet, giriş 2.04, şimdi 2.04, %-0.24
+2026-12-03 10:28:04 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.88, %+0.46
+2026-12-03 10:28:04 📂 NOK: 870 adet, giriş 8.34, şimdi 8.34, %-0.06
+2026-12-03 10:28:04 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.46, %-0.36
+2026-12-03 10:28:04 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.82, %-0.27
+2026-12-03 10:28:04 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.06
+2026-12-03 10:28:04 📂 VITL: 785 adet, giriş 9.23, şimdi 9.22, %-0.05
+2026-12-03 10:28:23 🔻 CYPH: fiyat stopun altında (2.04 ≤ 2.05) — piyasadan satıldı.
+2026-12-03 10:28:24 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.60, %-1.06
+2026-12-03 10:28:24 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.21
+2026-12-03 10:28:24 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.06
+2026-12-03 10:28:24 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.89, %+0.61
+2026-12-03 10:28:24 📂 NOK: 870 adet, giriş 8.34, şimdi 8.34, %-0.06
+2026-12-03 10:28:24 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.43, %-0.91
+2026-12-03 10:28:24 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.82, %-0.27
+2026-12-03 10:28:24 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.11
+2026-12-03 10:28:24 📂 VITL: 785 adet, giriş 9.23, şimdi 9.22, %-0.11
+2026-12-03 10:28:42 🔻 SATILDI: CYPH 3596 adet @ 2.04 $ (%+0,00)
+Giriş: 2.04 $
+📈 Alımdan bu yana en yüksek: 2.04 $ (%+0,25)
+2026-12-03 10:28:44 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.60, %-1.06
+2026-12-03 10:28:44 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.08
+2026-12-03 10:28:44 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.06
+2026-12-03 10:28:44 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.89, %+0.56
+2026-12-03 10:28:44 📂 NOK: 870 adet, giriş 8.34, şimdi 8.34, %-0.06
+2026-12-03 10:28:44 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.45, %-0.55
+2026-12-03 10:28:44 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.83, %+0.00
+2026-12-03 10:28:44 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.10
+2026-12-03 10:28:44 📂 VITL: 785 adet, giriş 9.23, şimdi 9.22, %-0.05
+2026-12-03 10:29:03 🔒 SLDP: stop kâra geçti (1.83, girişe göre %+0.05)
+2026-12-03 10:29:03 🎯 SLDP: tepe 1.84 · stop 1.84 (girişe göre %+0.55)
+2026-12-03 10:29:04 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.61, %-0.88
+2026-12-03 10:29:04 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.08
+2026-12-03 10:29:04 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.25, %+0.00
+2026-12-03 10:29:04 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.91, %+0.77
+2026-12-03 10:29:04 📂 NOK: 870 adet, giriş 8.34, şimdi 8.34, %-0.06
+2026-12-03 10:29:04 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.46, %-0.36
+2026-12-03 10:29:04 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.84, %+0.32
+2026-12-03 10:29:04 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %+0.00
+2026-12-03 10:29:04 📂 VITL: 785 adet, giriş 9.23, şimdi 9.20, %-0.33
+2026-12-03 10:29:22 🤖 BOT ÇALIŞTI  2026-12-03 10:29 (New York)  ·  otomatik işlem: AÇIK
+2026-12-03 10:29:22 💼 Hesap: 72,584 $   Bugün: %-1.54   Gün içi işlem: sınırsız
+2026-12-03 10:29:23 🔻 SLDP: fiyat stopun altında (1.83 ≤ 1.84) — piyasadan satıldı.
+2026-12-03 10:29:24 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.62, %-0.80
+2026-12-03 10:29:24 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.11
+2026-12-03 10:29:24 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.12
+2026-12-03 10:29:24 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.89, %+0.61
+2026-12-03 10:29:24 📂 NOK: 870 adet, giriş 8.34, şimdi 8.34, %-0.06
+2026-12-03 10:29:24 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.48, %+0.00
+2026-12-03 10:29:24 📂 SLDP: 4054 adet, giriş 1.83, şimdi 1.83, %+0.27
+2026-12-03 10:29:24 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.21
+2026-12-03 10:29:24 📂 VITL: 785 adet, giriş 9.23, şimdi 9.20, %-0.38
+2026-12-03 10:29:26 🌎 Tüm piyasa: 12723 hisse tarandı, 89 aday ayrıntılı inceleniyor (fiyat 0.5-10 $)
+2026-12-03 10:29:30 🔍 Tarama: 88 hisse, 13 AL sinyali, 39 izlemede.
+2026-12-03 10:29:37 ✅ ALINDI: ACRS 1720 adet ~4.3 $ (≈7396.00 $)
+Hacim 3,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı · 15 dk %1.69
+Hedef (gösterim) 4.39 (%+2) · Stop 4.17 (%-2.95) · takip eden stop
+2026-12-03 10:29:37 🎯 ACRS: tepe 4.3 · stop 4.17 (girişe göre %-3.02)
+2026-12-03 10:29:38 📡 Finnhub: bağlı, 50 hisse, 3198 işlem alındı
+2026-12-03 10:29:42 🔻 SATILDI: SLDP 4054 adet @ 1.83 $ (%+0,00)
+Giriş: 1.83 $
+📈 Alımdan bu yana en yüksek: 1.83 $ (%+0,27)
+2026-12-03 10:29:43 📂 ACRS: 1720 adet, giriş 4.30, şimdi 4.30, %+0.00
+2026-12-03 10:29:43 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.62, %-0.80
+2026-12-03 10:29:43 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.21
+2026-12-03 10:29:43 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.27, %-0.18
+2026-12-03 10:29:43 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.86, %+0.26
+2026-12-03 10:29:43 📂 NOK: 870 adet, giriş 8.34, şimdi 8.33, %-0.13
+2026-12-03 10:29:43 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.49, %+0.09
+2026-12-03 10:29:43 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %+0.00
+2026-12-03 10:29:43 📂 VITL: 785 adet, giriş 9.23, şimdi 9.20, %-0.38
+2026-12-03 10:30:05 🔒 URG: stop kâra geçti (0.5203, girişe göre %+0.05)
+2026-12-03 10:30:07 ⏳ URG: maliyetin altına düştü (0.5198), maliyet fiyatına (0.5203) limit satış bekliyor
+2026-12-03 10:30:08 📂 ACRS: 1720 adet, giriş 4.30, şimdi 4.30, %+0.00
+2026-12-03 10:30:08 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.59, %-1.15
+2026-12-03 10:30:08 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.21
+2026-12-03 10:30:08 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.25, %+0.00
+2026-12-03 10:30:08 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.86, %+0.28
+2026-12-03 10:30:08 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.20
+2026-12-03 10:30:08 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.48, %+0.00
+2026-12-03 10:30:08 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.10
+2026-12-03 10:30:08 📂 VITL: 785 adet, giriş 9.23, şimdi 9.19, %-0.43
+2026-12-03 10:30:24 📂 ACRS: 1720 adet, giriş 4.30, şimdi 4.29, %-0.35
+2026-12-03 10:30:24 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.59, %-1.24
+2026-12-03 10:30:24 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.67, %-1.21
+2026-12-03 10:30:24 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.11
+2026-12-03 10:30:24 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.87, %+0.36
+2026-12-03 10:30:24 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.24
+2026-12-03 10:30:24 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.44, %-0.73
+2026-12-03 10:30:24 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.10
+2026-12-03 10:30:24 📂 VITL: 785 adet, giriş 9.23, şimdi 9.19, %-0.43
+2026-12-03 10:30:43 🎯 PSQL: tepe 5.5 · stop 5.49 (girişe göre %+0.18)
+2026-12-03 10:30:44 📂 ACRS: 1720 adet, giriş 4.30, şimdi 4.29, %-0.12
+2026-12-03 10:30:44 📂 ADTN: 1297 adet, giriş 5.66, şimdi 5.59, %-1.15
+2026-12-03 10:30:44 📂 ARDX: 1930 adet, giriş 3.71, şimdi 3.65, %-1.48
+2026-12-03 10:30:44 📂 CTVA: -895 adet, giriş 8.25, şimdi 8.26, %-0.06
+2026-12-03 10:30:44 📂 ETHU: 726 adet, giriş 9.83, şimdi 9.85, %+0.16
+2026-12-03 10:30:44 📂 NOK: 870 adet, giriş 8.34, şimdi 8.32, %-0.24
+2026-12-03 10:30:44 📂 PSQL: 1323 adet, giriş 5.48, şimdi 5.49, %+0.18
+2026-12-03 10:30:44 📂 URG: 14286 adet, giriş 0.52, şimdi 0.52, %-0.10
+2026-12-03 10:30:44 📂 VITL: 785 adet, giriş 9.23, şimdi 9.19, %-0.43
