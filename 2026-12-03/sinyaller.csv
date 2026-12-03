@@ -149,3 +149,41 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-03 10:18:56,IEP,2.97,3.0,3.48,6.07,88,"Hacim 3,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 2457 adet @ 2.94
 2026-12-03 10:18:56,QSI,1.17,9.0,0.86,11.43,86,"Hacim 9,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-03 10:18:56,ITRG,1.6,4.0,0.94,4.22,84,"Hacim 4,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:21:08,WVE,3.59,12.1,3.01,10.46,100,"Hacim 12,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 2012 adet @ 3.58
+2026-12-03 10:21:08,QUBT,6.01,15.8,2.47,8.68,100,"Hacim 15,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1202 adet @ 5.99
+2026-12-03 10:21:08,NABL,5.39,3.6,1.31,5.06,92,"Hacim 3,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1340 adet @ 5.39
+2026-12-03 10:21:08,OTLK,0.5889,3.6,3.3,11.77,92,"Hacim 3,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-03 10:21:08,CYPH,2.01,6.1,3.08,14.2,90,"Hacim 6,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:21:08,VITL,9.11,8.0,1.0,4.47,89,"Hacim 8,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:21:08,GAU,2.12,3.0,2.42,6.0,88,"Hacim 3,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-03 10:21:08,ETHU,9.91,4.4,4.21,-8.87,84,"Hacim 4,4x · VWAP üstü · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-03 10:21:08,IEP,2.94,3.8,3.53,4.82,84,"Hacim 3,8x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:21:08,LXRX,2.29,3.8,1.11,4.34,84,"Hacim 3,8x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:21:08,NIO,2.54,5.1,0.59,1.19,79,"Hacim 5,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:21:08,MSTX,3.41,6.4,5.57,-26.03,75,"Hacim 6,4x · VWAP üstü",pozisyon yeri dolu
+2026-12-03 10:23:12,PSQL,5.46,6.4,5.0,20.55,100,"Hacim 6,4x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1323 adet @ 5.48
+2026-12-03 10:23:12,WVE,3.59,12.1,3.01,10.46,100,"Hacim 12,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-03 10:23:12,QUBT,6.01,15.8,2.47,8.68,100,"Hacim 15,8x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-03 10:23:12,OTLK,0.5889,3.6,3.3,11.77,92,"Hacim 3,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 12274 adet @ 0.5879
+2026-12-03 10:23:12,NABL,5.39,3.6,1.31,5.06,92,"Hacim 3,6x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",bu mumun sinyaliyle zaten alındı
+2026-12-03 10:23:12,CYPH,2.01,6.1,3.08,14.2,90,"Hacim 6,1x · VWAP üstü · EMA 9 > 21",ALINDI 3596 adet @ 2.04
+2026-12-03 10:23:12,VITL,9.11,8.0,1.0,4.47,89,"Hacim 8,0x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:23:12,GAU,2.12,3.0,2.42,6.0,88,"Hacim 3,0x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-03 10:23:12,LXRX,2.29,3.8,1.11,4.34,84,"Hacim 3,8x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:23:12,IEP,2.94,3.8,3.53,4.82,84,"Hacim 3,8x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:23:12,ETHU,9.91,4.4,4.21,-8.87,84,"Hacim 4,4x · VWAP üstü · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-03 10:23:12,NIO,2.54,5.1,0.59,1.19,79,"Hacim 5,1x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:23:12,MSTX,3.41,6.4,5.57,-26.03,75,"Hacim 6,4x · VWAP üstü",pozisyon yeri dolu
+2026-12-03 10:25:14,QUBT,6.04,11.9,2.37,9.22,100,"Hacim 11,9x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1194 adet @ 6.04
+2026-12-03 10:25:14,PSQL,5.46,9.7,5.0,20.66,100,"Hacim 9,7x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-03 10:25:14,CYPH,2.04,5.8,4.36,15.62,90,"Hacim 5,8x · VWAP üstü · EMA 9 > 21",zaten elde / emri var
+2026-12-03 10:25:14,XNDU,3.09,4.7,4.04,11.96,90,"Hacim 4,7x · VWAP üstü · EMA 9 > 21",ALINDI 2335 adet @ 3.12
+2026-12-03 10:25:14,LICN,2.04,4.3,2.51,51.67,88,"Hacim 4,3x · VWAP üstü · EMA 9 > 21",ALINDI 3537 adet @ 2.07
+2026-12-03 10:25:14,ETHU,9.97,12.3,4.4,-8.32,85,"Hacim 12,3x · VWAP üstü · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-03 10:25:14,NOK,8.32,3.1,0.79,4.39,83,"Hacim 3,1x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
+2026-12-03 10:25:14,VITL,9.22,3.3,1.1,5.73,81,"Hacim 3,3x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:25:14,ADTN,5.54,6.7,0.82,8.09,70,"Hacim 6,7x · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 10:25:14,TE,1.56,3.3,2.97,0.97,65,"Hacim 3,3x · VWAP üstü",pozisyon yeri dolu
+2026-12-03 10:25:14,AI,8.03,4.7,1.45,-26.87,60,"Hacim 4,7x",pozisyon yeri dolu
+2026-12-03 10:25:14,MSTX,3.27,3.8,1.71,-29.18,54,"Hacim 3,8x",pozisyon yeri dolu
+2026-12-03 10:25:14,KOS,1.63,3.2,0.62,-6.05,40,"Hacim 3,2x",pozisyon yeri dolu
