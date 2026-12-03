@@ -700,3 +700,9 @@ zaman,hisse,fiyat,hacimx,degisim_15dk,gun_yuzde,puan,gerekce,karar
 2026-12-03 14:00:54,ADTN,6.11,6.5,0.66,19.1,91,"Hacim 6,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",pozisyon yeri dolu
 2026-12-03 14:00:54,BTQ,3.31,3.2,6.26,21.02,79,"Hacim 3,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
 2026-12-03 14:00:54,KEEL,1.65,5.5,1.23,-6.8,60,"Hacim 5,5x",pozisyon yeri dolu
+2026-12-03 14:02:57,ADTN,6.11,6.5,0.66,19.1,91,"Hacim 6,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",ALINDI 1154 adet @ 6.14
+2026-12-03 14:02:57,BTQ,3.31,3.2,6.26,21.02,79,"Hacim 3,2x · VWAP üstü · EMA 9 > 21",pozisyon yeri dolu
+2026-12-03 14:02:57,KEEL,1.65,5.5,1.23,-6.8,60,"Hacim 5,5x",pozisyon yeri dolu
+2026-12-03 14:04:54,ADTN,6.11,6.5,0.66,19.1,91,"Hacim 6,5x · VWAP üstü · EMA 9 > 21 · Gün içi zirve kırılımı",zaten elde / emri var
+2026-12-03 14:04:54,BTQ,3.31,3.2,6.26,21.02,79,"Hacim 3,2x · VWAP üstü · EMA 9 > 21",ALINDI 2133 adet @ 3.28
+2026-12-03 14:04:54,KEEL,1.65,5.5,1.23,-6.8,60,"Hacim 5,5x",pozisyon yeri dolu
