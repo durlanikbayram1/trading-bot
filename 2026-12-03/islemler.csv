@@ -1,0 +1,2 @@
+tarih,hisse,adet,islem_id,giris_zaman,giris,cikis_zaman,cikis,sonuc_yuzde,sonuc_usd,en_yuksek_yuzde,en_dusuk_yuzde,son_stop,ilk_stop,maliyet_kilidi,emir_turu,cikis_sebebi,sinyal_fiyat,puan,hacimx,degisim_15dk,gun_yuzde,gerekce,kayma_yuzde
+2026-12-03,OXBR,9377.0,OXBR-20261203094612,09:46:12,0.67,09:46:14,0.65,-2.985,-187.54,0.0,-2.985,0.6502251125562781,0.6502251125562781,False,market,KAPANIS/PIYASA,0.7861,90,7.6,1.34,95.6,"Hacim 7,6x · VWAP üstü · EMA 9 > 21",-14.769
